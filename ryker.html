@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RYKER - Entre dos mundos | NOTKOMO NETWORKS</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        .wiki-infobox {
+            float: right; width: 320px; background-color: #f9f9f9; border: 1px solid var(--border-color);
+            padding: 15px; margin: 0 0 20px 30px; font-family: sans-serif; font-size: 0.85rem;
+            border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+        /* Tono carmesí oscuro infernal acorde a Ryker */
+        .wiki-infobox-title {
+            background-color: #8B0000; color: white; text-align: center;
+            font-weight: bold; padding: 12px; margin-bottom: 15px; font-size: 1.2rem;
+            border-radius: 4px; text-transform: uppercase; letter-spacing: 1px;
+        }
+        .wiki-infobox img { max-width: 100%; height: auto; display: block; margin: 0 auto 15px; border-radius: 4px; }
+        .wiki-infobox-row { display: flex; border-bottom: 1px solid #eeeeee; padding: 10px 0; }
+        .wiki-infobox-row:last-child { border-bottom: none; }
+        .wiki-infobox-label { font-weight: bold; width: 40%; color: var(--text-main); }
+        .wiki-infobox-data { width: 60%; color: var(--text-muted); }
+        .wiki-infobox-data a { color: #8B0000; text-decoration: none; font-weight: 600; }
+        .wiki-infobox-data a:hover { text-decoration: underline; }
+
+        .img-float-right { float: right; margin: 8px 0 20px 25px; max-width: 220px; width: 100%; border-radius: 6px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+        .clearfix::after { content: ""; clear: both; display: table; }
+        
+        .wiki-section-title {
+            font-size: 1.8rem; color: #111; border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px; margin-top: 50px; margin-bottom: 20px;
+        }
+
+        /* Galería alineada (vertical + horizontal) con tamaño controlado y click para zoom */
+        .poster-gallery {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 25px;
+            margin: 35px 0;
+            flex-wrap: wrap;
+        }
+        .poster-card {
+            text-align: center;
+            cursor: zoom-in;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .poster-card:hover {
+            transform: translateY(-4px);
+        }
+        .poster-card img {
+            height: 310px;
+            width: auto;
+            max-width: 100%;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+            border: 1px solid #ddd;
+            display: block;
+        }
+        .poster-caption {
+            font-size: 0.8rem;
+            color: #666;
+            margin-top: 8px;
+            font-family: monospace;
+        }
+
+        /* Modal Lightbox para hacer zoom al dar clic */
+        .lightbox-modal {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            box-sizing: border-box;
+            cursor: zoom-out;
+        }
+        .lightbox-modal.active {
+            display: flex;
+        }
+        .lightbox-modal img {
+            max-width: 92%;
+            max-height: 90vh;
+            border-radius: 6px;
+            box-shadow: 0 0 30px rgba(0,0,0,0.6);
+            object-fit: contain;
+        }
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 35px;
+            color: #fff;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            line-height: 1;
+        }
+
+        /* Contenedor responsivo de YouTube */
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            max-width: 800px;
+            margin: 35px auto;
+            border-radius: 10px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+            background: #000;
+        }
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        @media (max-width: 768px) {
+            .wiki-infobox, .img-float-right { float: none; width: 100%; max-width: 100%; margin: 0 0 30px 0; box-sizing: border-box; }
+            .poster-card img { height: auto; max-height: 360px; }
+        }
+    </style>
+</head>
+<body>
+
+    <main class="wiki-container" style="padding-top: 120px; max-width: 1000px; margin: 0 auto; padding-left: 20px; padding-right: 20px;">
+        
+        <!-- Banner superior (sugerencia de archivo: banner_ryker_hd.jpg) -->
+        <div style="text-align: center; margin-bottom: 40px; width: 100%;">
+             <img src="banner_ryker_hd.jpg" alt="RYKER - Entre dos mundos Banner" style="width: 100%; max-width: 100%; height: auto; object-fit: cover; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); display: block;">
+        </div>
+
+        <header style="position: static; background: transparent; border: none; padding: 0; margin-bottom: 30px; display: block;">
+            <span style="color: #8B0000; font-family: monospace; letter-spacing: 3px; font-weight: 600;">UNIVERSO GDM • OBRA ORIGINAL</span>
+            <h1 style="font-size: clamp(2.5rem, 5vw, 3.5rem); font-weight: 800; margin: 10px 0;">RYKER: ENTRE DOS MUNDOS</h1>
+        </header>
+
+        <div class="content-body" style="font-size: 1.05rem; line-height: 1.8; color: #333;">
+            
+            <!-- Cuadro lateral (Infobox) -->
+            <div class="wiki-infobox">
+                <div class="wiki-infobox-title">Ryker: Entre dos mundos</div>
+                <img src="ryker_cover.jpg" alt="Ryker Portada Oficial">
+                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Creador</div><div class="wiki-infobox-data"><a href="angel-cruger.html">Angel Cruger</a></div></div>
+                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Universo</div><div class="wiki-infobox-data"><a href="gdm.html">Universo GDM</a> (God, Devil and Me)</div></div>
+                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Producción</div><div class="wiki-infobox-data">NOTKOMO / <a href="onestudios.html">ONESTUDIO</a></div></div>
+                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Género</div><div class="wiki-infobox-data">Fantasía Oscura, Acción, Sobrenatural</div></div>
+                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Personajes clave</div><div class="wiki-infobox-data">Ryker, Stolas, Rey Demonio</div></div>
+                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Episodio Piloto</div><div class="wiki-infobox-data"><em>El despertar del poder oculto</em></div></div>
+                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Capítulos</div><div class="wiki-infobox-data">Vol. #0, #1 y #2</div></div>
+            </div>
+
+            <!-- Tabla de contenidos -->
+            <div class="wiki-toc" style="background: #f9f9f9; border: 1px solid #e0e0e0; border-left: 4px solid #8B0000; padding: 20px 25px; border-radius: 4px; margin: 30px 0; max-width: 400px;">
+                <h2 style="margin-top: 0; font-size: 1rem; color: #333; text-transform: uppercase;">SUMARIO</h2>
+                <ul style="list-style: none; padding: 0; margin: 0;">
+                    <li style="margin-bottom: 8px;"><a href="#historia" style="color: #8B0000; text-decoration: none;">1. Ryker: Entre dos mundos</a></li>
+                    <li style="margin-bottom: 8px;"><a href="#estreno" style="color: #8B0000; text-decoration: none;">2. Pósteres Oficiales y Sinopsis</a></li>
+                    <li style="margin-bottom: 8px;"><a href="#amv" style="color: #8B0000; text-decoration: none;">3. AMV Oficial y Avance</a></li>
+                    <li><a href="#desarrollo" style="color: #8B0000; text-decoration: none;">4. Desarrollo y Producción del Piloto</a></li>
+                </ul>
+            </div>
+            <div style="clear: both;"></div>
+
+            <!-- Sección 1: Historia exclusiva de Ryker con imagen a la derecha -->
+            <h2 class="wiki-section-title" id="historia">Ryker: Entre dos mundos</h2>
+            <div class="clearfix">
+                <img src="ryker_cover.jpg" alt="Ryker Portada" class="img-float-right">
+                <p><strong>Ryker entre dos mundos:</strong> Ryker es el hijo del Rey Demonio, que vive en el Inframundo/Infierno. Debe enfrentar las terribles consecuencias de ser el hijo de un regente infernal y solo contará con un aliado: Stolas, su gran guardián y amigo. Ryker abandonará el reino de su padre para enfrentarse a los peligros del infierno en búsqueda de lograr atravesar al mundo de los humanos. Su padre lo explota debido a que él es el único capaz de despertar un poder antiguo de las leyendas, y con ello abrir un portal entre ambos mundos. No hay más información al respecto pero se sabe que cuenta con un capítulo #0, #1 y #2, recientemente con portadas presentadas.</p>
+            </div>
+
+            <!-- Sección 2: Póster vertical + imagen horizontal alineadas con zoom al clickear + sinopsis -->
+            <h2 class="wiki-section-title" id="estreno">Pósteres Oficiales y Sinopsis</h2>
+            
+            <div class="poster-gallery">
+                <div class="poster-card" onclick="openLightbox('ryker_poster_estreno.jpg')">
+                    <img src="ryker_poster_estreno.jpg" alt="Póster Oficial Episodio Piloto - Ryker">
+                    <div class="poster-caption">🔍 Clic para ampliar póster oficial</div>
+                </div>
+                <div class="poster-card" onclick="openLightbox('ryker_cinebra_banner.jpg')">
+                    <img src="ryker_cinebra_banner.jpg" alt="Ryker Entre Dos Mundos - CINEBRA">
+                    <div class="poster-caption">🔍 Clic para ampliar arte promocional</div>
+                </div>
+            </div>
+
+            <p>Ryker es un joven mitad demonio mitad humano, que deberá encontrar la manera de sobrevivir en su prisión en el infierno. Siendo hijo del rey demonio y durante un entrenamiento que casi acaba con su vida, logra despertar en él un poder oculto que será el detonante de una búsqueda frenética por el control para dominar el mundo humano. La historia nos narra la dualidad que puede residir en una persona que carga con una responsabilidad de lidiar con quien cree que es, y quien decide ser, en un mundo que parece querer acabar con él a cada instante.</p>
+
+            <!-- Sección 3: Video de YouTube incrustado -->
+            <h2 class="wiki-section-title" id="amv">AMV Oficial y Avance</h2>
+            <div class="video-wrapper">
+                <iframe 
+                    src="https://www.youtube.com/embed/EoKmbD5kPEw?rel=0" 
+                    title="Ryker Entre Dos Mundos - AMV Oficial (Angel Cruger - CINEBRA)" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <!-- Sección 4: Historia del desarrollo del proyecto -->
+            <h2 class="wiki-section-title" id="desarrollo">Desarrollo y Producción del Piloto</h2>
+            <div class="clearfix">
+                <p>Comenzó como una historia independiente en 2022, pero a raíz de un comentario en 2023 de una compañera de trabajo fue que se desarrolló la historia, pues me cuestioné por qué no hacía más historias a pesar de estar trabajando en otras; tenía tiempo sin hacer algo nuevo y original, terminando con un borrador muy largo que originó una división para que fluyera mejor la historia y así nació el capítulo <strong>Vol. #0</strong> y <strong>Vol. #1</strong>.</p>
+                <p>Estos se pulieron hasta 2025, donde la historia ya había alcanzado la madurez suficiente y se habían integrado las imágenes que lo acompañarían en una primera versión algo limitadas, pero tras subir el <strong>AMV oficial</strong> con la canción de <strong><a href="GDM_Musica.html" style="color: #8B0000; font-weight: 600; text-decoration: none;">Angel Cruger - CINEBRA</a></strong> y tener buena recepción en redes sociales, fue que me animé a mostrar el avance en el que había estado trabajando en esta animación.</p>
+                <p>Es un capítulo piloto que muestra momentos clave de la historia de Ryker con el título oficial <strong><em>"El despertar del poder oculto"</em></strong>. El presupuesto para esta animación fue muy ajustado, y los tiempos también, pero me ayudó el haber podido despejarme un poco de otras actividades para poder realizar esta primera adaptación, eso sí, con una fase de desarrollo algo atropellada y muy larga...</p>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Lightbox Modal para ampliar imágenes -->
+    <div id="lightboxModal" class="lightbox-modal" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightboxImg" src="" alt="Vista ampliada">
+    </div>
+
+    <footer style="text-align: center; padding: 40px; margin-top: 50px; font-family: monospace; color: #888;">
+        &copy; 2026 <a href="index.html" style="color: inherit;">NOTKOMO NETWORKS</a>
+    </footer>
+
+    <script src="menu.js"></script>
+    <script>
+        function openLightbox(src) {
+            const modal = document.getElementById('lightboxModal');
+            const img = document.getElementById('lightboxImg');
+            img.src = src;
+            modal.classList.add('active');
+        }
+        function closeLightbox() {
+            document.getElementById('lightboxModal').classList.remove('active');
+        }
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') closeLightbox();
+        });
+    </script>
+</body>
+                                                                                                                                                                      </html>
