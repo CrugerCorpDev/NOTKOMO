@@ -17,48 +17,11 @@
             padding-top: 70px; 
         }
 
-        /* === 1. MENÚ === */
-        .top-menu { 
-            position: fixed; top: 0; left: 0; width: 100%; height: 70px; display: flex; 
-            justify-content: space-between; align-items: center; padding: 0 40px; 
-            background: #0a0f24; 
-            border-bottom: 1px solid rgba(255,255,255,0.1); z-index: 1000; box-sizing: border-box; 
-        }
-        .logo-link { text-decoration: none; display: flex; align-items: center; }
-        .logo-text { color: #fff; font-size: 1.2rem; font-weight: 800; letter-spacing: 2px; display: flex; align-items: center; }
-        .logo-divider { color: #555; margin: 0 15px; font-weight: 300; }
-        .logo-sub { color: #aaa; font-size: 0.9rem; font-weight: 400; letter-spacing: 1px; text-transform: uppercase; }
-        
-        .menu-links { display: flex; gap: 30px; margin-right: 30px; }
-        .nav-link { color: #aaa; text-decoration: none; font-size: 0.85rem; font-weight: 700; letter-spacing: 1px; transition: color 0.3s; }
-        .nav-link:hover, .nav-link.active { color: #3E8BFF; }
-        
-        .hamburger-btn { display: flex; background: none; border: none; cursor: pointer; flex-direction: column; gap: 5px; }
-        .hamburger-btn span { display: block; width: 25px; height: 2px; background-color: #fff; transition: 0.3s; }
-
-        /* === MENÚ LATERAL === */
-        .side-menu { position: fixed; top: 0; right: -300px; width: 280px; height: 100vh; background: #0b1120; z-index: 2000; transition: right 0.4s ease; border-left: 1px solid rgba(62,139,255,0.1); padding: 40px 20px; box-sizing: border-box; }
-        .side-menu.open { right: 0; }
-        .side-menu-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 1500; display: none; }
-        .side-menu-overlay.show { display: block; }
-        .close-menu-btn { position: absolute; top: 20px; right: 25px; background: none; border: none; color: #fff; font-size: 2rem; cursor: pointer; }
-        .side-nav-list { list-style: none; padding: 0; margin-top: 40px; }
-        .side-nav-list li { margin-bottom: 20px; }
-        .side-nav-list a { color: #aaa; text-decoration: none; font-size: 1rem; font-weight: 600; text-transform: uppercase; transition: color 0.3s; }
-        .side-nav-list a:hover { color: #3E8BFF; }
-        .side-menu-title { color: #3E8BFF; font-family: monospace; font-size: 0.85rem; letter-spacing: 3px; border-bottom: 1px solid rgba(62,139,255,0.2); padding-bottom: 10px; margin-bottom: 20px; }
-
-        @media (max-width: 768px) {
-            .menu-links { display: none; }
-            .top-menu { padding: 0 20px; }
-            .logo-divider, .logo-sub { display: none; /* Oculta el texto extra en celular para no desbordar */ }
-        }
-
         /* === 2. CABECERA DE LA SECCIÓN === */
         .bitacora-header {
             position: relative; 
             width: 100%;
-            padding: 40px 20px 20px 20px; /* Reducido drásticamente para eliminar espacio en blanco */
+            padding: 110px 20px 20px 20px; /* Espacio para barra fija de menu.js */
             background: var(--bg-alt, #f8f9fa); 
             box-sizing: border-box; 
             /* Se eliminó el border-bottom */
@@ -183,44 +146,7 @@
 </head>
 <body>
 
-    <nav class="top-menu">
-        <a href="index.html" class="logo-link">
-            <span class="logo-text">
-                NOTKOMO <span style="font-weight: 300; margin-left: 5px;">NETWORKS</span>
-                <span class="logo-divider">|</span>
-                <span class="logo-sub">Angel Curiosidades</span>
-            </span>
-        </a>
-        
-        <div style="display: flex; align-items: center;">
-            <div class="menu-links">
-                <a href="index.html" class="nav-link">INICIO</a>
-                <a href="bitacora.html" class="nav-link active">NOTICIAS</a>
-                <a href="angel-cruger.html" class="nav-link">ANGEL CRUGER</a>
-            </div>
-            <button class="hamburger-btn" aria-label="Abrir menú" onclick="toggleMobileMenu()">
-                <span></span><span></span><span></span>
-            </button>
-        </div>
-    </nav>
-
-    <div class="side-menu-overlay" id="side-overlay" onclick="toggleMobileMenu()"></div>
-    <aside class="side-menu" id="side-menu">
-        <button class="close-menu-btn" onclick="toggleMobileMenu()" aria-label="Cerrar menú">×</button>
-        <div class="side-menu-content">
-            <h3 class="side-menu-title">DIRECTORIO</h3>
-            <ul class="side-nav-list">
-                <li><a href="index.html">Página Principal</a></li>
-                <li><a href="bitacora.html">Bitácora de Notas</a></li>
-                <li><a href="angel-cruger.html">Angel Cruger</a></li>
-                <li><a href="angel-curiosidades.html">Angel Curiosidades</a></li>
-                <li><a href="gdm.html">God, Devil and Me</a></li>
-                <li><a href="red-rainbow.html">Red Rainbow</a></li>
-                <li><a href="fundacion-dws.html">Fundación DWS</a></li>
-                <li><a href="movail.html">Movail</a></li>
-            </ul>
-        </div>
-    </aside>
+    <script src="menu.js"></script>
 
     <div class="bitacora-header">
         <div class="header-content">
@@ -254,11 +180,6 @@
     </footer>
 
     <script>
-        function toggleMobileMenu() {
-            document.getElementById('side-menu').classList.toggle('open');
-            document.getElementById('side-overlay').classList.toggle('show');
-        }
-
         const repo = "CrugerCorpDev/NOTKOMO";
         const contenedor = document.getElementById('feed-noticias');
         const urlParams = new URLSearchParams(window.location.search);
