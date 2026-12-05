@@ -23,7 +23,7 @@ document.addEventListener("DOMContentLoaded", () => {
             <div class="sidebar-title">NOTKOMO NETWORKS</div>
             
             <a href="index.html" ${isActive('index.html')}>► NOTKOMO (Home)</a>
-            <a href="contacto.html">CONTACTO</a>
+            <a href="contacto.html" ${isActive('index.html')}>► CONTACTO</a>
             <a href="angel-curiosidades.html" ${isActive('angel-curiosidades.html')}>► Angel Curiosidades</a>
             <a href="onestudios.html" ${isActive('onestudios.html')}>► ONESTUDIOS</a>
             <a href="angel-cruger.html" ${isActive('angel-cruger.html')}>► Angel Cruger</a>
