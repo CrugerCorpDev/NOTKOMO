@@ -35,7 +35,6 @@
             padding-bottom: 10px; margin-top: 50px; margin-bottom: 20px;
         }
 
-
         /* === SECCIÓN DESTACADA: VIDEO IZQUIERDA + DESCRIPCIÓN DERECHA === */
         .gdm-featured-split {
             display: grid;
@@ -103,7 +102,7 @@
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+            transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
         }
         .song-card img {
             width: 100%;
@@ -111,6 +110,7 @@
             display: block;
             margin: 0 auto 10px;
             border-radius: 3px;
+            transition: filter 0.22s ease;
         }
         .song-card .song-title {
             font-size: 0.85rem;
@@ -120,7 +120,17 @@
             text-decoration: none;
             display: block;
         }
-        /* Canciones disponibles (borde azul + iluminación al pasar el cursor) */
+        /* Iluminación al pasar el cursor en los 20 cuadros */
+        .song-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 0 18px rgba(85, 26, 139, 0.35), 0 6px 16px rgba(0, 0, 0, 0.14);
+            background-color: #faf7ff;
+        }
+        .song-card:hover img {
+            filter: brightness(1.08);
+        }
+
+        /* Canciones disponibles (borde azul + iluminación azul intensa al pasar el cursor) */
         .song-card.available {
             border-color: #1D74F5;
             box-shadow: 0 3px 10px rgba(29, 116, 245, 0.14);
@@ -135,11 +145,37 @@
         .song-card.available:hover {
             transform: translateY(-4px);
             border-color: #3E8BFF;
-            box-shadow: 0 0 18px rgba(62, 139, 255, 0.55), 0 6px 16px rgba(29, 116, 245, 0.25);
-            background-color: #f7fbff;
+            box-shadow: 0 0 20px rgba(62, 139, 255, 0.65), 0 6px 18px rgba(29, 116, 245, 0.28);
+            background-color: #f4f9ff;
         }
         .song-card.unavailable {
-            opacity: 0.92;
+            opacity: 0.94;
+        }
+
+        /* === DESCRIPCIÓN DESGLOSADA DE "MOMENTOS" === */
+        .momentos-breakdown {
+            background: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            border-left: 4px solid #551A8B;
+            border-radius: 6px;
+            padding: 22px 26px;
+            margin: 28px 0;
+        }
+        .momentos-breakdown h4 {
+            margin: 0 0 14px 0;
+            font-size: 1.15rem;
+            color: #551A8B;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+        }
+        .momentos-breakdown p {
+            margin: 0 0 14px 0;
+            font-size: 0.98rem;
+            line-height: 1.75;
+            color: #333;
+        }
+        .momentos-breakdown p:last-child {
+            margin-bottom: 0;
         }
 
         @media (max-width: 900px) {
@@ -206,8 +242,8 @@
                     </iframe>
                 </div>
                 <div class="gdm-featured-desc">
-                    <p><strong>GDM Música</strong> es el espacio sonoro independiente creado por <strong>Angel Cruger</strong> dentro del universo de <em>God, Devil and Me</em>. Cada pista nace como una extensión emocional y narrativa de sus historias, fusionando rock alternativo, electrónica, grunge y matices melódicos oscuros.</p>
-                    <p>Escucha aquí el estreno destacado <strong><em>Estrellas en este Infierno</em></strong> y explora más abajo el catálogo oficial de composiciones y lanzamientos disponibles en los canales oficiales.</p>
+                    <p><strong>GDM Música</strong> es el Sello de Producción Musical Personal (SPMP) que desarrolla junto con <strong>ONESTUDIOS</strong> esta propuesta dentro de <em>God, Devil and Me</em> (en su apartado de Música), contando con alrededor de 20 canciones originales con sonidos de rock, pop, hard core y metal.</p>
+                    <p>Escucha aquí el estreno destacado <strong><em>Estrellas en este Infierno</em></strong>. Asimismo, el tema <strong><em>CINEBRA</em></strong> puede escucharse en adelanto en algunos promocionales y en el AMV de la animación original <a href="ryker.html" style="color: #551A8B; font-weight: 700; text-decoration: underline;">RYKER - Entre dos mundos</a>, ya que algunas canciones se desarrollaron para presentar otros proyectos o como complementos.</p>
                 </div>
             </div>
 
@@ -215,6 +251,7 @@
             <div class="clearfix">
                 <p><strong>GDM Música</strong> es la división sonora y <strong>Sello de Producción Musical Personal (SPMP)</strong> derivado del estudio y universo creativo <strong><a href="gdm.html" style="color: #551A8B; font-weight: 600; text-decoration: none;">God, Devil and Me</a></strong>, fundado y operado de manera independiente por <strong><a href="angel-cruger.html" style="color: #551A8B; font-weight: 600; text-decoration: none;">Angel Cruger</a></strong>. A diferencia de una disquera tradicional enfocada en la comercialización masiva, el modelo SPMP funciona como un laboratorio creativo autónomo diseñado para producir, resguardar y publicar obras musicales bajo control artístico absoluto.</p>
                 <p>Nacido en estrecha sinergia con <strong>OneSTUDIO</strong> y el ecosistema visual de GDM, este sello permite a Cruger integrar composición lírica, ejecución instrumental y diseño sonoro digital sin ataduras a fórmulas comerciales convencionales, sirviendo tanto para musicalizar proyectos audiovisuales propios como para lanzar producciones originales bajo su nombre artístico como solista.</p>
+                <p><strong>GDM</strong> es <em>God, Devil and Me</em> en su apartado de Música y, junto con <strong>ONESTUDIOS</strong>, impulsa esta propuesta con alrededor de 20 canciones originales donde destacan sonidos de rock, pop, hard core y metal. También el tema <strong><em>CINEBRA</em></strong> está disponible en adelanto en algunos promocionales y en el AMV de la animación original <a href="ryker.html" style="color: #551A8B; font-weight: 700; text-decoration: underline;">RYKER - Entre dos mundos</a>, ya que algunas canciones se desarrollaron para presentar otros proyectos o como complementos.</p>
             </div>
 
             <h2 class="wiki-section-title" id="produccion-musical">Producción Musical</h2>
@@ -232,7 +269,7 @@
 
                 <br>
 
-                <p>Actualmente, Angel Cruger ha compartido un total de <strong>8 canciones inéditas</strong> y ha mencionado haber desarrollado en este tiempo un total de <strong>20 canciones propias terminadas</strong>, siendo una de las más emblemáticas la de su álbum <strong><em>CINEBRA</em></strong>, que refleja un estilo propio marcado por una era del rock pesado y el grunge de principios de los 2010's.</p>
+                <p>Actualmente, Angel Cruger ha compartido un total de <strong>8 canciones inéditas</strong> y ha mencionado haber desarrollado en este tiempo un total de <strong>20 canciones propias terminadas</strong> (con sonidos de rock, pop, hard core y metal). Una de las más emblemáticas es <strong><em>CINEBRA</em></strong>, disponible en adelanto en algunos promocionales y en el AMV de la animación original <a href="ryker.html" style="color: #551A8B; font-weight: 700; text-decoration: underline;">RYKER - Entre dos mundos</a>, ya que algunas canciones se desarrollaron para presentar otros proyectos o como complementos.</p>
 
                 <br>
 
@@ -252,23 +289,11 @@
                     <h3 class="canciones-heading">CANCIONES</h3>
                     <p class="canciones-instruction">Las canciones disponibles se encuentran con la imagen a color o iluminada mientras que las que aparecen en colores blanco y negro todavía no están disponibles públicamente. Al seleccionar una (en el nombre) será redirigido a la canción publicada en YouTube.</p>
                     <div class="songs-grid">
-                    <div class="song-card available">
-                        <a href="https://www.youtube.com/watch?v=3kOYOuPuPpw" target="_blank" rel="noopener noreferrer" class="song-img-link" title="Escuchar Estrellas en este Infierno en YouTube">
-                            <img src="cover_cd_ac_color.jpg" alt="Estrellas en este Infierno">
-                        </a>
-                        <a href="https://www.youtube.com/watch?v=3kOYOuPuPpw" target="_blank" rel="noopener noreferrer" class="song-title">Estrellas en este Infierno</a>
-                    </div>
-                    <div class="song-card available">
-                        <a href="https://www.youtube.com/watch?v=PT8ih4ptg3U" target="_blank" rel="noopener noreferrer" class="song-img-link" title="Escuchar Momentos en YouTube">
-                            <img src="cover_cd_ac_color.jpg" alt="Momentos">
-                        </a>
-                        <a href="https://www.youtube.com/watch?v=PT8ih4ptg3U" target="_blank" rel="noopener noreferrer" class="song-title">Momentos</a>
-                    </div>
-                    <div class="song-card available">
-                        <a href="https://www.youtube.com/watch?v=EejV80Qhcug" target="_blank" rel="noopener noreferrer" class="song-img-link" title="Escuchar De tu querer en YouTube">
-                            <img src="cover_cd_ac_color.jpg" alt="De tu querer">
-                        </a>
-                        <a href="https://www.youtube.com/watch?v=EejV80Qhcug" target="_blank" rel="noopener noreferrer" class="song-title">De tu querer</a>
+                    <div class="song-card unavailable">
+                        <div class="song-img-wrap">
+                            <img src="cover_cd_ac_bn.jpg" alt="Ante el falso Dios">
+                        </div>
+                        <span class="song-title">Ante el falso Dios</span>
                     </div>
                     <div class="song-card unavailable">
                         <div class="song-img-wrap">
@@ -276,11 +301,17 @@
                         </div>
                         <span class="song-title">Cinebra</span>
                     </div>
-                    <div class="song-card unavailable">
-                        <div class="song-img-wrap">
-                            <img src="cover_cd_ac_bn.jpg" alt="Ante el falso Dios">
-                        </div>
-                        <span class="song-title">Ante el falso Dios</span>
+                    <div class="song-card available">
+                        <a href="https://www.youtube.com/watch?v=EejV80Qhcug" target="_blank" rel="noopener noreferrer" class="song-img-link" title="Escuchar De tu querer en YouTube">
+                            <img src="cover_cd_ac_color.jpg" alt="De tu querer">
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=EejV80Qhcug" target="_blank" rel="noopener noreferrer" class="song-title">De tu querer</a>
+                    </div>
+                    <div class="song-card available">
+                        <a href="https://www.youtube.com/watch?v=3kOYOuPuPpw" target="_blank" rel="noopener noreferrer" class="song-img-link" title="Escuchar Estrellas en este Infierno en YouTube">
+                            <img src="cover_cd_ac_color.jpg" alt="Estrellas en este Infierno">
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=3kOYOuPuPpw" target="_blank" rel="noopener noreferrer" class="song-title">Estrellas en este Infierno</a>
                     </div>
                     <div class="song-card unavailable">
                         <div class="song-img-wrap">
@@ -299,6 +330,18 @@
                             <img src="cover_cd_ac_bn.jpg" alt="Luz que se dobla">
                         </div>
                         <span class="song-title">Luz que se dobla</span>
+                    </div>
+                    <div class="song-card available">
+                        <a href="https://www.youtube.com/watch?v=PT8ih4ptg3U" target="_blank" rel="noopener noreferrer" class="song-img-link" title="Escuchar Momentos en YouTube">
+                            <img src="cover_cd_ac_color.jpg" alt="Momentos">
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=PT8ih4ptg3U" target="_blank" rel="noopener noreferrer" class="song-title">Momentos</a>
+                    </div>
+                    <div class="song-card unavailable">
+                        <div class="song-img-wrap">
+                            <img src="cover_cd_ac_bn.jpg" alt="On the boulevard">
+                        </div>
+                        <span class="song-title">On the boulevard</span>
                     </div>
                     <div class="song-card unavailable">
                         <div class="song-img-wrap">
@@ -338,6 +381,12 @@
                     </div>
                     <div class="song-card unavailable">
                         <div class="song-img-wrap">
+                            <img src="cover_cd_ac_bn.jpg" alt="The velvet cage">
+                        </div>
+                        <span class="song-title">The velvet cage</span>
+                    </div>
+                    <div class="song-card unavailable">
+                        <div class="song-img-wrap">
                             <img src="cover_cd_ac_bn.jpg" alt="Trono de papel">
                         </div>
                         <span class="song-title">Trono de papel</span>
@@ -347,18 +396,6 @@
                             <img src="cover_cd_ac_bn.jpg" alt="Zodíaco">
                         </div>
                         <span class="song-title">Zodíaco</span>
-                    </div>
-                    <div class="song-card unavailable">
-                        <div class="song-img-wrap">
-                            <img src="cover_cd_ac_bn.jpg" alt="On the boulevard">
-                        </div>
-                        <span class="song-title">On the boulevard</span>
-                    </div>
-                    <div class="song-card unavailable">
-                        <div class="song-img-wrap">
-                            <img src="cover_cd_ac_bn.jpg" alt="The velvet cage">
-                        </div>
-                        <span class="song-title">The velvet cage</span>
                     </div>
                     <div class="song-card unavailable">
                         <div class="song-img-wrap">
@@ -377,7 +414,18 @@
 
                 <br>
 
-                <p>Por mencionar alguna, Cruger comentó haber creado la canción <strong><em>Momentos</em></strong> para quien lucha contra la depresión o está pensando en el suicidio, buscando ayudar a entender a otros que no es un tema que se deba ignorar, pero sobre todo para darle fuerza y valor de continuar a quienes están pasando por momentos difíciles donde consideran que la única alternativa es acabar con su vida.</p>
+                <div class="momentos-breakdown">
+                    <h4>Sobre la canción "Momentos"</h4>
+                    <p><strong>Momentos</strong> forma parte del álbum de estudio independiente <em>Ecos Fractales</em> edición 2026 del creador de contenido <strong>Angel Cruger</strong>. Fue creada como parte de un mensaje para la prevención del suicidio, las adicciones y para aquellas personas que luchan contra la enfermedad silenciosa que es la depresión.</p>
+                    <p>El contenido aborda temas delicados para darle fortaleza a las personas de continuar luchando, de saber que hay algo más que vale la pena y por qué siempre que se habla del tema se minimiza, en vez de tratarlo como lo que es y dar esperanzas a quienes día a día luchan contra algo que sienten es más fuerte que ellos.</p>
+                    <p>Todos cargamos el peso de las decisiones, solo tú sabes el peso de lidiar con algo así y si necesitas ayuda, recuerda que puedes contactar con las autoridades y dependencias especializadas.</p>
+                    <p>Las buenas acciones se comparten.</p>
+                    <p><strong>GDM Música</strong> es el Sello de Producción Musical Personal (SPMP) el cual desarrolla junto con <strong>ONESTUDIOS</strong> esta propuesta, que cuenta con lyric oficial en el vídeo.</p>
+                    <p><strong>GDM</strong> es <em>God, Devil and Me</em> en su apartado de Música. <em>Momentos</em> fue creada en 2025 debido a una situación personal y se adaptó con el paso del tiempo para esta edición del álbum <em>Ecos Fractales</em>.</p>
+                    <p>Actualmente se cuenta con alrededor de 20 canciones originales entre las que destacan sonidos de rock, pop, hard core y metal. Puedes encontrar más información en <a href="https://www.NOTKOMO.space" target="_blank" rel="noopener noreferrer" style="color: #551A8B; font-weight: 600;">www.NOTKOMO.space</a> o en redes oficiales como <a href="https://www.facebook.com/AngelCuriosidadesOficial" target="_blank" rel="noopener noreferrer" style="color: #551A8B; font-weight: 600;">www.facebook.com/AngelCuriosidadesOficial</a> para conocer sobre este y otros proyectos.</p>
+                    <p>La traducción oficial de esta canción se encuentra en el Lyric (letra) del vídeo con el que fue creado, no se requieren subtítulos al español.</p>
+                    <p>Todos los derechos reservados.</p>
+                </div>
 
                 <br>
 
