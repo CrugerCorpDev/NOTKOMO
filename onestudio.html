@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONESTUDIO | NOTKOMO NETWORKS</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --one-blue: #3E8BFF;
+            --one-blue-soft: rgba(62, 139, 255, 0.06);
+        }
+
+        .wiki-infobox {
+            float: right; width: 320px; background-color: #f9f9f9; border: 1px solid var(--border-color, #e0e0e0);
+            padding: 15px; margin: 0 0 20px 30px; font-family: sans-serif; font-size: 0.85rem;
+            border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+        .wiki-infobox-title {
+            background-color: var(--one-blue); color: white; text-align: center;
+            font-weight: bold; padding: 12px; margin-bottom: 15px; font-size: 1.2rem;
+            border-radius: 4px; text-transform: uppercase; letter-spacing: 1px;
+        }
+        .wiki-infobox img { max-width: 100%; height: auto; display: block; margin: 0 auto 15px; border-radius: 4px; }
+        .wiki-infobox-row { display: flex; border-bottom: 1px solid #eeeeee; padding: 10px 0; }
+        .wiki-infobox-row:last-child { border-bottom: none; }
+        .wiki-infobox-label { font-weight: bold; width: 42%; color: var(--text-main, #222); }
+        .wiki-infobox-data { width: 58%; color: var(--text-muted, #555); word-break: break-word; }
+        .wiki-infobox-data a { color: #0645ad; text-decoration: none; }
+        .wiki-infobox-data a:hover { text-decoration: underline; }
+
+        .one-no-img {
+            width: 100%;
+            min-height: 180px;
+            border: 2px solid var(--one-blue);
+            border-radius: 6px;
+            background-color: var(--one-blue-soft);
+            color: var(--one-blue);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 16px;
+            box-sizing: border-box;
+            margin-bottom: 15px;
+        }
+        .one-no-img svg {
+            width: 38px;
+            height: 38px;
+            stroke: var(--one-blue);
+            margin-bottom: 8px;
+        }
+        .one-no-img span {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 0.85rem;
+            letter-spacing: 1.2px;
+        }
+
+        .one-banner-placeholder {
+            width: 100%;
+            padding: 36px 20px;
+            border: 2px solid var(--one-blue);
+            border-radius: 8px;
+            background-color: var(--one-blue-soft);
+            color: var(--one-blue);
+            text-align: center;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .one-banner-placeholder strong {
+            display: block;
+            font-size: 1rem;
+            letter-spacing: 2px;
+            margin-top: 6px;
+        }
+
+        .wiki-section-title {
+            font-size: 1.8rem; color: #111; border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px; margin-top: 50px; margin-bottom: 20px; clear: both;
+        }
+
+        .one-estado-aviso {
+            background: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            border-left: 4px solid var(--one-blue);
+            padding: 18px 22px;
+            border-radius: 4px;
+            margin: 25px 0;
+            font-size: 0.98rem;
+            color: #333;
+        }
+
+        @media (max-width: 768px) {
+            .wiki-infobox { float: none; width: 100%; max-width: 100%; margin: 0 0 30px 0; box-sizing: border-box; }
+        }
+    </style>
+</head>
+<body>
+
+    <main class="wiki-container" style="padding-top: 120px; max-width: 1000px; margin: 0 auto; padding-left: 20px; padding-right: 20px;">
+
+        <!-- Banner superior (si aún no tienes banner_onestudio.jpg, muestra indicador NO DISPONIBLE) -->
+        <div style="text-align: center; margin-bottom: 40px; width: 100%;">
+            <img src="banner_onestudio.jpg" alt="ONESTUDIO - Original NOTKOMO Entretenimiento STUDIO" style="width: 100%; max-width: 100%; height: auto; object-fit: cover; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); display: block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <div class="one-banner-placeholder" style="display:none;">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" style="width:36px; height:36px; stroke:var(--one-blue); margin:0 auto;">
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                    <line x1="3" y1="3" x2="21" y2="21"></line>
+                </svg>
+                <span>BANNER ONESTUDIO</span>
+                <strong>NO DISPONIBLE</strong>
+            </div>
+        </div>
+
+        <header style="position: static; background: transparent; border: none; padding: 0; margin-bottom: 30px; display: block;">
+            <span style="color: #3E8BFF; font-family: monospace; letter-spacing: 3px; font-weight: 600;">CASA DE PRODUCCIÓN MULTIMEDIOS PERSONAL (CPMP)</span>
+            <h1 style="font-size: clamp(2.5rem, 5vw, 3.5rem); font-weight: 800; margin: 10px 0;">ONESTUDIO</h1>
+        </header>
+
+        <div class="content-body" style="font-size: 1.05rem; line-height: 1.8; color: #333;">
+
+            <!-- Ficha lateral estilo gdm.html -->
+            <div class="wiki-infobox">
+                <div class="wiki-infobox-title">ONESTUDIO</div>
+                <img src="ficha_onestudio.jpg" alt="Ficha ONESTUDIO" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="one-no-img" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="3" y1="3" x2="21" y2="21"></line>
+                    </svg>
+                    <span>NO DISPONIBLE</span>
+                </div>
+                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Siglas</div><div class="wiki-infobox-data">ONE — Original NOTKOMO Entretenimiento STUDIO</div></div>
+                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Clasificación</div><div class="wiki-infobox-data">Casa de Producción Multimedios Personal (CPMP)</div></div>
+                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Fundador</div><div class="wiki-infobox-data"><a href="angel-cruger.html" style="color: #3E8BFF; font-weight: bold;">Angel Cruger</a></div></div>
+                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Red</div><div class="wiki-infobox-data"><a href="index.html" style="color: #3E8BFF; font-weight: 600;">NOTKOMO NETWORKS</a></div></div>
+                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Áreas</div><div class="wiki-infobox-data">Fotografía, sesiones, guion, iluminación, filmación y video</div></div>
+                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Directorio</div><div class="wiki-infobox-data"><a href="https://cine.directoriobajacreativa.com/listing/angel-cruger/" target="_blank" rel="noopener">Directorio Baja Creativa</a></div></div>
+                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Estado</div><div class="wiki-infobox-data">Información en desarrollo</div></div>
+            </div>
+
+            <!-- Sumario -->
+            <div class="wiki-toc" style="background: #f9f9f9; border: 1px solid #e0e0e0; border-left: 4px solid #3E8BFF; padding: 20px 25px; border-radius: 4px; margin: 30px 0; max-width: 400px;">
+                <h2 style="margin-top: 0; font-size: 1rem; color: #333; text-transform: uppercase;">SUMARIO</h2>
+                <ul style="list-style: none; padding: 0; margin: 0;">
+                    <li style="margin-bottom: 8px;"><a href="#que-es" style="color: #0645ad; text-decoration: none;">1. ¿Qué es ONESTUDIO?</a></li>
+                    <li style="margin-bottom: 8px;"><a href="#produccion" style="color: #0645ad; text-decoration: none;">2. Fotografía, video y producción</a></li>
+                    <li style="margin-bottom: 8px;"><a href="#vinculos" style="color: #0645ad; text-decoration: none;">3. Vínculos con proyectos y directorio</a></li>
+                    <li><a href="#desarrollo" style="color: #0645ad; text-decoration: none;">4. Documentación en desarrollo</a></li>
+                </ul>
+            </div>
+            <div style="clear: both;"></div>
+
+            <h2 class="wiki-section-title" id="que-es">¿Qué es ONESTUDIO?</h2>
+            <p>
+                <strong>ONESTUDIO</strong> es una <strong>Casa de Producción Multimedios Personal (CPMP)</strong> dentro del ecosistema de <a href="index.html" style="color: #3E8BFF; font-weight: 600; text-decoration: none;">NOTKOMO NETWORKS</a>. Las siglas <strong>ONE</strong> corresponden a <strong>Original NOTKOMO Entretenimiento STUDIO</strong>, concebido como el primer estudio con el que se formalizaron contenidos de video y otras producciones vinculadas inicialmente a <a href="angel-curiosidades.html" style="color: #3E8BFF; font-weight: 600; text-decoration: none;">Angel Curiosidades</a>.
+            </p>
+
+            <h2 class="wiki-section-title" id="produccion">Fotografía, video y producción</h2>
+            <p>
+                Desde este espacio se desarrollan proyectos fotográficos, sesiones, trabajo de guion, iluminación, filmación y distintas dinámicas relacionadas con fotografía y video. Por su función como estudio de producción, se conecta de manera natural con diversas líneas y proyectos creativos impulsados dentro de la red.
+            </p>
+
+            <h2 class="wiki-section-title" id="vinculos">Vínculos con proyectos y directorio</h2>
+            <p>
+                Al haberse originado para formalizar producciones audiovisuales y de contenido alrededor de <a href="angel-curiosidades.html" style="color: #3E8BFF; font-weight: 600; text-decoration: none;">Angel Curiosidades</a>, ONESTUDIO mantiene relación con múltiples proyectos del entorno creativo de <a href="angel-cruger.html" style="color: #3E8BFF; font-weight: 600; text-decoration: none;">Angel Cruger</a> y del <a href="gdm.html" style="color: #3E8BFF; font-weight: 600; text-decoration: none;">Universo GDM</a>.
+            </p>
+            <p>
+                Asimismo, cuenta con vinculación a un perfil registrado en el directorio creativo de Baja California: <a href="https://cine.directoriobajacreativa.com/listing/angel-cruger/" target="_blank" rel="noopener" style="color: #0645ad;">https://cine.directoriobajacreativa.com/listing/angel-cruger/</a>.
+            </p>
+
+            <h2 class="wiki-section-title" id="desarrollo">Documentación en desarrollo</h2>
+            <div class="one-estado-aviso">
+                La información detallada sobre etapas, historial, procesos técnicos y producciones de <strong>ONESTUDIO</strong> se encuentra actualmente en desarrollo y se irá ampliando conforme se consolide y ordene la documentación de la red.
+            </div>
+
+        </div>
+    </main>
+
+    <footer style="text-align: center; padding: 40px; margin-top: 50px; font-family: monospace; color: #888;">
+        &copy; 2026 <a href="index.html" style="color: inherit;">NOTKOMO NETWORKS</a>
+    </footer>
+
+    <script src="menu.js"></script>
+</body>
+</html>
