@@ -35,21 +35,125 @@
             padding-bottom: 10px; margin-top: 50px; margin-bottom: 20px;
         }
 
-        .tracklist-grid {
+
+        /* === SECCIÓN DESTACADA: VIDEO IZQUIERDA + DESCRIPCIÓN DERECHA === */
+        .gdm-featured-split {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-            gap: 10px 25px;
-            background: #f9f9f9;
-            border: 1px solid #e0e0e0;
-            border-left: 4px solid #551A8B;
-            padding: 20px 25px 20px 40px;
-            border-radius: 6px;
-            margin: 20px 0;
+            grid-template-columns: 1.15fr 1fr;
+            gap: 28px;
+            align-items: center;
+            margin: 30px 0 45px;
         }
-        .tracklist-grid li {
-            margin-bottom: 6px;
-            font-style: italic;
+        .gdm-video-box {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16);
+            background: #000;
+        }
+        .gdm-video-box iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        .gdm-featured-desc p {
+            margin: 0 0 14px 0;
+            font-size: 0.98rem;
+            line-height: 1.75;
+            color: #333;
+        }
+        .gdm-featured-desc p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* === CATÁLOGO DE CANCIONES (5 EN 5) === */
+        .canciones-section {
+            margin: 35px 0 40px;
+        }
+        .canciones-heading {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #111;
+            margin: 0 0 6px 0;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        .canciones-instruction {
+            font-size: 0.85rem;
+            color: #555;
+            line-height: 1.55;
+            margin: 0 0 22px 0;
+        }
+        .songs-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 14px;
+        }
+        .song-card {
+            background: #ffffff;
+            border: 2px solid #111111;
+            border-radius: 6px;
+            padding: 12px 10px 14px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+        }
+        .song-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto 10px;
+            border-radius: 3px;
+        }
+        .song-card .song-title {
+            font-size: 0.85rem;
+            font-weight: 600;
             color: #222;
+            line-height: 1.35;
+            text-decoration: none;
+            display: block;
+        }
+        /* Canciones disponibles (borde azul + iluminación al pasar el cursor) */
+        .song-card.available {
+            border-color: #1D74F5;
+            box-shadow: 0 3px 10px rgba(29, 116, 245, 0.14);
+        }
+        .song-card.available .song-title {
+            color: #0b5ed7;
+            font-weight: 700;
+        }
+        .song-card.available .song-title:hover {
+            text-decoration: underline;
+        }
+        .song-card.available:hover {
+            transform: translateY(-4px);
+            border-color: #3E8BFF;
+            box-shadow: 0 0 18px rgba(62, 139, 255, 0.55), 0 6px 16px rgba(29, 116, 245, 0.25);
+            background-color: #f7fbff;
+        }
+        .song-card.unavailable {
+            opacity: 0.92;
+        }
+
+        @media (max-width: 900px) {
+            .gdm-featured-split {
+                grid-template-columns: 1fr;
+            }
+            .songs-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        @media (max-width: 560px) {
+            .songs-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
         }
 
         @media (max-width: 768px) { .wiki-infobox, .img-float-left, .img-float-right { float: none; width: 100%; max-width: 100%; margin: 0 0 30px 0; box-sizing: border-box; } }
@@ -90,6 +194,23 @@
             </div>
             <div style="clear: both;"></div>
 
+            <!-- Bloque destacado: Video a la izquierda + Descripción de GDM Música a la derecha -->
+            <div class="gdm-featured-split">
+                <div class="gdm-video-box">
+                    <iframe 
+                        src="https://www.youtube.com/embed/3kOYOuPuPpw?rel=0" 
+                        title="Angel Cruger - Estrellas en este Infierno" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        referrerpolicy="strict-origin-when-cross-origin" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="gdm-featured-desc">
+                    <p><strong>GDM Música</strong> es el espacio sonoro independiente creado por <strong>Angel Cruger</strong> dentro del universo de <em>God, Devil and Me</em>. Cada pista nace como una extensión emocional y narrativa de sus historias, fusionando rock alternativo, electrónica, grunge y matices melódicos oscuros.</p>
+                    <p>Escucha aquí el estreno destacado <strong><em>Estrellas en este Infierno</em></strong> y explora más abajo el catálogo oficial de composiciones y lanzamientos disponibles en los canales oficiales.</p>
+                </div>
+            </div>
+
             <h2 class="wiki-section-title" id="sello-spmp">GDM: Sello de Producción Musical Personal (SPMP)</h2>
             <div class="clearfix">
                 <p><strong>GDM Música</strong> es la división sonora y <strong>Sello de Producción Musical Personal (SPMP)</strong> derivado del estudio y universo creativo <strong><a href="gdm.html" style="color: #551A8B; font-weight: 600; text-decoration: none;">God, Devil and Me</a></strong>, fundado y operado de manera independiente por <strong><a href="angel-cruger.html" style="color: #551A8B; font-weight: 600; text-decoration: none;">Angel Cruger</a></strong>. A diferencia de una disquera tradicional enfocada en la comercialización masiva, el modelo SPMP funciona como un laboratorio creativo autónomo diseñado para producir, resguardar y publicar obras musicales bajo control artístico absoluto.</p>
@@ -127,27 +248,132 @@
 
                 <br>
 
-                <p>Entre las canciones que conforman su repertorio se encuentran:</p>
-                <ul class="tracklist-grid">
-                    <li>Cinebra</li>
-                    <li>Ante el falso Dios</li>
-                    <li>De tu querer</li>
-                    <li>Flor de metal</li>
-                    <li>La ley de la gran ciudad</li>
-                    <li>Luz que se dobla</li>
-                    <li>Momentos</li>
-                    <li>Rabia animal</li>
-                    <li>Redes</li>
-                    <li>Rencor y amor</li>
-                    <li>Rey de la conciencia</li>
-                    <li>Señor de las tormentas</li>
-                    <li>Soy un errante</li>
-                    <li>Trono de papel</li>
-                    <li>Zodíaco</li>
-                    <li>Estrellas en este Infierno</li>
-                    <li>On the boulevard</li>
-                    <li>The velvet cage</li>
-                </ul>
+                <div class="canciones-section">
+                    <h3 class="canciones-heading">CANCIONES</h3>
+                    <p class="canciones-instruction">Las canciones disponibles se encuentran con la imagen a color o iluminada mientras que las que aparecen en colores blanco y negro todavía no están disponibles públicamente. Al seleccionar una (en el nombre) será redirigido a la canción publicada en YouTube.</p>
+                    <div class="songs-grid">
+                    <div class="song-card available">
+                        <a href="https://www.youtube.com/watch?v=3kOYOuPuPpw" target="_blank" rel="noopener noreferrer" class="song-img-link" title="Escuchar Estrellas en este Infierno en YouTube">
+                            <img src="cover_cd_ac_color.jpg" alt="Estrellas en este Infierno">
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=3kOYOuPuPpw" target="_blank" rel="noopener noreferrer" class="song-title">Estrellas en este Infierno</a>
+                    </div>
+                    <div class="song-card available">
+                        <a href="https://www.youtube.com/watch?v=PT8ih4ptg3U" target="_blank" rel="noopener noreferrer" class="song-img-link" title="Escuchar Momentos en YouTube">
+                            <img src="cover_cd_ac_color.jpg" alt="Momentos">
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=PT8ih4ptg3U" target="_blank" rel="noopener noreferrer" class="song-title">Momentos</a>
+                    </div>
+                    <div class="song-card available">
+                        <a href="https://www.youtube.com/watch?v=EejV80Qhcug" target="_blank" rel="noopener noreferrer" class="song-img-link" title="Escuchar De tu querer en YouTube">
+                            <img src="cover_cd_ac_color.jpg" alt="De tu querer">
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=EejV80Qhcug" target="_blank" rel="noopener noreferrer" class="song-title">De tu querer</a>
+                    </div>
+                    <div class="song-card unavailable">
+                        <div class="song-img-wrap">
+                            <img src="cover_cd_ac_bn.jpg" alt="Cinebra">
+                        </div>
+                        <span class="song-title">Cinebra</span>
+                    </div>
+                    <div class="song-card unavailable">
+                        <div class="song-img-wrap">
+                            <img src="cover_cd_ac_bn.jpg" alt="Ante el falso Dios">
+                        </div>
+                        <span class="song-title">Ante el falso Dios</span>
+                    </div>
+                    <div class="song-card unavailable">
+                        <div class="song-img-wrap">
+                            <img src="cover_cd_ac_bn.jpg" alt="Flor de metal">
+                        </div>
+                        <span class="song-title">Flor de metal</span>
+                    </div>
+                    <div class="song-card unavailable">
+                        <div class="song-img-wrap">
+                            <img src="cover_cd_ac_bn.jpg" alt="La ley de la gran ciudad">
+                        </div>
+                        <span class="song-title">La ley de la gran ciudad</span>
+                    </div>
+                    <div class="song-card unavailable">
+                        <div class="song-img-wrap">
+                            <img src="cover_cd_ac_bn.jpg" alt="Luz que se dobla">
+                        </div>
+                        <span class="song-title">Luz que se dobla</span>
+                    </div>
+                    <div class="song-card unavailable">
+                        <div class="song-img-wrap">
+                            <img src="cover_cd_ac_bn.jpg" alt="Rabia animal">
+                        </div>
+                        <span class="song-title">Rabia animal</span>
+                    </div>
+                    <div class="song-card unavailable">
+                        <div class="song-img-wrap">
+                            <img src="cover_cd_ac_bn.jpg" alt="Redes">
+                        </div>
+                        <span class="song-title">Redes</span>
+                    </div>
+                    <div class="song-card unavailable">
+                        <div class="song-img-wrap">
+                            <img src="cover_cd_ac_bn.jpg" alt="Rencor y amor">
+                        </div>
+                        <span class="song-title">Rencor y amor</span>
+                    </div>
+                    <div class="song-card unavailable">
+                        <div class="song-img-wrap">
+                            <img src="cover_cd_ac_bn.jpg" alt="Rey de la conciencia">
+                        </div>
+                        <span class="song-title">Rey de la conciencia</span>
+                    </div>
+                    <div class="song-card unavailable">
+                        <div class="song-img-wrap">
+                            <img src="cover_cd_ac_bn.jpg" alt="Señor de las tormentas">
+                        </div>
+                        <span class="song-title">Señor de las tormentas</span>
+                    </div>
+                    <div class="song-card unavailable">
+                        <div class="song-img-wrap">
+                            <img src="cover_cd_ac_bn.jpg" alt="Soy un errante">
+                        </div>
+                        <span class="song-title">Soy un errante</span>
+                    </div>
+                    <div class="song-card unavailable">
+                        <div class="song-img-wrap">
+                            <img src="cover_cd_ac_bn.jpg" alt="Trono de papel">
+                        </div>
+                        <span class="song-title">Trono de papel</span>
+                    </div>
+                    <div class="song-card unavailable">
+                        <div class="song-img-wrap">
+                            <img src="cover_cd_ac_bn.jpg" alt="Zodíaco">
+                        </div>
+                        <span class="song-title">Zodíaco</span>
+                    </div>
+                    <div class="song-card unavailable">
+                        <div class="song-img-wrap">
+                            <img src="cover_cd_ac_bn.jpg" alt="On the boulevard">
+                        </div>
+                        <span class="song-title">On the boulevard</span>
+                    </div>
+                    <div class="song-card unavailable">
+                        <div class="song-img-wrap">
+                            <img src="cover_cd_ac_bn.jpg" alt="The velvet cage">
+                        </div>
+                        <span class="song-title">The velvet cage</span>
+                    </div>
+                    <div class="song-card unavailable">
+                        <div class="song-img-wrap">
+                            <img src="cover_cd_ac_bn.jpg" alt="******">
+                        </div>
+                        <span class="song-title">******</span>
+                    </div>
+                    <div class="song-card unavailable">
+                        <div class="song-img-wrap">
+                            <img src="cover_cd_ac_bn.jpg" alt="******">
+                        </div>
+                        <span class="song-title">******</span>
+                    </div>
+                    </div>
+                </div>
 
                 <br>
 
@@ -155,7 +381,7 @@
 
                 <br>
 
-                <p>Si quieres saber más sobre su música, estará disponible en diferentes plataformas de streaming como <strong>Spotify, Amazon Music, Apple Music</strong>, entre otros...</p>
+                <p>Si quieres saber más sobre su música y próximos estrenos, todas las canciones estarán disponibles en los <strong>canales oficiales</strong> de <strong>Angel Cruger</strong> y <strong>NOTKOMO NETWORKS</strong>.</p>
             </div>
 
         </div>
