@@ -68,49 +68,60 @@
             font-family: monospace;
         }
 
-        /* Fichas de personajes en columna (uno enseguida del otro) */
+        /* Fila horizontal de 5 personajes adaptativa en PC, tablet y móvil */
         .characters-column {
-            display: flex;
-            flex-direction: column;
-            gap: 35px;
+            display: grid;
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+            gap: 14px;
             margin-top: 25px;
             margin-bottom: 20px;
+            align-items: start;
         }
         .character-entry {
             background: #fafafa;
             border: 1px solid #e2e2e2;
-            border-left: 4px solid #8B0000;
+            border-top: 4px solid #8B0000;
             border-radius: 8px;
-            padding: 22px;
+            padding: 12px;
             box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            min-width: 0;
         }
         .character-sticker-box {
-            max-width: 340px;
-            margin: 0 auto 18px;
+            width: 100%;
+            margin: 0 auto 12px;
             text-align: center;
             cursor: zoom-in;
         }
         .character-sticker-box img {
             width: 100%;
+            aspect-ratio: 1 / 1;
             height: auto;
+            object-fit: cover;
             display: block;
-            border-radius: 8px;
-            box-shadow: 0 6px 18px rgba(0,0,0,0.18);
-            transition: transform 0.25s ease;
+            border-radius: 6px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.16);
+            transition: transform 0.2s ease;
         }
         .character-sticker-box:hover img {
-            transform: scale(1.02);
+            transform: scale(1.03);
+        }
+        .character-entry .poster-caption {
+            font-size: 0.68rem;
+            line-height: 1.3;
+            margin-top: 6px;
+            word-break: break-word;
         }
         .character-sheet-list {
             list-style: none;
             padding: 0;
             margin: 0;
-            font-size: 1rem;
-            line-height: 1.75;
+            font-size: 0.78rem;
+            line-height: 1.48;
             color: #222;
+            word-break: break-word;
         }
         .character-sheet-list li {
-            padding: 8px 0;
+            padding: 6px 0;
             border-bottom: 1px solid #eeeeee;
         }
         .character-sheet-list li:last-child {
@@ -178,7 +189,33 @@
         @media (max-width: 768px) {
             .wiki-infobox, .img-float-right { float: none; width: 100%; max-width: 100%; margin: 0 0 30px 0; box-sizing: border-box; }
             .poster-card img { height: auto; max-height: 360px; }
-            .character-sticker-box { max-width: 100%; }
+            .characters-column {
+                gap: 6px;
+                margin-top: 18px;
+            }
+            .character-entry {
+                padding: 6px;
+                border-radius: 5px;
+                border-top-width: 3px;
+            }
+            .character-sticker-box {
+                margin-bottom: 8px;
+            }
+            .character-sticker-box img {
+                border-radius: 4px;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.14);
+            }
+            .character-entry .poster-caption {
+                font-size: 0.52rem;
+                margin-top: 4px;
+            }
+            .character-sheet-list {
+                font-size: 0.54rem;
+                line-height: 1.32;
+            }
+            .character-sheet-list li {
+                padding: 4px 0;
+            }
         }
     </style>
 </head>
@@ -267,7 +304,7 @@
                 <p>Es un capítulo piloto que muestra momentos clave de la historia de Ryker con el título oficial <strong><em>"El despertar del poder oculto"</em></strong>. El presupuesto para esta animación fue muy ajustado, y los tiempos también, pero me ayudó el haber podido despejarme un poco de otras actividades para poder realizar esta primera adaptación, eso sí, con una fase de desarrollo algo atropellada y muy larga...</p>
             </div>
 
-            <!-- Sección 5: Fichas de Personajes en modo columna -->
+            <!-- Sección 5: Fichas de Personajes en fila de 5 columnas -->
             <h2 class="wiki-section-title" id="personajes">Personajes</h2>
             <div class="characters-column">
 
@@ -275,7 +312,7 @@
                 <div class="character-entry">
                     <div class="character-sticker-box" onclick="openLightbox('Ryker_ficha_sticker.png')">
                         <img src="Ryker_ficha_sticker.png" alt="Príncipe Ryker - 5° Círculo">
-                        <div class="poster-caption">🔍 Clic para ampliar ficha de Príncipe Ryker</div>
+                        <div class="poster-caption">🔍 Clic para ampliar</div>
                     </div>
                     <ul class="character-sheet-list">
                         <li><strong>Cargo / Relevancia:</strong> Príncipe / Protagonista — 5° Círculo</li>
@@ -288,7 +325,7 @@
                 <div class="character-entry">
                     <div class="character-sticker-box" onclick="openLightbox('Lestath_ficha_sticker.png')">
                         <img src="Lestath_ficha_sticker.png" alt="Rey Demonio Lestath - Rey del 5° Círculo">
-                        <div class="poster-caption">🔍 Clic para ampliar ficha de Rey Demonio Lestath</div>
+                        <div class="poster-caption">🔍 Clic para ampliar</div>
                     </div>
                     <ul class="character-sheet-list">
                         <li><strong>Cargo / Relevancia:</strong> Rey del 5° Círculo</li>
@@ -301,7 +338,7 @@
                 <div class="character-entry">
                     <div class="character-sticker-box" onclick="openLightbox('Stolas_ficha_sticker.png')">
                         <img src="Stolas_ficha_sticker.png" alt="Príncipe Stolas - Rey del 7° Círculo">
-                        <div class="poster-caption">🔍 Clic para ampliar ficha de Príncipe Stolas</div>
+                        <div class="poster-caption">🔍 Clic para ampliar</div>
                     </div>
                     <ul class="character-sheet-list">
                         <li><strong>Cargo / Relevancia:</strong> Rey del 7° Círculo</li>
@@ -314,7 +351,7 @@
                 <div class="character-entry">
                     <div class="character-sticker-box" onclick="openLightbox('Zarzeth_ficha_sticker.png')">
                         <img src="Zarzeth_ficha_sticker.png" alt="Zarzeth Tagoth - Comandante del Ejército Real 5° Círculo">
-                        <div class="poster-caption">🔍 Clic para ampliar ficha de Zarzeth Tagoth</div>
+                        <div class="poster-caption">🔍 Clic para ampliar</div>
                     </div>
                     <ul class="character-sheet-list">
                         <li><strong>Cargo / Relevancia:</strong> Comandante del Ejército Real — 5° Círculo</li>
@@ -327,7 +364,7 @@
                 <div class="character-entry">
                     <div class="character-sticker-box" onclick="openLightbox('Crystal_ficha_sticker.png')">
                         <img src="Crystal_ficha_sticker.png" alt="Crystal - Cazadora de demonios 5° Círculo">
-                        <div class="poster-caption">🔍 Clic para ampliar ficha de Crystal</div>
+                        <div class="poster-caption">🔍 Clic para ampliar</div>
                     </div>
                     <ul class="character-sheet-list">
                         <li><strong>Cargo / Relevancia:</strong> Cazadora de demonios — 5° Círculo</li>
