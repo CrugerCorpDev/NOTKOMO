@@ -68,6 +68,55 @@
             font-family: monospace;
         }
 
+        /* Fichas de personajes en columna (uno enseguida del otro) */
+        .characters-column {
+            display: flex;
+            flex-direction: column;
+            gap: 35px;
+            margin-top: 25px;
+            margin-bottom: 20px;
+        }
+        .character-entry {
+            background: #fafafa;
+            border: 1px solid #e2e2e2;
+            border-left: 4px solid #8B0000;
+            border-radius: 8px;
+            padding: 22px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        .character-sticker-box {
+            max-width: 340px;
+            margin: 0 auto 18px;
+            text-align: center;
+            cursor: zoom-in;
+        }
+        .character-sticker-box img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+            transition: transform 0.25s ease;
+        }
+        .character-sticker-box:hover img {
+            transform: scale(1.02);
+        }
+        .character-sheet-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            font-size: 1rem;
+            line-height: 1.75;
+            color: #222;
+        }
+        .character-sheet-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eeeeee;
+        }
+        .character-sheet-list li:last-child {
+            border-bottom: none;
+        }
+
         /* Modal Lightbox para hacer zoom al dar clic */
         .lightbox-modal {
             display: none;
@@ -129,6 +178,7 @@
         @media (max-width: 768px) {
             .wiki-infobox, .img-float-right { float: none; width: 100%; max-width: 100%; margin: 0 0 30px 0; box-sizing: border-box; }
             .poster-card img { height: auto; max-height: 360px; }
+            .character-sticker-box { max-width: 100%; }
         }
     </style>
 </head>
@@ -168,7 +218,8 @@
                     <li style="margin-bottom: 8px;"><a href="#historia" style="color: #8B0000; text-decoration: none;">1. Ryker: Entre dos mundos</a></li>
                     <li style="margin-bottom: 8px;"><a href="#estreno" style="color: #8B0000; text-decoration: none;">2. Pósteres Oficiales y Sinopsis</a></li>
                     <li style="margin-bottom: 8px;"><a href="#amv" style="color: #8B0000; text-decoration: none;">3. AMV Oficial y Avance</a></li>
-                    <li><a href="#desarrollo" style="color: #8B0000; text-decoration: none;">4. Desarrollo y Producción del Piloto</a></li>
+                    <li style="margin-bottom: 8px;"><a href="#desarrollo" style="color: #8B0000; text-decoration: none;">4. Desarrollo y Producción del Piloto</a></li>
+                    <li><a href="#personajes" style="color: #8B0000; text-decoration: none;">5. Personajes</a></li>
                 </ul>
             </div>
             <div style="clear: both;"></div>
@@ -216,6 +267,77 @@
                 <p>Es un capítulo piloto que muestra momentos clave de la historia de Ryker con el título oficial <strong><em>"El despertar del poder oculto"</em></strong>. El presupuesto para esta animación fue muy ajustado, y los tiempos también, pero me ayudó el haber podido despejarme un poco de otras actividades para poder realizar esta primera adaptación, eso sí, con una fase de desarrollo algo atropellada y muy larga...</p>
             </div>
 
+            <!-- Sección 5: Fichas de Personajes en modo columna -->
+            <h2 class="wiki-section-title" id="personajes">Personajes</h2>
+            <div class="characters-column">
+
+                <!-- 1. Príncipe Ryker -->
+                <div class="character-entry">
+                    <div class="character-sticker-box" onclick="openLightbox('Ryker_ficha_sticker.png')">
+                        <img src="Ryker_ficha_sticker.png" alt="Príncipe Ryker - 5° Círculo">
+                        <div class="poster-caption">🔍 Clic para ampliar ficha de Príncipe Ryker</div>
+                    </div>
+                    <ul class="character-sheet-list">
+                        <li><strong>Cargo / Relevancia:</strong> Príncipe / Protagonista — 5° Círculo</li>
+                        <li><strong>En la trama:</strong> Híbrido nacido entre humano y demonio cuya fuerza real es interior; busca escapar del tormento y el peso de su origen mientras despierta un poder oculto que otros codician.</li>
+                        <li><strong>Aparición:</strong> Capítulo Vol. #0 y Episodio Piloto.</li>
+                    </ul>
+                </div>
+
+                <!-- 2. Rey Demonio Lestath -->
+                <div class="character-entry">
+                    <div class="character-sticker-box" onclick="openLightbox('Lestath_ficha_sticker.png')">
+                        <img src="Lestath_ficha_sticker.png" alt="Rey Demonio Lestath - Rey del 5° Círculo">
+                        <div class="poster-caption">🔍 Clic para ampliar ficha de Rey Demonio Lestath</div>
+                    </div>
+                    <ul class="character-sheet-list">
+                        <li><strong>Cargo / Relevancia:</strong> Rey del 5° Círculo</li>
+                        <li><strong>En la trama:</strong> Padre severo de Ryker que impone miedo absoluto en su dominio y ve en el despertar de su hijo una pieza clave para sus propios planes de dominio e invasión.</li>
+                        <li><strong>Aparición:</strong> Capítulo Vol. #0 y Episodio Piloto.</li>
+                    </ul>
+                </div>
+
+                <!-- 3. Príncipe Stolas -->
+                <div class="character-entry">
+                    <div class="character-sticker-box" onclick="openLightbox('Stolas_ficha_sticker.png')">
+                        <img src="Stolas_ficha_sticker.png" alt="Príncipe Stolas - Rey del 7° Círculo">
+                        <div class="poster-caption">🔍 Clic para ampliar ficha de Príncipe Stolas</div>
+                    </div>
+                    <ul class="character-sheet-list">
+                        <li><strong>Cargo / Relevancia:</strong> Rey del 7° Círculo</li>
+                        <li><strong>En la trama:</strong> Figura sabia y aparentemente protectora que guía a Ryker entre libros, secretos y hechicería, aunque detrás de su cercanía esconde sus propias intenciones y cálculos.</li>
+                        <li><strong>Aparición:</strong> Capítulo Vol. #0 y Episodio Piloto.</li>
+                    </ul>
+                </div>
+
+                <!-- 4. Zarzeth Tagoth -->
+                <div class="character-entry">
+                    <div class="character-sticker-box" onclick="openLightbox('Zarzeth_ficha_sticker.png')">
+                        <img src="Zarzeth_ficha_sticker.png" alt="Zarzeth Tagoth - Comandante del Ejército Real 5° Círculo">
+                        <div class="poster-caption">🔍 Clic para ampliar ficha de Zarzeth Tagoth</div>
+                    </div>
+                    <ul class="character-sheet-list">
+                        <li><strong>Cargo / Relevancia:</strong> Comandante del Ejército Real — 5° Círculo</li>
+                        <li><strong>En la trama:</strong> Alto mando militar del círculo que encarna la disciplina y la fuerza armada del régimen frente a los conflictos y amenazas del entorno.</li>
+                        <li><strong>Aparición:</strong> Solo en el Episodio Piloto.</li>
+                    </ul>
+                </div>
+
+                <!-- 5. Crystal -->
+                <div class="character-entry">
+                    <div class="character-sticker-box" onclick="openLightbox('Crystal_ficha_sticker.png')">
+                        <img src="Crystal_ficha_sticker.png" alt="Crystal - Cazadora de demonios 5° Círculo">
+                        <div class="poster-caption">🔍 Clic para ampliar ficha de Crystal</div>
+                    </div>
+                    <ul class="character-sheet-list">
+                        <li><strong>Cargo / Relevancia:</strong> Cazadora de demonios — 5° Círculo</li>
+                        <li><strong>En la trama:</strong> Lamia cazarrecompensas ágil y despiadada que persigue a Ryker en el mercadillo buscando cobrar por su captura, hasta que la pelea y un collar maldito le cambian la jugada.</li>
+                        <li><strong>Aparición:</strong> Capítulo Vol. #0 y Episodio Piloto.</li>
+                    </ul>
+                </div>
+
+            </div>
+
         </div>
     </main>
 
@@ -245,4 +367,4 @@
         });
     </script>
 </body>
-                                                                                                                                                                      </html>
+</html>
