@@ -1,5 +1,11 @@
 https://notkomo.space/
 https://notkomo.space/index.html
+https://notkomo.space/noticias.html
+https://notkomo.space/lanzamientos.html
+https://notkomo.space/ryker.html
+https://notkomo.space/mi-mundo-en-caricatura.html
+https://notkomo.space/GDM_Musica.html
+https://notkomo.space/contacto.html
 https://notkomo.space/angel-curiosidades.html
 https://notkomo.space/angel-cruger.html
 https://notkomo.space/gdm.html
@@ -9,6 +15,10 @@ https://notkomo.space/movail.html
 https://notkomo.space/onestudios.html
 https://notkomo.space/bitacora.html
 https://notkomo.space/privacidad.html
+https://notkomo.space/nota-artbook-antologia-3.html
+https://notkomo.space/nota-recopilatorio-10-anos-curiosidades.html
+https://notkomo.space/archivo-produccion-proyectos.html
+https://notkomo.space/archivo-hitos-audiencia.html
 https://notkomo.space/bitacora.html?nota=2026-04-09-herramientas-freeware-de-cruger-corp-master-collect.md
 https://notkomo.space/bitacora.html?nota=2026-04-09-actualización-de-la-api-de-movail-pms.md
 https://notkomo.space/bitacora.html?nota=2026-04-09-la-dictadura-de-la-luz-investigación-sociocientífica.md
