@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>RYKER - Entre dos mundos | NOTKOMO NETWORKS</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
     <style>
         .wiki-infobox {
             float: right; width: 320px; background-color: #f9f9f9; border: 1px solid var(--border-color);
@@ -86,6 +86,16 @@
             box-shadow: 0 4px 12px rgba(0,0,0,0.05);
             min-width: 0;
         }
+        .character-name-heading {
+            font-size: clamp(0.72rem, 1.15vw, 1.02rem);
+            font-weight: 800;
+            color: #111;
+            text-align: center;
+            margin: 0 0 10px 0;
+            line-height: 1.25;
+            overflow-wrap: break-word;
+            word-break: normal;
+        }
         .character-sticker-box {
             width: 100%;
             margin: 0 auto 12px;
@@ -126,6 +136,220 @@
         }
         .character-sheet-list li:last-child {
             border-bottom: none;
+        }
+
+        /* Casting Crystal en tríptico azul navy */
+        .casting-triptych-box {
+            background-color: #0B1F3A;
+            color: #ffffff;
+            border: 2px solid #1E4E8C;
+            border-radius: 10px;
+            padding: 24px;
+            margin: 25px 0 30px;
+            box-shadow: 0 8px 24px rgba(11, 31, 58, 0.22);
+        }
+        .casting-header-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            padding-bottom: 14px;
+            margin-bottom: 20px;
+        }
+        .casting-header-bar h3 {
+            margin: 0;
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: #ffffff;
+        }
+        .casting-date-badge {
+            background-color: #163A6B;
+            border: 1px solid #5D9CEC;
+            color: #ffffff;
+            font-family: monospace;
+            font-size: 0.82rem;
+            font-weight: 700;
+            padding: 6px 12px;
+            border-radius: 5px;
+        }
+        .casting-triptych-grid {
+            display: grid;
+            grid-template-columns: 230px 1fr 1fr;
+            gap: 22px;
+            align-items: start;
+        }
+        .casting-left-col {
+            text-align: center;
+            cursor: zoom-in;
+        }
+        .casting-left-col img {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 2px solid rgba(255, 255, 255, 0.35);
+            display: block;
+        }
+        .casting-left-caption {
+            font-size: 0.75rem;
+            color: #dbeafe;
+            margin-top: 8px;
+            font-family: monospace;
+        }
+        .casting-col-text {
+            font-size: 0.92rem;
+            line-height: 1.65;
+            color: #ffffff;
+            min-width: 0;
+        }
+        .casting-col-text p {
+            margin: 0 0 12px 0;
+        }
+        .casting-col-text ul {
+            padding-left: 18px;
+            margin: 0;
+        }
+        .casting-col-text li {
+            margin-bottom: 10px;
+        }
+        .casting-col-text a {
+            color: #8CC2FF;
+            font-weight: 700;
+            text-decoration: underline;
+        }
+
+        /* Recuadro independiente azul navy para comunidad / fans */
+        .community-navy-box {
+            background-color: #0B1F3A;
+            color: #ffffff;
+            border: 2px solid #1E4E8C;
+            border-radius: 10px;
+            padding: 28px 24px;
+            margin: 28px 0 40px;
+            box-shadow: 0 8px 24px rgba(11, 31, 58, 0.22);
+        }
+        .community-big-title {
+            font-size: clamp(1.6rem, 3.6vw, 2.5rem);
+            font-weight: 800;
+            color: #ffffff;
+            text-align: center;
+            letter-spacing: 1.5px;
+            margin: 0 0 18px 0;
+            padding-bottom: 14px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+        }
+        .community-navy-content {
+            font-size: 0.96rem;
+            line-height: 1.72;
+            color: #ffffff;
+        }
+        .community-navy-content p {
+            margin: 0 0 14px 0;
+        }
+        .community-navy-content p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Ficha técnica de producción */
+        .production-spec-card {
+            background: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            border-left: 4px solid #8B0000;
+            border-radius: 8px;
+            padding: 20px 22px;
+            margin: 22px 0 30px;
+        }
+        .production-spec-card h3 {
+            margin: 0 0 14px 0;
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: #111;
+        }
+        .production-spec-row {
+            display: flex;
+            gap: 16px;
+            padding: 9px 0;
+            border-bottom: 1px solid #ebebeb;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        .production-spec-row:last-child {
+            border-bottom: none;
+        }
+        .production-spec-label {
+            width: 210px;
+            flex-shrink: 0;
+            font-weight: 700;
+            color: #111;
+        }
+        .production-spec-value {
+            flex: 1;
+            color: #333;
+            min-width: 0;
+        }
+        .production-spec-value a {
+            color: #8B0000;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .production-spec-value a:hover {
+            text-decoration: underline;
+        }
+
+        /* Contacto y prensa */
+        .contact-cta-box {
+            background: #fafafa;
+            border: 1px solid #e2e2e2;
+            border-radius: 8px;
+            padding: 22px;
+            margin: 25px 0 35px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+        .contact-cta-text {
+            flex: 1 1 320px;
+            margin: 0;
+            font-size: 0.98rem;
+            line-height: 1.65;
+            color: #333;
+        }
+        .btn-contacto-ryker {
+            display: inline-block;
+            background-color: #0B1F3A;
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 0.92rem;
+            padding: 12px 22px;
+            border-radius: 6px;
+            text-decoration: none;
+            border: 2px solid #0B1F3A;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+        .btn-contacto-ryker:hover {
+            background-color: #8B0000;
+            border-color: #8B0000;
+        }
+        .press-notice-box {
+            background: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            border-left: 4px solid #0B1F3A;
+            border-radius: 8px;
+            padding: 20px 22px;
+            margin: 20px 0 35px;
+            font-size: 0.98rem;
+            line-height: 1.75;
+            color: #333;
+        }
+        .press-notice-box p {
+            margin: 0 0 14px 0;
+        }
+        .press-notice-box p:last-child {
+            margin-bottom: 0;
         }
 
         /* Modal Lightbox para hacer zoom al dar clic */
@@ -186,6 +410,23 @@
             border: 0;
         }
 
+        @media (max-width: 860px) {
+            .casting-triptych-grid {
+                grid-template-columns: 1fr;
+            }
+            .casting-left-col {
+                max-width: 240px;
+                margin: 0 auto;
+            }
+            .production-spec-row {
+                flex-direction: column;
+                gap: 4px;
+            }
+            .production-spec-label {
+                width: auto;
+            }
+        }
+
         @media (max-width: 768px) {
             .wiki-infobox, .img-float-right { float: none; width: 100%; max-width: 100%; margin: 0 0 30px 0; box-sizing: border-box; }
             .poster-card img { height: auto; max-height: 360px; }
@@ -197,6 +438,11 @@
                 padding: 6px;
                 border-radius: 5px;
                 border-top-width: 3px;
+            }
+            .character-name-heading {
+                font-size: 0.56rem;
+                margin-bottom: 6px;
+                line-height: 1.2;
             }
             .character-sticker-box {
                 margin-bottom: 8px;
@@ -243,7 +489,7 @@
                 <div class="wiki-infobox-row"><div class="wiki-infobox-label">Universo</div><div class="wiki-infobox-data"><a href="gdm.html">Universo GDM</a> (God, Devil and Me)</div></div>
                 <div class="wiki-infobox-row"><div class="wiki-infobox-label">Producción</div><div class="wiki-infobox-data">NOTKOMO / <a href="onestudios.html">ONESTUDIO</a></div></div>
                 <div class="wiki-infobox-row"><div class="wiki-infobox-label">Género</div><div class="wiki-infobox-data">Fantasía Oscura, Acción, Sobrenatural</div></div>
-                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Personajes clave</div><div class="wiki-infobox-data">Ryker, Stolas, Rey Demonio</div></div>
+                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Personajes clave</div><div class="wiki-infobox-data">Príncipe Ryker, Rey Demonio Lestath, Príncipe Stolas, General Zazeth Tagoth, Crystal</div></div>
                 <div class="wiki-infobox-row"><div class="wiki-infobox-label">Episodio Piloto</div><div class="wiki-infobox-data"><em>El despertar del poder oculto</em></div></div>
                 <div class="wiki-infobox-row"><div class="wiki-infobox-label">Capítulos</div><div class="wiki-infobox-data">Vol. #0, #1 y #2</div></div>
             </div>
@@ -256,7 +502,10 @@
                     <li style="margin-bottom: 8px;"><a href="#estreno" style="color: #8B0000; text-decoration: none;">2. Pósteres Oficiales y Sinopsis</a></li>
                     <li style="margin-bottom: 8px;"><a href="#amv" style="color: #8B0000; text-decoration: none;">3. AMV Oficial y Avance</a></li>
                     <li style="margin-bottom: 8px;"><a href="#desarrollo" style="color: #8B0000; text-decoration: none;">4. Desarrollo y Producción del Piloto</a></li>
-                    <li><a href="#personajes" style="color: #8B0000; text-decoration: none;">5. Personajes</a></li>
+                    <li style="margin-bottom: 8px;"><a href="#personajes" style="color: #8B0000; text-decoration: none;">5. Personajes y Casting</a></li>
+                    <li style="margin-bottom: 8px;"><a href="#produccion-ficha" style="color: #8B0000; text-decoration: none;">6. Producción</a></li>
+                    <li style="margin-bottom: 8px;"><a href="#contacto-ryker" style="color: #8B0000; text-decoration: none;">7. Contáctanos</a></li>
+                    <li><a href="#prensa-ryker" style="color: #8B0000; text-decoration: none;">8. Prensa</a></li>
                 </ul>
             </div>
             <div style="clear: both;"></div>
@@ -310,6 +559,7 @@
 
                 <!-- 1. Príncipe Ryker -->
                 <div class="character-entry">
+                    <h3 class="character-name-heading">Príncipe Ryker</h3>
                     <div class="character-sticker-box" onclick="openLightbox('Ryker_ficha_sticker.png')">
                         <img src="Ryker_ficha_sticker.png" alt="Príncipe Ryker - 5° Círculo">
                         <div class="poster-caption">🔍 Clic para ampliar</div>
@@ -323,6 +573,7 @@
 
                 <!-- 2. Rey Demonio Lestath -->
                 <div class="character-entry">
+                    <h3 class="character-name-heading">Rey Demonio Lestath</h3>
                     <div class="character-sticker-box" onclick="openLightbox('Lestath_ficha_sticker.png')">
                         <img src="Lestath_ficha_sticker.png" alt="Rey Demonio Lestath - Rey del 5° Círculo">
                         <div class="poster-caption">🔍 Clic para ampliar</div>
@@ -336,6 +587,7 @@
 
                 <!-- 3. Príncipe Stolas -->
                 <div class="character-entry">
+                    <h3 class="character-name-heading">Príncipe Stolas</h3>
                     <div class="character-sticker-box" onclick="openLightbox('Stolas_ficha_sticker.png')">
                         <img src="Stolas_ficha_sticker.png" alt="Príncipe Stolas - Rey del 7° Círculo">
                         <div class="poster-caption">🔍 Clic para ampliar</div>
@@ -347,10 +599,11 @@
                     </ul>
                 </div>
 
-                <!-- 4. Zarzeth Tagoth -->
+                <!-- 4. General Zazeth Tagoth -->
                 <div class="character-entry">
+                    <h3 class="character-name-heading">General Zazeth Tagoth</h3>
                     <div class="character-sticker-box" onclick="openLightbox('Zarzeth_ficha_sticker.png')">
-                        <img src="Zarzeth_ficha_sticker.png" alt="Zarzeth Tagoth - Comandante del Ejército Real 5° Círculo">
+                        <img src="Zarzeth_ficha_sticker.png" alt="General Zazeth Tagoth - Comandante del Ejército Real 5° Círculo">
                         <div class="poster-caption">🔍 Clic para ampliar</div>
                     </div>
                     <ul class="character-sheet-list">
@@ -362,6 +615,7 @@
 
                 <!-- 5. Crystal -->
                 <div class="character-entry">
+                    <h3 class="character-name-heading">Crystal</h3>
                     <div class="character-sticker-box" onclick="openLightbox('Crystal_ficha_sticker.png')">
                         <img src="Crystal_ficha_sticker.png" alt="Crystal - Cazadora de demonios 5° Círculo">
                         <div class="poster-caption">🔍 Clic para ampliar</div>
@@ -373,6 +627,118 @@
                     </ul>
                 </div>
 
+            </div>
+
+            <!-- Recuadro azul navy en tríptico: Casting Crystal (de fans para fans) -->
+            <div class="casting-triptych-box" id="casting-crystal">
+                <div class="casting-header-bar">
+                    <h3>Casting Confirmado — Voz para Crystal (De fans para fans)</h3>
+                    <span class="casting-date-badge">28 de Noviembre de 2026 — 04 de Enero de 2027</span>
+                </div>
+
+                <div class="casting-triptych-grid">
+                    <!-- Columna izquierda: Imagen del personaje -->
+                    <div class="casting-left-col" onclick="openLightbox('Crystal_ficha_sticker.png')">
+                        <img src="Crystal_ficha_sticker.png" alt="Crystal - Lamia Cazadora de Demonios">
+                        <div class="casting-left-caption">🔍 Crystal · Clic para ampliar</div>
+                    </div>
+
+                    <!-- Columna central: Convocatoria, perfil y participación -->
+                    <div class="casting-col-text">
+                        <p><strong>¡Personajes confirmados para este primer piloto!</strong> El reparto de personajes y voces está cada vez más cerca de confirmar a su última integrante. <strong>Ryker - Entre dos mundos</strong> avanza hacia su episodio piloto con el reparto principal confirmado (además de múltiples personajes secundarios), y sigue abierta la convocatoria para dar voz a <strong>Crystal</strong>, un proyecto impulsado <strong>de fans para fans</strong>.</p>
+                        <p>Las bases se publican en nuestra página oficial de Facebook y el seguimiento del desarrollo en <a href="https://www.NOTKOMO.space" target="_blank" rel="noopener">www.NOTKOMO.space</a> (#Anime #AnimeOriginal #AnimeEstreno #Ryker #Viral). Puedes postularte para la voz de Crystal o sumarte a los créditos especiales del piloto.</p>
+                        <ul>
+                            <li><strong>Bases prácticas y postulación:</strong> Las bases pueden ajustarse si cambian los requerimientos, y cualquier avance o cierre se notificará por canales oficiales. No importa la edad según la categoría ni tu ubicación: valoramos tu conexión con el personaje y la historia, tengas o no experiencia previa.</li>
+                            <li><strong>Rol y pruebas de voz (Crystal):</strong> Debes ser mayor de 18 años. No conservamos audios ni videos enviados (no almacenamos datos personales), pero necesitamos evaluar tono de voz y escenas dinámicas en distintos registros: acción, emociones, voz baja o gritos.</li>
+                            <li><strong>Perfil del personaje:</strong> Crystal es un demonio tipo Lamia que caza demonios y suele embaucar a sus objetivos para capturarlos.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Columna derecha: Fechas, remuneración y medios oficiales -->
+                    <div class="casting-col-text">
+                        <ul>
+                            <li><strong>Fechas límite estrictas:</strong> Hasta el <strong>30 de diciembre de 2026</strong> para participar por la voz de Crystal, y hasta el <strong>4 de enero de 2027</strong> para menciones especiales. Por temas de producción y postproducción no habrá excepciones.</li>
+                            <li><strong>Remuneración y derechos:</strong> Si resultas seleccionada para la voz de Crystal, será un trabajo remunerado acorde al rol, experiencia y desarrollo, con posibilidad de repetir en futuras adaptaciones. Se requiere cuenta bancaria con CLABE para transferencia y firma de contrato digital de derechos de voz sobre el material grabado (detalles al elegir a la voz invitada).</li>
+                            <li><strong>Ventana de estreno:</strong> Previsto para el primer trimestre de 2027, sujeto a ajustes por producción o programación de eventos/publicidad.</li>
+                            <li><strong>Canales oficiales:</strong> Avisos y dinámicas en las páginas oficiales de <strong>God, Devil and Me</strong> y <strong>Angel Curiosidades</strong>, así como en YouTube y TikTok <strong>@Angel Cruger</strong> y en <a href="https://www.NOTKOMO.space" target="_blank" rel="noopener">www.NOTKOMO.space</a> (con avances oficiales).</li>
+                            <li><strong>Participación honesta:</strong> En menciones especiales solo entran quienes apoyen el proyecto con respeto y sin ofensas; perfiles bloqueados por las páginas o sus administradores no serán considerados.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recuadro azul navy independiente: EN BÚSQUEDA DE UNA COMUNIDAD -->
+            <div class="community-navy-box" id="busqueda-comunidad">
+                <h2 class="community-big-title">EN BÚSQUEDA DE UNA COMUNIDAD</h2>
+                <div class="community-navy-content">
+                    <p>Sigue la convocatoria abierta para los verdaderos fans de esta historia, con sorpresas en camino. Si aún no lo sabías, estamos preparando el capítulo piloto de nuestra primera animación <strong>RYKER - Entre dos mundos</strong>, un proyecto hecho <strong>de fans para fans</strong> de la animación para impulsar la creación de anime, manga y desarrollo animado en México y Latinoamérica.</p>
+                    <p>Además de la audición para la voz femenina de <strong>Crystal</strong> (con participación especial en el piloto), también puedes sumarte como <strong>FAN</strong> para aparecer en nuestra sección especial de créditos al finalizar el episodio piloto. No hace falta ser mayor de edad: basta contar con permiso para figurar como mención especial (puedes usar apodo, pseudónimo, alias o tu nombre).</p>
+                    <p>La dinámica consiste en apoyar la historia, comentar y compartir avances, promocionales y publicaciones relacionadas para construir una comunidad activa. Aplica en TikTok, YouTube, Facebook, Instagram y X/Twitter. Tienes hasta el <strong>4 de enero</strong> para participar en esta dinámica, ya que los últimos créditos se integrarán el <strong>5 de enero</strong>. Sin importar desde dónde nos veas, lo importante es acompañar esta historia original que llega a la animación.</p>
+                </div>
+            </div>
+
+            <!-- Sección 6: Producción y ficha técnica -->
+            <h2 class="wiki-section-title" id="produccion-ficha">Producción</h2>
+            <p>
+                <strong>RYKER - Entre dos mundos</strong> inició su producción en <strong>mayo de 2026</strong> para conmemorar los <strong>10 años</strong> del estudio creativo <a href="gdm.html" style="color: #8B0000; font-weight: 600; text-decoration: none;">God, Devil and Me</a>, en paralelo al avance de la <strong>tercera edición del ARTBOOK de ANTOLOGÍA</strong>, que reúne historias inéditas y documenta procesos de trabajo tanto de Ryker como de obras y etapas previas al nacimiento del estudio.
+            </p>
+
+            <div class="production-spec-card">
+                <h3>Ficha de Producción — Episodio Piloto</h3>
+                <div class="production-spec-row">
+                    <div class="production-spec-label">Fecha de producción</div>
+                    <div class="production-spec-value">Inicio en mayo de 2026; actualmente en cierre y revisión final, pendiente de integrar la voz seleccionada para Crystal.</div>
+                </div>
+                <div class="production-spec-row">
+                    <div class="production-spec-label">Disponibilidad</div>
+                    <div class="production-spec-value">Emisión: Próximamente</div>
+                </div>
+                <div class="production-spec-row">
+                    <div class="production-spec-label">Tipo de proyecto</div>
+                    <div class="production-spec-value">ANIMACIÓN ORIGINAL — Animada</div>
+                </div>
+                <div class="production-spec-row">
+                    <div class="production-spec-label">Guion</div>
+                    <div class="production-spec-value">Guion original basado en la historia original de <em>RYKER - Entre dos mundos</em></div>
+                </div>
+                <div class="production-spec-row">
+                    <div class="production-spec-label">Dirección</div>
+                    <div class="production-spec-value"><a href="angel-cruger.html">Angel Cruger</a></div>
+                </div>
+                <div class="production-spec-row">
+                    <div class="production-spec-label">Produce</div>
+                    <div class="production-spec-value"><a href="angel-cruger.html">Angel Cruger</a>, <a href="index.html">NOTKOMO Networks</a>, <a href="gdm.html">God, Devil and Me</a>, <a href="onestudios.html">ONESTUDIO</a></div>
+                </div>
+                <div class="production-spec-row">
+                    <div class="production-spec-label">Idioma</div>
+                    <div class="production-spec-value">Español neutro (México)</div>
+                </div>
+                <div class="production-spec-row">
+                    <div class="production-spec-label">Subtítulos</div>
+                    <div class="production-spec-value">
+                        Portugués, Árabe (Egipcio), Hindú (India), Chino (estándar), Ruso, Francés. <strong>NOTA:</strong> No se contempla traducción a otros idiomas ni doblaje al inglés; esta obra está dirigida para fortalecer la presencia de contenidos originales fuera de la anglosfera y los mercados tradicionales que tienden a delegar o rezagar los estrenos hacia otras regiones, enfocándose en atender primeramente los mercados que frecuentemente son dejados de lado por las grandes marcas o estudios.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sección 7: Contáctanos -->
+            <h2 class="wiki-section-title" id="contacto-ryker">Contáctanos</h2>
+            <div class="contact-cta-box">
+                <p class="contact-cta-text">
+                    ¿Tienes dudas sobre la convocatoria, colaboraciones o seguimiento de <strong>RYKER - Entre dos mundos</strong>? Visita nuestro directorio oficial de contacto.
+                </p>
+                <a href="contacto.html" class="btn-contacto-ryker">Ir a Contacto &rarr;</a>
+            </div>
+
+            <!-- Sección 8: Prensa -->
+            <h2 class="wiki-section-title" id="prensa-ryker">Prensa</h2>
+            <div class="press-notice-box">
+                <p>
+                    <strong>RYKER - Entre dos mundos</strong> está pensado para emitirse durante el <strong>primer trimestre de 2027</strong>, sin fecha confirmada aún. Trabajamos para presentar el piloto en algún festival o evento afín, por lo que el lanzamiento podría ajustarse según dichas fechas. Estará disponible en nuestras plataformas oficiales y próximamente se estrenará su primer adelanto (avance), que incluirá <strong>3 temas originales en español</strong> para el piloto pertenecientes al álbum <em>Ecos Fractales</em>, manteniendo todo el ecosistema dentro de la misma casa de producción.
+                </p>
+                <p>
+                    Asimismo, aclaramos que aún no contamos con cuenta oficial ni tienda de <em>merchandising</em>, por lo que no hay disponibles souvenirs, artes ni figuras oficiales de este ni de otros lanzamientos de NOTKOMO o proyectos ligados a sus respectivas marcas. Todo aviso oficial se comunicará por nuestros canales autorizados.
+                </p>
             </div>
 
         </div>
