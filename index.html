@@ -6,15 +6,15 @@
     
     <!-- ETIQUETAS BÁSICAS Y SEO -->
     <title>NOTKOMO NETWORKS | Estudio Creativo y Universo de Angel Cruger</title>
-    <meta name="description" content="NOTKOMO NETWORKS es el espacio creativo oficial y repositorio documental de los proyectos de Angel Cruger. Explora Angel Curiosidades, ONESTUDIO, el Universo GDM y más.">
-    <meta name="keywords" content="Angel Cruger, NOTKOMO NETWORKS, Angel Curiosidades, ONESTUDIO, Universo GDM, God Devil and Me, Las crónicas de Arthelion, Ryker entre dos mundos, Red Rainbow, estudio creativo, divulgación">
+    <meta name="description" content="NOTKOMO NETWORKS es el espacio creativo oficial y repositorio documental de los proyectos de Angel Cruger. Comunicados oficiales, cronograma de lanzamientos 2027, Universo GDM, Ryker, Mi Mundo en Caricatura y ONESTUDIO.">
+    <meta name="keywords" content="Angel Cruger, NOTKOMO NETWORKS, comunicados NOTKOMO, cronograma 2027, Angel Curiosidades, ONESTUDIO, Universo GDM, God Devil and Me, GDM Musica, Ryker entre dos mundos, Mi Mundo en Caricatura, Red Rainbow, estudio creativo">
     <link rel="canonical" href="https://www.notkomo.space/" />
     <meta name="robots" content="index, follow" />
 
     <!-- OPEN GRAPH (Para redes sociales) -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="NOTKOMO NETWORKS | Estudio Creativo">
-    <meta property="og:description" content="Bienvenido al hub creativo de Angel Cruger. Descubre historias, curiosidades, el Universo GDM y el portafolio de ONESTUDIO en un solo lugar.">
+    <meta property="og:title" content="NOTKOMO NETWORKS | Estudio Creativo y Comunicados Oficiales">
+    <meta property="og:description" content="Comunicados oficiales, cronograma de lanzamientos 2027, Universo GDM, Ryker, GDM Música y Mi Mundo en Caricatura en NOTKOMO NETWORKS.">
     <meta property="og:url" content="https://www.notkomo.space/">
     <meta property="og:image" content="https://www.notkomo.space/logo_notkomo_blue.png">
 
@@ -25,26 +25,29 @@
       "@type": "WebSite",
       "name": "NOTKOMO NETWORKS",
       "url": "https://www.notkomo.space/",
-      "description": "Estudio Creativo y Repositorio de Proyectos Personales",
+      "description": "Estudio Creativo, Comunicados Oficiales y Repositorio de Proyectos Personales",
       "author": {
         "@type": "Person",
         "name": "Angel Cruger",
         "url": "https://www.notkomo.space/angel-cruger.html"
       },
       "hasPart": [
-        { "@type": "WebPage", "name": "Angel Curiosidades", "url": "https://notkomo.space/angel-curiosidades.html" },
-        { "@type": "WebPage", "name": "Universo GDM", "url": "https://notkomo.space/gdm.html" },
-        { "@type": "WebPage", "name": "Red Rainbow", "url": "https://notkomo.space/red-rainbow.html" },
-        { "@type": "WebPage", "name": "ONESTUDIOS", "url": "https://notkomo.space/onestudios.html" },
-        { "@type": "WebPage", "name": "Fundación DWS", "url": "https://notkomo.space/fundacion-dws.html" },
-        { "@type": "WebPage", "name": "MOVAIL", "url": "https://notkomo.space/movail.html" },
+        { "@type": "WebPage", "name": "Bitácora y Comunicados NOTKOMO", "url": "https://www.notkomo.space/bitacora.html" },
+        { "@type": "WebPage", "name": "Angel Curiosidades", "url": "https://www.notkomo.space/angel-curiosidades.html" },
+        { "@type": "WebPage", "name": "Universo GDM", "url": "https://www.notkomo.space/gdm.html" },
+        { "@type": "WebPage", "name": "GDM Música", "url": "https://www.notkomo.space/GDM_Musica.html" },
+        { "@type": "WebPage", "name": "Ryker: Entre dos mundos", "url": "https://www.notkomo.space/ryker.html" },
+        { "@type": "WebPage", "name": "Red Rainbow", "url": "https://www.notkomo.space/red-rainbow.html" },
+        { "@type": "WebPage", "name": "ONESTUDIOS", "url": "https://www.notkomo.space/onestudios.html" },
+        { "@type": "WebPage", "name": "Fundación DWS", "url": "https://www.notkomo.space/fundacion-dws.html" },
+        { "@type": "WebPage", "name": "MOVAIL", "url": "https://www.notkomo.space/movail.html" },
         { "@type": "WebPage", "name": "Cruger Corp", "url": "https://www.CrugerCorp.com" }
       ]
     }
     </script>
 
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
     <style>
         .hero-hub { padding: 120px 20px 60px; max-width: 1200px; margin: 0 auto; }
         
@@ -74,11 +77,145 @@
         
         .section-label { color: var(--primary-color); font-family: monospace; letter-spacing: 4px; text-transform: uppercase; font-size: 0.8rem; display: block; margin-bottom: 20px; text-align: center; }
 
-        /* === GRID DE NOTAS (3 Columnas) === */
+        /* === GRID DE COMUNICADOS Y LANZAMIENTOS NOTKOMO (3 Columnas) === */
         #grid-preview-home {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 30px;
+            gap: 28px;
+        }
+        .notkomo-release-card {
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            border-top: 4px solid #3E8BFF;
+            border-radius: 8px;
+            padding: 24px;
+            box-shadow: 0 6px 18px rgba(11, 31, 58, 0.06);
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+        .notkomo-release-card:hover {
+            transform: translateY(-4px);
+            border-color: #3E8BFF;
+            box-shadow: 0 10px 24px rgba(62, 139, 255, 0.14);
+        }
+        .notkomo-release-tag {
+            font-family: monospace;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: #3E8BFF;
+            margin-bottom: 8px;
+            display: block;
+        }
+        .notkomo-release-title {
+            margin: 0 0 12px 0;
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: #0B1F3A;
+            line-height: 1.3;
+        }
+        .notkomo-release-text {
+            margin: 0 0 20px 0;
+            font-size: 0.92rem;
+            line-height: 1.65;
+            color: var(--text-muted);
+            text-align: left;
+            flex-grow: 1;
+        }
+        .notkomo-release-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding-top: 14px;
+            border-top: 1px solid #eef2f7;
+        }
+        .btn-card-link {
+            display: inline-block;
+            padding: 9px 14px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            text-decoration: none;
+            border-radius: 4px;
+            background-color: #0B1F3A;
+            color: #ffffff;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+        .btn-card-link:hover {
+            background-color: #3E8BFF;
+            transform: translateY(-1px);
+        }
+        .btn-card-link.secondary {
+            background-color: transparent;
+            color: #0B1F3A;
+            border: 1px solid #0B1F3A;
+        }
+        .btn-card-link.secondary:hover {
+            background-color: #f0f6ff;
+            color: #3E8BFF;
+            border-color: #3E8BFF;
+        }
+
+        /* === CRONOGRAMA DE LANZAMIENTOS 2027 === */
+        .schedule-box-notkomo {
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            border-left: 4px solid #0B1F3A;
+            border-radius: 8px;
+            padding: 28px;
+            margin-top: 50px;
+            box-shadow: 0 6px 18px rgba(11, 31, 58, 0.05);
+        }
+        .schedule-box-notkomo h3 {
+            margin: 0 0 8px 0;
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: #0B1F3A;
+        }
+        .schedule-intro {
+            margin: 0 0 20px 0;
+            font-size: 0.95rem;
+            line-height: 1.65;
+            color: var(--text-muted);
+        }
+        .schedule-table-wrap {
+            overflow-x: auto;
+        }
+        .schedule-table-notkomo {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.88rem;
+            line-height: 1.5;
+        }
+        .schedule-table-notkomo th {
+            background-color: #0B1F3A;
+            color: #ffffff;
+            text-align: left;
+            padding: 12px 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.8px;
+        }
+        .schedule-table-notkomo td {
+            padding: 12px 14px;
+            border-bottom: 1px solid #e6ecf5;
+            color: var(--text-main);
+            vertical-align: top;
+        }
+        .schedule-table-notkomo tr:last-child td {
+            border-bottom: none;
+        }
+        .schedule-table-notkomo a {
+            color: #3E8BFF;
+            font-weight: 700;
+            text-decoration: none;
+        }
+        .schedule-table-notkomo a:hover {
+            text-decoration: underline;
         }
 
         /* === CAJA DE LLAMADO A LA ACCIÓN (CTA NOTICIAS) === */
@@ -88,7 +225,7 @@
             border-radius: 8px;
             padding: 40px 30px;
             text-align: center;
-            margin-top: 60px;
+            margin-top: 50px;
             box-shadow: 0 4px 15px rgba(0, 180, 216, 0.05);
         }
         .cta-noticias h3 {
@@ -102,7 +239,7 @@
             color: #888;
             font-size: 1.05rem;
             margin-bottom: 30px;
-            max-width: 700px;
+            max-width: 720px;
             margin-left: auto;
             margin-right: auto;
             line-height: 1.6;
@@ -125,7 +262,6 @@
             transform: translateY(-3px);
             box-shadow: 0 6px 15px rgba(0, 180, 216, 0.3); 
         }
-
 
         /* === RECUADRO ESPECIAL ESTRENO RYKER === */
         .ryker-premiere-box {
@@ -209,8 +345,8 @@
         @media (max-width: 768px) { 
             #grid-preview-home { grid-template-columns: 1fr; }
             .cta-noticias { padding: 30px 20px; }
+            .schedule-box-notkomo { padding: 20px 16px; }
         }
-
     </style>
 </head>
 <body>
@@ -220,42 +356,132 @@
 
         <div class="search-container">
             <form action="bitacora.html" method="GET">
-                <input type="text" name="q" class="search-bar" placeholder="Buscar en la red NOTKOMO...">
+                <input type="text" name="q" class="search-bar" placeholder="Buscar en comunicados y bitácora NOTKOMO...">
             </form>
         </div>
 
         <div class="hub-description">
             <p>
-                <strong>NOTKOMO NETWORKS</strong> es un espacio creativo que alberga diversos proyectos, todos enfocados en la visión del fundador <a href="angel-cruger.html">Angel Cruger</a>. En este espacio se detallan las bases de diferentes trabajos creativos, personales y profesionales que se han realizado como <a href="angel-curiosidades.html">Angel Curiosidades</a> (y la recopilación de las notas) que ahora tienen un espacio en la sección de noticias de esta página (en construcción debido a la cantidad de artículos que son alrededor de 1000 contenidos solo de curiosidades, esperamos organizar mejor todo y que se agrupen de la mejor manera), así como datos de EDC MEDIOS, EDC EL DATO CURIOSO, RIGATHZ, y la famosa sala de diseño donde surgieron todas las ideas que han transformado espacios e historias como <em>Las crónicas de Arthelion</em>, <a href="ryker.html"><em>Ryker entre dos mundos</em></a>, God, Devil and Me (<a href="gdm.html">Universo GDM</a>) entre muchos otros, hablamos de <a href="onestudios.html">ONESTUDIO</a> (Nombre dado al espacio donde conviven todas las historias, personajes y proyectos dentro del espacio de NOTKOMO NETWORKS).
+                <strong>NOTKOMO NETWORKS</strong> es un espacio creativo que alberga diversos proyectos, todos enfocados en la visión del fundador <a href="angel-cruger.html">Angel Cruger</a>. Aquí se centralizan comunicados oficiales, cronogramas, archivos de desarrollo y las bases de trabajos creativos, personales y profesionales como <a href="angel-curiosidades.html">Angel Curiosidades</a> (cuyo archivo de notas y recopilaciones vive en su propio espacio de curiosidades), así como EDC MEDIOS, EDC EL DATO CURIOSO, RIGATHZ, y la sala de diseño donde surgieron ideas como <em>Las crónicas de Arthelion</em>, <a href="ryker.html"><em>Ryker entre dos mundos</em></a>, God, Devil and Me (<a href="gdm.html">Universo GDM</a>), <a href="GDM_Musica.html">GDM Música</a> y <a href="onestudios.html">ONESTUDIO</a>.
             </p>
             <p>
-                NOTKOMO NETWORKS es un medio de difusión principal y Estudio Creativo para presentar de manera formal las diferentes etapas de proyectos, se busca más que nada generar una base documental de la información para que no solo viva en un repositorio en páginas distintas a través de la red, sino que permita explorar el mundo de cada espacio dedicado a la imaginación del creador, desde 2020 este espacio ha buscado traer esa visión, y como hemos visto con proyectos que aumentan su cercanía con el público, como la mascota oficial y personaje dedicado de la sección, <a href="red-rainbow.html">Red Rainbow</a> forma ya parte de este universo creativo.
+                NOTKOMO NETWORKS funciona como medio de difusión principal y Estudio Creativo para presentar de manera formal las etapas de desarrollo de cada proyecto, construyendo una base documental unificada en el ecosistema desde 2020, junto con iniciativas como <a href="red-rainbow.html">Red Rainbow</a>, <a href="fundacion-dws.html">Fundación DWS</a> y <a href="movail.html">MOVAIL</a>.
             </p>
             <p>
-                Gracias por visitar este espacio, no olvides que seguimos trabajando para que todas las etapas creativas tengan un solo ecosistema por lo que el sitio está actualmente en fase de mantenimiento¡
+                Gracias por visitar este espacio; seguimos actualizando el ecosistema de forma continua para mantener cada lanzamiento, bitácora y comunicado ordenado en un solo lugar.
             </p>
         </div>
 
         <div class="ryker-premiere-box">
-            <span class="ryker-premiere-badge">ESTRENO</span>
+            <span class="ryker-premiere-badge">ESTRENO Q1 2027</span>
             <img src="banner_ryker_hd.jpg" alt="RYKER - Entre dos mundos Estreno" class="ryker-banner-stretch">
             <p class="ryker-premiere-desc">
-                Adéntrate en <strong>RYKER: Entre dos mundos</strong>, la nueva historia de fantasía oscura del Universo GDM donde el hijo del Rey Demonio debe sobrevivir en el Inframundo, despertar un poder oculto y luchar por su propio destino. Descubre su sinopsis, pósteres oficiales, el AMV con <em>CINEBRA</em> y el avance de su episodio piloto <em>"El despertar del poder oculto"</em>.
+                Adéntrate en <strong>RYKER: Entre dos mundos</strong>, la animación original del Universo GDM producida desde mayo de 2026 por el 10.º aniversario de God, Devil and Me. Consulta su sinopsis, fichas de personajes, convocatoria abierta para la voz de Crystal y créditos especiales de fans, producción y prensa.
             </p>
             <div class="ryker-premiere-actions">
                 <a href="ryker.html" class="btn-ryker-red">DESCUBRIR RYKER</a>
             </div>
         </div>
 
-        <span class="section-label">Últimas actualizaciones</span>
+        <span class="section-label">Comunicados y Lanzamientos Recientes — NOTKOMO</span>
         <hr style="border: 0; border-top: 1px solid var(--border-color); margin-bottom: 40px;">
 
-        <div id="grid-preview-home"></div>
+        <div id="grid-preview-home">
+            <!-- 1. Mi Mundo en Caricatura -->
+            <article class="notkomo-release-card">
+                <span class="notkomo-release-tag">Comunicado · Angel Curiosidades RED</span>
+                <h2 class="notkomo-release-title">Mi Mundo en Caricatura entra en preproducción y producción</h2>
+                <p class="notkomo-release-text">
+                    Proyecto infantil con <strong>10 a 12 cápsulas informativas</strong> sobre números sencillos, letras, colores, formas y curiosidades para niños de <strong>6 meses a 5 años</strong>. Entra en fase de preproducción y producción sin fecha de estreno apresurada.
+                </p>
+                <div class="notkomo-release-links">
+                    <a href="mi-mundo-en-caricatura.html" class="btn-card-link">Ver nota</a>
+                    <a href="red-rainbow.html" class="btn-card-link secondary">Red Rainbow</a>
+                </div>
+            </article>
+
+            <!-- 2. GDM Música y Universo GDM -->
+            <article class="notkomo-release-card">
+                <span class="notkomo-release-tag">Lanzamientos · GDM Música</span>
+                <h2 class="notkomo-release-title">Catálogo GDM Música y adelantos del Universo GDM</h2>
+                <p class="notkomo-release-text">
+                    Explora los lanzamientos musicales de <strong>GDM Música</strong> (incluyendo temas ligados al ecosistema de <em>Ecos Fractales</em> y <em>RYKER</em>) y consulta las fichas actualizadas con autor, escritor y fecha junto a los desarrollos del Universo GDM.
+                </p>
+                <div class="notkomo-release-links">
+                    <a href="GDM_Musica.html" class="btn-card-link">Ir a GDM Música</a>
+                    <a href="gdm.html" class="btn-card-link secondary">Universo GDM</a>
+                </div>
+            </article>
+
+            <!-- 3. Avisos Editoriales: Artbook 3.ª Ed. y Libro 10 Años -->
+            <article class="notkomo-release-card">
+                <span class="notkomo-release-tag">Avisos Editoriales · 2027</span>
+                <h2 class="notkomo-release-title">Artbook Antología (+600 págs.) y Libro 10 Años (+700 págs.)</h2>
+                <p class="notkomo-release-text">
+                    Avanza el <strong>Artbook de Antología (3.ª Edición)</strong> con más de 600 páginas y el <strong>Libro Recopilatorio 10 Años de Angel Curiosidades Oficial</strong> (edición digital gratuita de más de 700 páginas, prevista tentativamente para septiembre de 2027, con convocatoria de agradecimientos).
+                </p>
+                <div class="notkomo-release-links">
+                    <a href="bitacora.html" class="btn-card-link">Ver comunicados</a>
+                    <a href="angel-curiosidades.html" class="btn-card-link secondary">Curiosidades</a>
+                </div>
+            </article>
+        </div>
+
+        <!-- Cronograma de Lanzamientos NOTKOMO 2027 -->
+        <section class="schedule-box-notkomo" aria-label="Cronograma de lanzamientos NOTKOMO 2027">
+            <h3>Cronograma de Lanzamientos NOTKOMO 2027</h3>
+            <p class="schedule-intro">
+                Programación general de producciones, convocatorias y lanzamientos del ecosistema NOTKOMO. Las ventanas y fechas tentativas están sujetas a ajustes de producción, postproducción o programación de eventos.
+            </p>
+            <div class="schedule-table-wrap">
+                <table class="schedule-table-notkomo">
+                    <thead>
+                        <tr>
+                            <th>Ventana / Estado</th>
+                            <th>Proyecto / Publicación</th>
+                            <th>Detalles y Alcance</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>30 Dic 2026 / 04 Ene 2027</strong></td>
+                            <td><a href="ryker.html">Convocatoria RYKER (Crystal y Créditos de Fans)</a></td>
+                            <td>Cierre de audiciones de voz para Crystal (30 dic) y menciones especiales de fans en créditos del piloto (4 ene; integración el 5 ene).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Preproducción y Producción</strong></td>
+                            <td><a href="mi-mundo-en-caricatura.html">Mi Mundo en Caricatura (Angel Curiosidades RED)</a></td>
+                            <td>10 a 12 cápsulas educativas infantiles (números sencillos, letras, colores, formas y curiosidades) para edades de 6 meses a 5 años. Sin fecha de estreno fijada para cuidar el proceso.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Q1 2027 (Tentativo)</strong></td>
+                            <td><a href="ryker.html">RYKER: Entre dos mundos — Episodio Piloto</a></td>
+                            <td><em>«El despertar del poder oculto»</em> (18–20 min aprox.), en español neutro (México) y subtítulos seleccionados; sujeto a festivales o eventos afines.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>En desarrollo (2027)</strong></td>
+                            <td><a href="bitacora.html">ARTBOOK de ANTOLOGÍA — 3.ª Edición</a></td>
+                            <td>Más de 600 páginas con material previo al estudio GDM, desarrollo público de GDM y procesos del piloto de <em>Ryker</em>.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Septiembre 2027 (Tentativo)</strong></td>
+                            <td><a href="bitacora.html">Libro Recopilatorio: 10 Años de Angel Curiosidades Oficial</a></td>
+                            <td>Edición digital gratuita de más de 700 páginas (anunciado a finales de agosto de 2026), con notas editadas, inéditas y agradecimientos especiales.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Continuo 2027</strong></td>
+                            <td><a href="GDM_Musica.html">GDM Música</a> y <a href="bitacora.html">Bitácora de Producción</a></td>
+                            <td>Lanzamientos musicales, fichas con autor, escritor y fecha, y archivo de avances o hitos de audiencia por proyecto.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
 
         <div class="cta-noticias">
-            <h3>¿Quieres ver más actualizaciones?</h3>
-            <p>Continúa leyendo todas nuestras publicaciones, avisos, curiosidades y notas directamente en nuestro muro principal.</p>
-            <a href="bitacora.html" class="btn-notkomo">IR A LA SECCIÓN DE NOTICIAS</a>
+            <h3>Comunicados y Bitácora de NOTKOMO</h3>
+            <p>Consulta todos los comunicados oficiales de NOTKOMO, las notas individuales de cada proyecto y el archivo de producción y desarrollo en nuestra bitácora.</p>
+            <a href="bitacora.html" class="btn-notkomo">IR A COMUNICADOS Y BITÁCORA</a>
         </div>
 
     </main>
@@ -268,14 +494,5 @@
     </footer>
 
     <script src="menu.js"></script>
-    <script src="noticias.js"></script>
-    <script>
-        document.addEventListener("DOMContentLoaded", () => {
-
-            if (typeof inyectarNoticias === "function") {
-                inyectarNoticias('grid-preview-home', 3);
-            }
-        });
-    </script>
 </body>
-    </html>
+</html>
