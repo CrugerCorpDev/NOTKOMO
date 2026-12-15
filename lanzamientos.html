@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lanzamientos y Cronograma 2027 | NOTKOMO NETWORKS</title>
-    <meta name="description" content="Cronograma de lanzamientos NOTKOMO 2027: RYKER Entre dos mundos, Mi Mundo en Caricatura, Álbum Ecos Fractales, Artbook de Antología 3.ª Edición y Libro Recopilatorio 10 Años de Angel Curiosidades Oficial.">
+    <title>Lanzamientos y Cronograma 2026 - 2027 | NOTKOMO NETWORKS</title>
+    <meta name="description" content="Cronograma de producción, lanzamientos y ensamble de NOTKOMO NETWORKS (2026 - 2027): Ryker Entre dos mundos, GDM Música, Ecos Fractales, Artbook Antología 3ra edición y Libro Del 0 al 1 - 10 años de Datos y otras curiosidades.">
     <link rel="icon" type="image/png" href="logo_notkomo_blue.png">
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -22,7 +22,7 @@
             border-radius: 8px;
             padding: 32px 30px;
             box-shadow: 0 6px 20px rgba(11, 31, 58, 0.05);
-            margin-bottom: 40px;
+            margin-bottom: 42px;
         }
         .lanzamientos-kicker {
             display: inline-block;
@@ -47,28 +47,75 @@
             font-size: 1rem;
             line-height: 1.75;
             color: var(--text-muted);
-            max-width: 880px;
+            max-width: 900px;
         }
-        .schedule-box-notkomo {
+
+        .year-banner {
+            margin: 48px 0 24px;
+            padding: 14px 20px;
+            background: #0B1F3A;
+            color: #ffffff;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .year-banner h2 {
+            margin: 0;
+            font-size: 1.35rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        .year-banner span {
+            font-family: monospace;
+            font-size: 0.8rem;
+            color: #7CC0FF;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .category-block {
             background: #ffffff;
             border: 1px solid var(--border-color);
-            border-left: 4px solid #0B1F3A;
+            border-left: 4px solid #3E8BFF;
             border-radius: 8px;
-            padding: 28px;
+            padding: 26px 28px;
+            margin-bottom: 28px;
             box-shadow: 0 6px 18px rgba(11, 31, 58, 0.05);
         }
-        .schedule-box-notkomo h2 {
-            margin: 0 0 8px 0;
-            font-size: 1.45rem;
+        .category-block.bloque-lanzamientos {
+            border-left-color: #0B1F3A;
+        }
+        .category-block.bloque-ensamble {
+            border-left-color: #0096C7;
+        }
+
+        .category-header {
+            margin-bottom: 18px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #e6ecf5;
+        }
+        .category-tag {
+            display: inline-block;
+            font-family: monospace;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: #3E8BFF;
+            margin-bottom: 4px;
+        }
+        .category-header h3 {
+            margin: 0;
+            font-size: 1.25rem;
             font-weight: 800;
             color: #0B1F3A;
+            text-transform: uppercase;
         }
-        .schedule-intro {
-            margin: 0 0 22px 0;
-            font-size: 0.95rem;
-            line-height: 1.65;
-            color: var(--text-muted);
-        }
+
         .schedule-table-wrap {
             overflow-x: auto;
         }
@@ -79,18 +126,19 @@
             line-height: 1.55;
         }
         .schedule-table-notkomo th {
-            background-color: #0B1F3A;
-            color: #ffffff;
+            background-color: #f4f8ff;
+            color: #0B1F3A;
             text-align: left;
-            padding: 13px 15px;
-            font-weight: 700;
+            padding: 12px 14px;
+            font-weight: 800;
             text-transform: uppercase;
-            font-size: 0.76rem;
+            font-size: 0.74rem;
             letter-spacing: 0.8px;
+            border-bottom: 2px solid #d4e4ff;
         }
         .schedule-table-notkomo td {
-            padding: 13px 15px;
-            border-bottom: 1px solid #e6ecf5;
+            padding: 13px 14px;
+            border-bottom: 1px solid #eef2f7;
             color: var(--text-main);
             vertical-align: top;
         }
@@ -105,8 +153,9 @@
         .schedule-table-notkomo a:hover {
             text-decoration: underline;
         }
+
         @media (max-width: 768px) {
-            .schedule-box-notkomo {
+            .category-block {
                 padding: 20px 16px;
             }
         }
@@ -117,56 +166,229 @@
     <main class="lanzamientos-wrapper">
         <section class="lanzamientos-hero">
             <span class="lanzamientos-kicker">NOTKOMO NETWORKS • SECCIÓN DE LANZAMIENTOS</span>
-            <h1>Lanzamientos y Cronograma 2027</h1>
+            <h1>Cronograma de Producción, Lanzamientos y Ensamble</h1>
             <p>
-                Consulta la programación general de lanzamientos, convocatorias, etapas de producción y publicaciones previstas dentro del ecosistema <strong>NOTKOMO NETWORKS</strong>. Los tiempos indicados son orientativos y pueden ajustarse según los avances de producción, postproducción o programación de eventos.
+                Registro ordenado por etapas y categorías de <strong>NOTKOMO NETWORKS</strong> para el ciclo <strong>2026</strong> y la programación prevista para <strong>2027</strong>. Cada etapa se presenta por separado para distinguir con claridad los procesos de producción, los lanzamientos realizados o programados y las fases de ensamble y edición.
             </p>
         </section>
 
-        <section class="schedule-box-notkomo" aria-label="Cronograma de lanzamientos NOTKOMO 2027">
-            <h2>Cronograma de Lanzamientos NOTKOMO 2027</h2>
-            <p class="schedule-intro">
-                Panorama general de producciones animadas, música, libros y proyectos del ecosistema NOTKOMO.
-            </p>
+        <!-- ==================== 2026 ==================== -->
+        <div class="year-banner">
+            <h2>Cronograma 2026</h2>
+            <span>Historial y procesos del año</span>
+        </div>
+
+        <!-- 2026 - PRODUCCIÓN -->
+        <section class="category-block" aria-label="Producción 2026">
+            <div class="category-header">
+                <span class="category-tag">Etapa · 2026</span>
+                <h3>Producción</h3>
+            </div>
+            <div class="schedule-table-wrap">
+                <table class="schedule-table-notkomo">
+                    <thead>
+                        <tr>
+                            <th>Fecha / Inicio</th>
+                            <th>Proyecto / Obra</th>
+                            <th>Detalle de Producción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Mayo de 2026</strong></td>
+                            <td><a href="ryker.html">Ryker - Entre dos mundos (Episodio piloto)</a></td>
+                            <td>Inicio de producción del episodio piloto dentro del ecosistema creativo.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Junio de 2026</strong></td>
+                            <td><a href="noticias.html#comunicados-notkomo">ARTBOOK ANTOLOGÍA 3ra edición</a></td>
+                            <td>Comienzo de producción del volumen antológico.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Aproximadamente Agosto de 2026</strong></td>
+                            <td><a href="angel-curiosidades.html">Libro conmemorativo «Del 0 al 1 - 10 años de Datos y otras curiosidades»</a></td>
+                            <td>Inicio aproximado de producción del proyecto conmemorativo ligado al ecosistema Angel Curiosidades Oficial en redes sociales.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Septiembre a Noviembre de 2026</strong></td>
+                            <td><a href="ryker.html">AMV / Opening Ryker - Entre dos mundos</a></td>
+                            <td>Producción iniciada en Septiembre de 2026 y concluida en Noviembre de 2026.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 2026 - LANZAMIENTOS -->
+        <section class="category-block bloque-lanzamientos" aria-label="Lanzamientos 2026">
+            <div class="category-header">
+                <span class="category-tag">Etapa · 2026</span>
+                <h3>Lanzamientos</h3>
+            </div>
+            <div class="schedule-table-wrap">
+                <table class="schedule-table-notkomo">
+                    <thead>
+                        <tr>
+                            <th>Fecha</th>
+                            <th>Lanzamiento</th>
+                            <th>Detalle</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>20 de Noviembre de 2026</strong></td>
+                            <td><a href="GDM_Musica.html">De tu querer — GDM Música</a></td>
+                            <td>Liberación del tema dentro del ciclo de lanzamientos de GDM Música entre Noviembre y Diciembre de 2026.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>22 de Noviembre de 2026</strong></td>
+                            <td><a href="GDM_Musica.html">Momentos — GDM Música</a></td>
+                            <td>Liberación del tema enfocado en la superación de momentos difíciles y la prevención del suicidio.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>26 de Noviembre de 2026</strong></td>
+                            <td><a href="GDM_Musica.html">Estrellas en este infierno — GDM Música</a></td>
+                            <td>Liberación del tema dentro del bloque de lanzamientos de GDM Música en Noviembre de 2026.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Finales de Noviembre de 2026</strong></td>
+                            <td><a href="ryker.html">AMV / Opening Ryker - Entre dos mundos (con adelanto de CINEBRA)</a></td>
+                            <td>Liberado a finales de Noviembre de 2026, incluyendo como adelanto el tema original <em>CINEBRA</em> (dado que aún no se había liberado de forma independiente).</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 2026 - ENSAMBLE -->
+        <section class="category-block bloque-ensamble" aria-label="Ensamble 2026">
+            <div class="category-header">
+                <span class="category-tag">Etapa · 2026</span>
+                <h3>Ensamble y Cierre de Año</h3>
+            </div>
+            <div class="schedule-table-wrap">
+                <table class="schedule-table-notkomo">
+                    <thead>
+                        <tr>
+                            <th>Periodo / Estado</th>
+                            <th>Proyecto</th>
+                            <th>Estado de Ensamble</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Cierre de 2026 (Fase final)</strong></td>
+                            <td><a href="GDM_Musica.html">Álbum independiente compilatorio Ecos Fractales (Edición 2026)</a></td>
+                            <td>Producción y fase final de integración/ensamble del compilatorio independiente edición 2026.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ==================== 2027 ==================== -->
+        <div class="year-banner">
+            <h2>Cronograma 2027</h2>
+            <span>Programación y proyecciones</span>
+        </div>
+
+        <!-- 2027 - PRODUCCIÓN -->
+        <section class="category-block" aria-label="Producción 2027">
+            <div class="category-header">
+                <span class="category-tag">Etapa · 2027</span>
+                <h3>Producción</h3>
+            </div>
             <div class="schedule-table-wrap">
                 <table class="schedule-table-notkomo">
                     <thead>
                         <tr>
                             <th>Ventana / Estado</th>
-                            <th>Proyecto / Publicación</th>
-                            <th>Detalles y Alcance</th>
+                            <th>Proyecto / Obra</th>
+                            <th>Detalle de Producción</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
-                            <td><strong>30 Dic 2026 / 04 Ene 2027</strong></td>
-                            <td><a href="ryker.html">Convocatoria RYKER (Crystal y Créditos de Fans)</a></td>
-                            <td>Cierre de audiciones de voz para Crystal (30 dic) y menciones especiales de fans en créditos del piloto (4 ene; integración el 5 ene).</td>
+                            <td><strong>En curso · 2027</strong></td>
+                            <td><a href="ryker.html">Ryker - Entre dos mundos (Episodio piloto)</a></td>
+                            <td>Continuidad de producción del episodio piloto.</td>
                         </tr>
                         <tr>
                             <td><strong>Preproducción y Producción</strong></td>
                             <td><a href="mi-mundo-en-caricatura.html">Mi Mundo en Caricatura (Angel Curiosidades RED)</a></td>
-                            <td>10 a 12 cápsulas educativas infantiles (números sencillos, letras, colores, formas y curiosidades) para edades de 6 meses a 5 años. Entra en fase de preproducción y producción sin fecha de estreno apresurada.</td>
+                            <td>En fase de preproducción y producción (10 a 12 cápsulas informativas para edades de 6 meses a 5 años: números sencillos, letras, colores, formas y curiosidades; sin fecha de estreno apresurada).</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 2027 - LANZAMIENTOS -->
+        <section class="category-block bloque-lanzamientos" aria-label="Lanzamientos 2027">
+            <div class="category-header">
+                <span class="category-tag">Etapa · 2027</span>
+                <h3>Lanzamientos</h3>
+            </div>
+            <div class="schedule-table-wrap">
+                <table class="schedule-table-notkomo">
+                    <thead>
+                        <tr>
+                            <th>Ventana / Fecha</th>
+                            <th>Lanzamiento</th>
+                            <th>Detalle</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Primera Semana de Febrero de 2027</strong></td>
+                            <td><a href="ryker.html">Primer avance de Ryker (Trailer)</a></td>
+                            <td>Presentación del primer tráiler oficial de <em>Ryker - Entre dos mundos</em>.</td>
                         </tr>
                         <tr>
-                            <td><strong>Q1 2027 (Tentativo)</strong></td>
-                            <td><a href="ryker.html">RYKER: Entre dos mundos — Episodio Piloto</a></td>
-                            <td><em>«El despertar del poder oculto»</em> (18–20 min aprox.), en español neutro (México) y subtítulos seleccionados; sujeto a festivales o eventos afines.</td>
+                            <td><strong>A partir de Febrero de 2027 (Repartidos durante el año)</strong></td>
+                            <td><a href="GDM_Musica.html">GDM MÚSICA — Temas confirmados de Ecos Fractales (3 de 10 previstos)</a></td>
+                            <td>Confirmados 3 temas de los 10 previstos: <strong>CINEBRA</strong>, <strong>Ante el falso Dios</strong> y <strong>La ley de la gran ciudad</strong> (los demás temas están por confirmarse), disponibles a partir de Febrero y repartidos durante el año en redes sociales, Facebook, TikTok y YouTube.</td>
                         </tr>
                         <tr>
-                            <td><strong>Durante 2027</strong></td>
-                            <td><a href="GDM_Musica.html">Álbum Ecos Fractales — GDM Música</a></td>
-                            <td>Proyección aproximada de liberar durante 2027 al menos <strong>10 temas</strong> del álbum <em>Ecos Fractales</em>, con posibilidades de liberar hasta <strong>15</strong>.</td>
+                            <td><strong>Durante 2027 (Pendientes de revelar)</strong></td>
+                            <td><a href="GDM_Musica.html">Lista de Lanzamientos previstos para 2027 de GDM Música</a></td>
+                            <td>Programación musical adicional del año pendiente de revelarse (con proyección general del álbum <em>Ecos Fractales</em> en torno a 10 temas previstos y posibilidad de hasta 15).</td>
                         </tr>
                         <tr>
-                            <td><strong>En desarrollo (2027)</strong></td>
-                            <td><a href="noticias.html#comunicados-notkomo">ARTBOOK de ANTOLOGÍA — 3.ª Edición</a></td>
-                            <td>Más de 600 páginas con material previo a la creación del estudio GDM, desarrollo público de GDM y procesos de trabajo vinculados al piloto de <em>Ryker</em>.</td>
+                            <td><strong>Programado · 2027</strong></td>
+                            <td><a href="ryker.html">Ryker - Entre dos mundos (Episodio piloto)</a></td>
+                            <td>Estreno del episodio piloto del proyecto.</td>
                         </tr>
                         <tr>
-                            <td><strong>Septiembre 2027 (Tentativo)</strong></td>
-                            <td><a href="noticias.html#comunicados-notkomo">Libro Recopilatorio: 10 Años de Angel Curiosidades Oficial</a></td>
-                            <td>Edición digital gratuita de más de 700 páginas (anunciado a finales de agosto de 2026), con notas editadas, inéditas y agradecimientos especiales.</td>
+                            <td><strong>Septiembre de 2027</strong></td>
+                            <td><a href="noticias.html#comunicados-notkomo">Libro «Del 0 al 1 - 10 años de Datos y otras curiosidades»</a></td>
+                            <td>Edición gratuita digital que se aproxima a las 700 páginas de contenidos, prevista para publicarse en Septiembre de 2027.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 2027 - ENSAMBLE -->
+        <section class="category-block bloque-ensamble" aria-label="Ensamble 2027">
+            <div class="category-header">
+                <span class="category-tag">Etapa · 2027</span>
+                <h3>Ensamble y Compilación</h3>
+            </div>
+            <div class="schedule-table-wrap">
+                <table class="schedule-table-notkomo">
+                    <thead>
+                        <tr>
+                            <th>Estado / Alcance</th>
+                            <th>Proyecto / Obra</th>
+                            <th>Detalle de Ensamble</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>En integración · Alrededor de 600 páginas</strong></td>
+                            <td><a href="noticias.html#comunicados-notkomo">ARTBOOK ANTOLOGÍA 3ra edición</a></td>
+                            <td>Integración de contenidos en torno a las 600 páginas, incluyendo materiales nuevos del piloto de <em>Ryker</em> y datos sobre ilustraciones e historias previas al estudio creativo GDM.</td>
                         </tr>
                     </tbody>
                 </table>
