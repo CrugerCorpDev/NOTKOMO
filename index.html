@@ -73,11 +73,171 @@
         }
         .search-bar:focus { border-color: var(--primary-color); background: #ffffff; box-shadow: 0 0 10px rgba(62, 139, 255, 0.1); }
         
-        .hub-description { color: var(--text-main); line-height: 1.8; font-size: 1.05rem; margin-bottom: 60px; text-align: justify; }
+        .hub-description { color: var(--text-main); line-height: 1.8; font-size: 1.05rem; margin-bottom: 44px; text-align: justify; }
         .hub-description a { color: var(--primary-color); text-decoration: none; font-weight: 600; }
         .hub-description a:hover { text-decoration: underline; }
         
         .section-label { color: var(--primary-color); font-family: monospace; letter-spacing: 4px; text-transform: uppercase; font-size: 0.8rem; display: block; margin-bottom: 20px; text-align: center; }
+
+        /* === CARRETE DE PORTADAS, LIBROS Y PRODUCCIONES === */
+        .catalog-reel-section {
+            margin: 0 0 52px;
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 24px 20px 26px;
+            box-shadow: 0 6px 20px rgba(11, 31, 58, 0.05);
+        }
+        .catalog-reel-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+        .catalog-reel-title {
+            margin: 0;
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: #0B1F3A;
+        }
+        .catalog-reel-subtitle {
+            margin: 4px 0 0;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+        }
+        .reel-controls {
+            display: flex;
+            gap: 8px;
+        }
+        .reel-arrow-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 1px solid #cbd5e1;
+            background: #0B1F3A;
+            color: #ffffff;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+        .reel-arrow-btn:hover {
+            background: #3E8BFF;
+            transform: translateY(-1px);
+        }
+        .catalog-track {
+            display: flex;
+            gap: 18px;
+            overflow-x: auto;
+            scroll-snap-type: x proximity;
+            scroll-behavior: smooth;
+            padding: 4px 2px 14px;
+            cursor: grab;
+            scrollbar-width: thin;
+            scrollbar-color: #3E8BFF #eef2f7;
+        }
+        .catalog-track.dragging {
+            cursor: grabbing;
+            scroll-behavior: auto;
+            user-select: none;
+        }
+        .reel-card {
+            flex: 0 0 215px;
+            scroll-snap-align: start;
+            background: #f9fbff;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 4px 12px rgba(11, 31, 58, 0.05);
+        }
+        .reel-poster-wrap {
+            position: relative;
+            aspect-ratio: 2 / 3;
+            background: #0f172a;
+            overflow: hidden;
+            cursor: zoom-in;
+        }
+        .reel-poster-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.25s ease;
+        }
+        .reel-poster-wrap:hover img {
+            transform: scale(1.04);
+        }
+        .reel-zoom-chip {
+            position: absolute;
+            right: 8px;
+            bottom: 8px;
+            background: rgba(11, 31, 58, 0.85);
+            color: #ffffff;
+            font-family: monospace;
+            font-size: 0.68rem;
+            padding: 4px 8px;
+            border-radius: 4px;
+            pointer-events: none;
+        }
+        .reel-card-body {
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+        .reel-format {
+            font-family: monospace;
+            font-size: 0.68rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: #3E8BFF;
+            margin-bottom: 4px;
+        }
+        .reel-card-title {
+            margin: 0 0 6px;
+            font-size: 0.92rem;
+            font-weight: 800;
+            color: #0B1F3A;
+            line-height: 1.28;
+        }
+        .reel-card-desc {
+            margin: 0 0 12px;
+            font-size: 0.78rem;
+            line-height: 1.48;
+            color: var(--text-muted);
+            flex-grow: 1;
+        }
+        .reel-link-btn {
+            display: inline-block;
+            text-align: center;
+            text-decoration: none;
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            padding: 8px 10px;
+            border-radius: 4px;
+            background: linear-gradient(135deg, #3E8BFF, #00B4D8);
+            color: #ffffff;
+        }
+        .reel-status-muted {
+            display: inline-block;
+            text-align: center;
+            font-family: monospace;
+            font-size: 0.7rem;
+            color: #64748b;
+            background: #eef2f7;
+            padding: 7px 10px;
+            border-radius: 4px;
+        }
 
         /* === GRID DE COMUNICADOS Y LANZAMIENTOS NOTKOMO (3 Columnas) === */
         #grid-preview-home {
@@ -202,14 +362,14 @@
             line-height: 1.6;
         }
 
-        /* === RECUADRO ESPECIAL ESTRENO RYKER === */
+        /* === RECUADROS ESPECIALES RYKER & MI MUNDO EN CARICATURA === */
         .ryker-premiere-box {
             position: relative;
             border: 2px solid #C81E1E;
             background: linear-gradient(180deg, rgba(200, 30, 30, 0.04) 0%, rgba(200, 30, 30, 0.01) 100%);
             border-radius: 8px;
             padding: 28px 25px 30px;
-            margin: 0 0 50px;
+            margin: 0 0 36px;
             box-shadow: 0 6px 20px rgba(200, 30, 30, 0.08);
         }
         .ryker-premiere-badge {
@@ -268,12 +428,92 @@
             transform: translateY(-3px);
             box-shadow: 0 6px 18px rgba(200, 30, 30, 0.35);
         }
+
+        .mmec-dev-box {
+            position: relative;
+            border: 2px solid #0B1F3A;
+            background: linear-gradient(180deg, rgba(62, 139, 255, 0.06) 0%, rgba(11, 31, 58, 0.02) 100%);
+            border-radius: 8px;
+            padding: 28px 25px 30px;
+            margin: 0 0 50px;
+            box-shadow: 0 6px 20px rgba(11, 31, 58, 0.08);
+        }
+        .mmec-dev-badge {
+            position: absolute;
+            top: -13px;
+            right: 20px;
+            background-color: #0B1F3A;
+            color: #FFFFFF;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 5px 14px;
+            border-radius: 4px;
+            box-shadow: 0 3px 10px rgba(11, 31, 58, 0.28);
+        }
+        .btn-mmec-navy {
+            background: linear-gradient(135deg, #0B1F3A, #3E8BFF);
+            color: #FFFFFF;
+            padding: 13px 28px;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            border-radius: 4px;
+            display: inline-block;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            letter-spacing: 1px;
+        }
+        .btn-mmec-navy:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 18px rgba(11, 31, 58, 0.3);
+        }
+
+        /* Lightbox para zoom en portadas */
+        .lightbox-modal {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.92);
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            box-sizing: border-box;
+            cursor: zoom-out;
+        }
+        .lightbox-modal.active {
+            display: flex;
+        }
+        .lightbox-modal img {
+            max-width: 92%;
+            max-height: 90vh;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 35px;
+            color: #ffffff;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            line-height: 1;
+        }
+
         @media (max-width: 768px) {
             .ryker-banner-stretch {
                 height: 150px;
             }
-            .ryker-premiere-box {
+            .ryker-premiere-box,
+            .mmec-dev-box {
                 padding: 26px 16px 24px;
+            }
+            .reel-card {
+                flex: 0 0 175px;
             }
         }
 
@@ -310,6 +550,230 @@
             </p>
         </div>
 
+        <!-- CARRETE DE DESARROLLO, PRODUCCIÓN, LANZAMIENTOS Y OBRAS (10 AÑOS) -->
+        <section class="catalog-reel-section" aria-label="Catálogo visual de proyectos">
+            <div class="catalog-reel-header">
+                <div>
+                    <h2 class="catalog-reel-title">Desarrollo, Producción, Lanzamientos y Obras (10 Años)</h2>
+                    <p class="catalog-reel-subtitle">Desliza con el dedo o el ratón, usa las flechas o haz clic en cualquier portada para ampliar.</p>
+                </div>
+                <div class="reel-controls">
+                    <button type="button" class="reel-arrow-btn" id="reelPrev" aria-label="Desplazar carrete a la izquierda">&lsaquo;</button>
+                    <button type="button" class="reel-arrow-btn" id="reelNext" aria-label="Desplazar carrete a la derecha">&rsaquo;</button>
+                </div>
+            </div>
+
+            <div class="catalog-track" id="catalogTrack">
+                <article class="reel-card">
+                    <div class="reel-poster-wrap" onclick="openLightbox('20261203_230702_110755.jpg')">
+                        <img src="20261203_230702_110755.jpg" alt="RYKER: Entre dos mundos - Episodio Piloto">
+                        <span class="reel-zoom-chip">Zoom</span>
+                    </div>
+                    <div class="reel-card-body">
+                        <span class="reel-format">Animación · Piloto</span>
+                        <h3 class="reel-card-title">RYKER: Entre dos mundos</h3>
+                        <p class="reel-card-desc">Episodio piloto en producción para el 10.º aniversario del Universo GDM.</p>
+                        <a href="ryker.html" class="reel-link-btn">Ver ficha</a>
+                    </div>
+                </article>
+
+                <article class="reel-card">
+                    <div class="reel-poster-wrap" onclick="openLightbox('Poster oficial MMEC_2.jpg')">
+                        <img src="Poster oficial MMEC_2.jpg" alt="Mi Mundo en Caricatura - Póster Oficial">
+                        <span class="reel-zoom-chip">Zoom</span>
+                    </div>
+                    <div class="reel-card-body">
+                        <span class="reel-format">Animación · Infantil</span>
+                        <h3 class="reel-card-title">Mi Mundo en Caricatura</h3>
+                        <p class="reel-card-desc">Serie didáctica con cápsulas de números, letras, colores y formas.</p>
+                        <a href="mi-mundo-en-caricatura.html" class="reel-link-btn">Ver ficha</a>
+                    </div>
+                </article>
+
+                <article class="reel-card">
+                    <div class="reel-poster-wrap" onclick="openLightbox('20260728_002632_015408.jpg')">
+                        <img src="20260728_002632_015408.jpg" alt="Universo GDM - 10 Años">
+                        <span class="reel-zoom-chip">Zoom</span>
+                    </div>
+                    <div class="reel-card-body">
+                        <span class="reel-format">Universo · 10 Años</span>
+                        <h3 class="reel-card-title">God, Devil and Me</h3>
+                        <p class="reel-card-desc">Ilustración, historias, diseño y personajes del ecosistema GDM.</p>
+                        <a href="gdm.html" class="reel-link-btn">Universo GDM</a>
+                    </div>
+                </article>
+
+                <article class="reel-card">
+                    <div class="reel-poster-wrap" onclick="openLightbox('Screenshot_20261220-014434_015047.jpg')">
+                        <img src="Screenshot_20261220-014434_015047.jpg" alt="Angel Curiosidades - Del Cero al Uno">
+                        <span class="reel-zoom-chip">Zoom</span>
+                    </div>
+                    <div class="reel-card-body">
+                        <span class="reel-format">Libro · 10 Años</span>
+                        <h3 class="reel-card-title">Del Cero al Uno</h3>
+                        <p class="reel-card-desc">Recopilatorio de 10 años de datos y curiosidades.</p>
+                        <a href="angel-curiosidades.html" class="reel-link-btn">Curiosidades</a>
+                    </div>
+                </article>
+
+                <article class="reel-card">
+                    <div class="reel-poster-wrap" onclick="openLightbox('Screenshot_20261220-014507_015033.jpg')">
+                        <img src="Screenshot_20261220-014507_015033.jpg" alt="Antología Artbook 10 Años">
+                        <span class="reel-zoom-chip">Zoom</span>
+                    </div>
+                    <div class="reel-card-body">
+                        <span class="reel-format">Libro · Artbook</span>
+                        <h3 class="reel-card-title">Antología Artbook (2014–2026)</h3>
+                        <p class="reel-card-desc">Artes, bocetos, stickers e historias inéditas del estudio.</p>
+                        <span class="reel-status-muted">Sin enlace aún</span>
+                    </div>
+                </article>
+
+                <article class="reel-card">
+                    <div class="reel-poster-wrap" onclick="openLightbox('Screenshot_20260507-145422_015642.jpg')">
+                        <img src="Screenshot_20260507-145422_015642.jpg" alt="Ryker: Entre dos mundos #0">
+                        <span class="reel-zoom-chip">Zoom</span>
+                    </div>
+                    <div class="reel-card-body">
+                        <span class="reel-format">Historia Ilustrada</span>
+                        <h3 class="reel-card-title">Ryker #0 (Ed. 2023)</h3>
+                        <p class="reel-card-desc">Volumen inicial de la obra escrita e ilustrada.</p>
+                        <span class="reel-status-muted">Sin enlace aún</span>
+                    </div>
+                </article>
+
+                <article class="reel-card">
+                    <div class="reel-poster-wrap" onclick="openLightbox('Screenshot_20260507-145458_015628.jpg')">
+                        <img src="Screenshot_20260507-145458_015628.jpg" alt="Ryker: Entre dos mundos #1">
+                        <span class="reel-zoom-chip">Zoom</span>
+                    </div>
+                    <div class="reel-card-body">
+                        <span class="reel-format">Historia Ilustrada</span>
+                        <h3 class="reel-card-title">Ryker #1 (Ed. 2024)</h3>
+                        <p class="reel-card-desc">Continuación editorial del arco de Ryker.</p>
+                        <span class="reel-status-muted">Sin enlace aún</span>
+                    </div>
+                </article>
+
+                <article class="reel-card">
+                    <div class="reel-poster-wrap" onclick="openLightbox('20260507_144310_015704.jpg')">
+                        <img src="20260507_144310_015704.jpg" alt="El Guardián Secreto - Las Crónicas de Allius Vol. 1">
+                        <span class="reel-zoom-chip">Zoom</span>
+                    </div>
+                    <div class="reel-card-body">
+                        <span class="reel-format">Libro · Crónicas</span>
+                        <h3 class="reel-card-title">Las Crónicas de Allius Vol. 1</h3>
+                        <p class="reel-card-desc">El Guardián Secreto · edición ilustrada.</p>
+                        <span class="reel-status-muted">Sin enlace aún</span>
+                    </div>
+                </article>
+
+                <article class="reel-card">
+                    <div class="reel-poster-wrap" onclick="openLightbox('Screenshot_20260507-145552_015615.jpg')">
+                        <img src="Screenshot_20260507-145552_015615.jpg" alt="El Guardián Secreto #1">
+                        <span class="reel-zoom-chip">Zoom</span>
+                    </div>
+                    <div class="reel-card-body">
+                        <span class="reel-format">Libro · Reedición</span>
+                        <h3 class="reel-card-title">El Guardián Secreto #1</h3>
+                        <p class="reel-card-desc">Reedición de la batalla del ejército de hielo y la reyna roja.</p>
+                        <span class="reel-status-muted">Sin enlace aún</span>
+                    </div>
+                </article>
+
+                <article class="reel-card">
+                    <div class="reel-poster-wrap" onclick="openLightbox('Screenshot_20260507-145342_015652.jpg')">
+                        <img src="Screenshot_20260507-145342_015652.jpg" alt="Las Crónicas de Arthelion - El Hombre de Lata Vol. 1">
+                        <span class="reel-zoom-chip">Zoom</span>
+                    </div>
+                    <div class="reel-card-body">
+                        <span class="reel-format">Libro · Fantasía</span>
+                        <h3 class="reel-card-title">Crónicas de Arthelion Vol. 1</h3>
+                        <p class="reel-card-desc">El Hombre de Lata en el universo de fantasía.</p>
+                        <span class="reel-status-muted">Sin enlace aún</span>
+                    </div>
+                </article>
+
+                <article class="reel-card">
+                    <div class="reel-poster-wrap" onclick="openLightbox('Screenshot_20260507-145640_015609.jpg')">
+                        <img src="Screenshot_20260507-145640_015609.jpg" alt="Mi Encuentro con la Bestia">
+                        <span class="reel-zoom-chip">Zoom</span>
+                    </div>
+                    <div class="reel-card-body">
+                        <span class="reel-format">Historia Ilustrada</span>
+                        <h3 class="reel-card-title">Mi Encuentro con la Bestia</h3>
+                        <p class="reel-card-desc">Relato ilustrado del archivo de Angel Cruger.</p>
+                        <span class="reel-status-muted">Sin enlace aún</span>
+                    </div>
+                </article>
+
+                <article class="reel-card">
+                    <div class="reel-poster-wrap" onclick="openLightbox('Screenshot_20260507-145714_015557.jpg')">
+                        <img src="Screenshot_20260507-145714_015557.jpg" alt="El Veneno Más Hermoso">
+                        <span class="reel-zoom-chip">Zoom</span>
+                    </div>
+                    <div class="reel-card-body">
+                        <span class="reel-format">Historia Ilustrada</span>
+                        <h3 class="reel-card-title">El Veneno Más Hermoso</h3>
+                        <p class="reel-card-desc">Obra dramática ilustrada del catálogo.</p>
+                        <span class="reel-status-muted">Sin enlace aún</span>
+                    </div>
+                </article>
+
+                <article class="reel-card">
+                    <div class="reel-poster-wrap" onclick="openLightbox('Screenshot_20260507-145740_015541.jpg')">
+                        <img src="Screenshot_20260507-145740_015541.jpg" alt="Final End's - Un Mundo en Guerra">
+                        <span class="reel-zoom-chip">Zoom</span>
+                    </div>
+                    <div class="reel-card-body">
+                        <span class="reel-format">Historia Ilustrada</span>
+                        <h3 class="reel-card-title">Final End's</h3>
+                        <p class="reel-card-desc">Un Mundo en Guerra · archivo original.</p>
+                        <span class="reel-status-muted">Sin enlace aún</span>
+                    </div>
+                </article>
+
+                <article class="reel-card">
+                    <div class="reel-poster-wrap" onclick="openLightbox('Screenshot_20260507-145803_015527.jpg')">
+                        <img src="Screenshot_20260507-145803_015527.jpg" alt="Arlifth">
+                        <span class="reel-zoom-chip">Zoom</span>
+                    </div>
+                    <div class="reel-card-body">
+                        <span class="reel-format">Historia Ilustrada</span>
+                        <h3 class="reel-card-title">Arlifth</h3>
+                        <p class="reel-card-desc">El Infierno de... · portada de archivo.</p>
+                        <span class="reel-status-muted">Sin enlace aún</span>
+                    </div>
+                </article>
+
+                <article class="reel-card">
+                    <div class="reel-poster-wrap" onclick="openLightbox('Screenshot_20260507-145828_015511.jpg')">
+                        <img src="Screenshot_20260507-145828_015511.jpg" alt="Auro - Ecos de un Mundo Fracturado">
+                        <span class="reel-zoom-chip">Zoom</span>
+                    </div>
+                    <div class="reel-card-body">
+                        <span class="reel-format">Libro · Compilatorio</span>
+                        <h3 class="reel-card-title">Auro Vol. Compilatorio</h3>
+                        <p class="reel-card-desc">Ecos de un Mundo Fracturado.</p>
+                        <span class="reel-status-muted">Sin enlace aún</span>
+                    </div>
+                </article>
+
+                <article class="reel-card">
+                    <div class="reel-poster-wrap" onclick="openLightbox('20260929_101421_015106.jpg')">
+                        <img src="20260929_101421_015106.jpg" alt="Fenómenos de la Realidad Conciente">
+                        <span class="reel-zoom-chip">Zoom</span>
+                    </div>
+                    <div class="reel-card-body">
+                        <span class="reel-format">Libro · Ensayo</span>
+                        <h3 class="reel-card-title">Fenómenos de la Realidad Conciente</h3>
+                        <p class="reel-card-desc">Obra de Angel Cruger en archivo.</p>
+                        <span class="reel-status-muted">Sin enlace aún</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
         <div class="ryker-premiere-box">
             <span class="ryker-premiere-badge">ESTRENO 2027</span>
             <img src="banner_ryker_hd.jpg" alt="RYKER - Entre dos mundos Estreno" class="ryker-banner-stretch">
@@ -318,6 +782,17 @@
             </p>
             <div class="ryker-premiere-actions">
                 <a href="ryker.html" class="btn-ryker-red">DESCUBRIR RYKER</a>
+            </div>
+        </div>
+
+        <div class="mmec-dev-box">
+            <span class="mmec-dev-badge">EN DESARROLLO</span>
+            <img src="Banner oficial MMEC.jpg" alt="Mi Mundo en Caricatura - En Desarrollo" class="ryker-banner-stretch">
+            <p class="ryker-premiere-desc">
+                Conoce <strong>Mi Mundo en Caricatura</strong>, la propuesta infantil educativa de Angel Curiosidades RED y Red Rainbow con 10 a 12 cápsulas sobre números sencillos, letras, colores, formas y curiosidades para niñas y niños de 6 meses a 5 años, actualmente en fase de preproducción y producción.
+            </p>
+            <div class="ryker-premiere-actions">
+                <a href="mi-mundo-en-caricatura.html" class="btn-mmec-navy">DESCUBRIR MI MUNDO EN CARICATURA</a>
             </div>
         </div>
 
@@ -373,6 +848,12 @@
 
     </main>
 
+    <!-- Lightbox para ampliar portadas del carrete -->
+    <div id="lightboxModal" class="lightbox-modal" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightboxImg" src="" alt="Vista ampliada de portada">
+    </div>
+
     <footer style="padding: 60px 30px; text-align: center; border-top: 1px solid var(--border-color); margin-top: 100px; background: var(--bg-alt);">
         <p style="font-size: 0.8rem; color: var(--text-muted);">
             © 2026 <strong>NOTKOMO NETWORKS</strong>. Todos los derechos reservados. <br>
@@ -381,5 +862,66 @@
     </footer>
 
     <script src="menu.js"></script>
+    <script>
+        (function() {
+            const track = document.getElementById('catalogTrack');
+            const prevBtn = document.getElementById('reelPrev');
+            const nextBtn = document.getElementById('reelNext');
+            let isDown = false;
+            let startX = 0;
+            let scrollLeft = 0;
+            let moved = false;
+
+            const step = () => Math.max(240, track.clientWidth * 0.65);
+
+            prevBtn.addEventListener('click', () => {
+                track.scrollBy({ left: -step(), behavior: 'smooth' });
+            });
+            nextBtn.addEventListener('click', () => {
+                track.scrollBy({ left: step(), behavior: 'smooth' });
+            });
+
+            track.addEventListener('mousedown', (e) => {
+                isDown = true;
+                moved = false;
+                track.classList.add('dragging');
+                startX = e.pageX - track.offsetLeft;
+                scrollLeft = track.scrollLeft;
+            });
+
+            window.addEventListener('mouseup', () => {
+                isDown = false;
+                track.classList.remove('dragging');
+            });
+
+            track.addEventListener('mousemove', (e) => {
+                if (!isDown) return;
+                e.preventDefault();
+                const x = e.pageX - track.offsetLeft;
+                const walk = (x - startX) * 1.35;
+                if (Math.abs(walk) > 6) moved = true;
+                track.scrollLeft = scrollLeft - walk;
+            });
+
+            window.openLightbox = function(src) {
+                if (moved) {
+                    moved = false;
+                    return;
+                }
+                const modal = document.getElementById('lightboxModal');
+                const img = document.getElementById('lightboxImg');
+                img.src = src;
+                modal.classList.add('active');
+            };
+
+            window.closeLightbox = function() {
+                document.getElementById('lightboxModal').classList.remove('active');
+            };
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') window.closeLightbox();
+            });
+        })();
+    </script>
 </body>
 </html>
