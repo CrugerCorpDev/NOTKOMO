@@ -93,8 +93,147 @@
             color: #333;
         }
 
+        /* Antecedente CrEaTuF MEDIA con espacio para logo pequeño a la izquierda */
+        .creatuf-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 18px;
+            background: #f9fbff;
+            border: 1px solid #dce8fa;
+            border-left: 4px solid var(--one-blue);
+            border-radius: 8px;
+            padding: 18px 20px;
+            margin: 18px 0 28px;
+        }
+        .creatuf-logo-slot {
+            width: 84px;
+            height: 84px;
+            flex-shrink: 0;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #cfe0fa;
+            background: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .creatuf-logo-slot img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+        }
+        .creatuf-logo-fallback {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 6px;
+            box-sizing: border-box;
+            background: var(--one-blue-soft);
+            color: var(--one-blue);
+            font-family: monospace;
+            font-size: 0.65rem;
+            font-weight: 700;
+            line-height: 1.25;
+        }
+        .creatuf-card p {
+            margin: 0;
+            font-size: 0.98rem;
+            color: #333;
+        }
+
+        /* Bloque de invitaciones y festival */
+        .festival-invite-box {
+            background: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            border-top: 4px solid #0B1F3A;
+            border-radius: 8px;
+            padding: 22px 24px;
+            margin: 22px 0 32px;
+        }
+        .festival-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 14px;
+            font-family: monospace;
+            font-size: 0.82rem;
+        }
+        .festival-pill {
+            background: #0B1F3A;
+            color: #ffffff;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-weight: 700;
+        }
+        .festival-pill-soft {
+            background: #e8effa;
+            color: #0B1F3A;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-weight: 700;
+        }
+        .invite-media-wrap {
+            margin-top: 22px;
+            text-align: center;
+        }
+        .invite-media-card {
+            display: inline-block;
+            max-width: 440px;
+            width: 100%;
+            background: #ffffff;
+            border: 1px solid #dcdcdc;
+            border-radius: 8px;
+            padding: 10px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+            cursor: zoom-in;
+        }
+        .invite-media-card img {
+            width: 100%;
+            max-height: 440px;
+            object-fit: contain;
+            border-radius: 6px;
+            display: block;
+        }
+        .invite-caption {
+            margin-top: 10px;
+            font-size: 0.82rem;
+            color: #666;
+            font-family: monospace;
+        }
+
+        /* Lightbox */
+        .lightbox-modal {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            left: 0; top: 0;
+            width: 100%; height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            box-sizing: border-box;
+            cursor: zoom-out;
+        }
+        .lightbox-modal.active { display: flex; }
+        .lightbox-modal img {
+            max-width: 92%; max-height: 90vh;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+        .lightbox-close {
+            position: absolute; top: 20px; right: 35px;
+            color: #fff; font-size: 40px; font-weight: bold; cursor: pointer;
+        }
+
         @media (max-width: 768px) {
             .wiki-infobox { float: none; width: 100%; max-width: 100%; margin: 0 0 30px 0; box-sizing: border-box; }
+            .creatuf-card { flex-direction: column; align-items: center; text-align: center; }
         }
     </style>
 </head>
@@ -134,12 +273,13 @@
                     <span>NO DISPONIBLE</span>
                 </div>
                 <div class="wiki-infobox-row"><div class="wiki-infobox-label">Siglas</div><div class="wiki-infobox-data">ONE — Original NOTKOMO Entretenimiento STUDIO</div></div>
+                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Antecedente</div><div class="wiki-infobox-data">CrEaTuF MEDIA (desde 2013)</div></div>
                 <div class="wiki-infobox-row"><div class="wiki-infobox-label">Clasificación</div><div class="wiki-infobox-data">Casa de Producción Multimedios Personal (CPMP)</div></div>
                 <div class="wiki-infobox-row"><div class="wiki-infobox-label">Fundador</div><div class="wiki-infobox-data"><a href="angel-cruger.html" style="color: #3E8BFF; font-weight: bold;">Angel Cruger</a></div></div>
                 <div class="wiki-infobox-row"><div class="wiki-infobox-label">Red</div><div class="wiki-infobox-data"><a href="index.html" style="color: #3E8BFF; font-weight: 600;">NOTKOMO NETWORKS</a></div></div>
-                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Áreas</div><div class="wiki-infobox-data">Fotografía, sesiones, guion, iluminación, filmación y video</div></div>
-                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Directorio</div><div class="wiki-infobox-data"><a href="https://cine.directoriobajacreativa.com/listing/angel-cruger/" target="_blank" rel="noopener">Directorio Baja Creativa</a></div></div>
-                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Estado</div><div class="wiki-infobox-data">Información en desarrollo</div></div>
+                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Áreas</div><div class="wiki-infobox-data">Diseño gráfico, fotografía, edición, sesiones, guion, iluminación y video</div></div>
+                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Directorio</div><div class="wiki-infobox-data"><a href="https://cine.directoriobajacreativa.com/listing/angel-cruger/" target="_blank" rel="noopener">Directorio Baja Creativa</a> (transición a holding NOTKOMO)</div></div>
+                <div class="wiki-infobox-row"><div class="wiki-infobox-label">Estado</div><div class="wiki-infobox-data">Activo / Documentación en ampliación</div></div>
             </div>
 
             <!-- Sumario -->
@@ -149,7 +289,8 @@
                     <li style="margin-bottom: 8px;"><a href="#que-es" style="color: #0645ad; text-decoration: none;">1. ¿Qué es ONESTUDIO?</a></li>
                     <li style="margin-bottom: 8px;"><a href="#produccion" style="color: #0645ad; text-decoration: none;">2. Fotografía, video y producción</a></li>
                     <li style="margin-bottom: 8px;"><a href="#vinculos" style="color: #0645ad; text-decoration: none;">3. Vínculos con proyectos y directorio</a></li>
-                    <li><a href="#desarrollo" style="color: #0645ad; text-decoration: none;">4. Documentación en desarrollo</a></li>
+                    <li style="margin-bottom: 8px;"><a href="#invitaciones" style="color: #0645ad; text-decoration: none;">4. Invitaciones y presencia en festivales</a></li>
+                    <li><a href="#desarrollo" style="color: #0645ad; text-decoration: none;">5. Documentación en desarrollo</a></li>
                 </ul>
             </div>
             <div style="clear: both;"></div>
@@ -158,6 +299,19 @@
             <p>
                 <strong>ONESTUDIO</strong> es una <strong>Casa de Producción Multimedios Personal (CPMP)</strong> dentro del ecosistema de <a href="index.html" style="color: #3E8BFF; font-weight: 600; text-decoration: none;">NOTKOMO NETWORKS</a>. Las siglas <strong>ONE</strong> corresponden a <strong>Original NOTKOMO Entretenimiento STUDIO</strong>, concebido como el primer estudio con el que se formalizaron contenidos de video y otras producciones vinculadas inicialmente a <a href="angel-curiosidades.html" style="color: #3E8BFF; font-weight: 600; text-decoration: none;">Angel Curiosidades</a>.
             </p>
+
+            <div class="creatuf-card">
+                <div class="creatuf-logo-slot" aria-label="Espacio para logo de CrEaTuF MEDIA">
+                    <img src="logo_creatuf_media.png" alt="Logo CrEaTuF MEDIA" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="creatuf-logo-fallback" style="display:none;">
+                        <span>LOGO</span>
+                        <span>CrEaTuF</span>
+                    </div>
+                </div>
+                <p>
+                    <strong>Antecedente creativo (CrEaTuF MEDIA):</strong> ONESTUDIO funciona como la continuación del estudio creativo y de diseño <strong>CrEaTuF MEDIA</strong>, dedicado a la generación de contenidos —principalmente diseño gráfico, fotografía y edición— que operó de forma intermitente desde <strong>2013</strong> con presencia en redes sociales.
+                </p>
+            </div>
 
             <h2 class="wiki-section-title" id="produccion">Fotografía, video y producción</h2>
             <p>
@@ -169,8 +323,30 @@
                 Al haberse originado para formalizar producciones audiovisuales y de contenido alrededor de <a href="angel-curiosidades.html" style="color: #3E8BFF; font-weight: 600; text-decoration: none;">Angel Curiosidades</a>, ONESTUDIO mantiene relación con múltiples proyectos del entorno creativo de <a href="angel-cruger.html" style="color: #3E8BFF; font-weight: 600; text-decoration: none;">Angel Cruger</a> y del <a href="gdm.html" style="color: #3E8BFF; font-weight: 600; text-decoration: none;">Universo GDM</a>.
             </p>
             <p>
-                Asimismo, cuenta con vinculación a un perfil registrado en el directorio creativo de Baja California: <a href="https://cine.directoriobajacreativa.com/listing/angel-cruger/" target="_blank" rel="noopener" style="color: #0645ad;">https://cine.directoriobajacreativa.com/listing/angel-cruger/</a>.
+                Asimismo, cuenta con vinculación a un perfil registrado en el directorio creativo de Baja California: <a href="https://cine.directoriobajacreativa.com/listing/angel-cruger/" target="_blank" rel="noopener" style="color: #0645ad;">https://cine.directoriobajacreativa.com/listing/angel-cruger/</a>. Por el momento el registro figura vinculado a la etapa de estudio/creador y se encuentra en proceso de actualización para reflejar al holding de <strong>NOTKOMO NETWORKS</strong>.
             </p>
+
+            <h2 class="wiki-section-title" id="invitaciones">Invitaciones y presencia en festivales</h2>
+            <div class="festival-invite-box">
+                <div class="festival-meta">
+                    <span class="festival-pill">FICENS 2026 · ENSENADA</span>
+                    <span class="festival-pill-soft">3.ª EDICIÓN · ENSENADA FILM MARKET</span>
+                    <span class="festival-pill-soft">INVITACIÓN FORMAL (SIN ASISTENCIA PRESENCIAL)</span>
+                </div>
+                <p style="margin: 0 0 12px 0;">
+                    El ecosistema audiovisual de <strong>ONESTUDIO</strong> recibió invitación formal para sumarse a las actividades vinculadas al <strong>5.º Festival Internacional de Cine en Ensenada (FICENS 2026)</strong>, incluyendo la convocatoria a la <strong>3.ª edición del Ensenada Film Market</strong> —espacio de industria respaldado por instancias como CODEEN, FIDEM y Economía Baja California— y el directorio de industria nacional de la edición 2026.
+                </p>
+                <p style="margin: 0; font-size: 0.95rem; color: #444;">
+                    Por motivos de agenda y cierre de producción, no fue posible concretar asistencia presencial en esta edición; se documenta como antecedente de vinculación institucional dentro del catálogo de invitaciones de la casa productora (con datos de contacto terceros omitidos por privacidad).
+                </p>
+
+                <div class="invite-media-wrap">
+                    <div class="invite-media-card" onclick="openLightbox('3er edicion Mercado de Cine FICENS.jpg')">
+                        <img src="3er edicion Mercado de Cine FICENS.jpg" alt="Invitación 3.ª Edición Ensenada Film Market - FICENS 2026">
+                        <div class="invite-caption">🔍 Clic para ampliar · 3.ª Edición Ensenada Film Market (FICENS 2026)</div>
+                    </div>
+                </div>
+            </div>
 
             <h2 class="wiki-section-title" id="desarrollo">Documentación en desarrollo</h2>
             <div class="one-estado-aviso">
@@ -180,10 +356,30 @@
         </div>
     </main>
 
+    <!-- Lightbox Modal para ampliar invitación -->
+    <div id="lightboxModal" class="lightbox-modal" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightboxImg" src="" alt="Vista ampliada">
+    </div>
+
     <footer style="text-align: center; padding: 40px; margin-top: 50px; font-family: monospace; color: #888;">
         &copy; 2026 <a href="index.html" style="color: inherit;">NOTKOMO NETWORKS</a>
     </footer>
 
     <script src="menu.js"></script>
+    <script>
+        function openLightbox(src) {
+            const modal = document.getElementById('lightboxModal');
+            const img = document.getElementById('lightboxImg');
+            img.src = src;
+            modal.classList.add('active');
+        }
+        function closeLightbox() {
+            document.getElementById('lightboxModal').classList.remove('active');
+        }
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') closeLightbox();
+        });
+    </script>
 </body>
 </html>
