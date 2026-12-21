@@ -18,7 +18,7 @@
             font-weight: bold; padding: 12px; margin-bottom: 15px; font-size: 1.2rem;
             border-radius: 4px; text-transform: uppercase; letter-spacing: 1px;
         }
-        .wiki-infobox img { max-width: 100%; height: auto; display: block; margin: 0 auto 15px; border-radius: 4px; }
+        .wiki-infobox img { max-width: 100%; height: auto; display: block; margin: 0 auto 15px; border-radius: 4px; cursor: zoom-in; }
         .wiki-infobox-row { display: flex; border-bottom: 1px solid #eeeeee; padding: 10px 0; }
         .wiki-infobox-row:last-child { border-bottom: none; }
         .wiki-infobox-label { font-weight: bold; width: 40%; color: var(--text-main); }
@@ -58,27 +58,24 @@
 
         /* Ficha de descripción tipo tríptico: póster izquierda + bloque unido (centro/derecha) */
         .triptico-ficha {
+            clear: both;
             display: grid;
-            grid-template-columns: minmax(220px, 0.82fr) minmax(0, 1.88fr);
+            grid-template-columns: 230px minmax(0, 1fr);
             gap: 20px;
-            align-items: stretch;
-            margin: 24px 0 36px;
+            align-items: start;
+            margin: 28px 0 36px;
         }
         .triptico-poster {
             background: #f8fafc;
             border: 1px solid #e2e8f0;
             border-radius: 8px;
-            padding: 12px;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
+            padding: 10px;
             box-shadow: 0 4px 12px rgba(11, 31, 58, 0.06);
             cursor: zoom-in;
         }
         .triptico-poster img {
             width: 100%;
-            height: 100%;
-            max-height: 360px;
+            aspect-ratio: 3 / 4;
             object-fit: cover;
             border-radius: 6px;
             display: block;
@@ -95,29 +92,32 @@
             border: 1px solid #e2e8f0;
             border-left: 5px solid #e63946;
             border-radius: 8px;
-            padding: 22px 24px;
+            padding: 20px 24px;
             box-shadow: 0 4px 14px rgba(11, 31, 58, 0.05);
-            display: grid;
-            grid-template-columns: 150px minmax(0, 1fr);
+            display: flex;
             gap: 20px;
-            align-items: start;
+            align-items: flex-start;
         }
         .triptico-icono-wrap {
+            flex: 0 0 128px;
             text-align: center;
             cursor: zoom-in;
         }
         .triptico-icono-wrap img {
-            width: 100%;
-            aspect-ratio: 1 / 1;
+            width: 128px;
+            height: 128px;
             object-fit: cover;
             border-radius: 8px;
             border: 1px solid #cbd5e1;
             display: block;
         }
         .triptico-texto {
+            flex: 1;
+            min-width: 0;
             text-align: justify;
-            font-size: 0.98rem;
-            line-height: 1.78;
+            hyphens: auto;
+            font-size: 0.96rem;
+            line-height: 1.72;
             color: #222;
         }
         .triptico-texto h3 {
@@ -144,6 +144,7 @@
         }
         .content-body p {
             text-align: justify;
+            hyphens: auto;
         }
         .clearfix::after { content: ""; clear: both; display: table; }
 
@@ -164,12 +165,15 @@
         .lightbox-close { position: absolute; top: 20px; right: 35px; color: #fff; font-size: 40px; font-weight: bold; cursor: pointer; }
 
         @media (max-width: 860px) {
-            .triptico-ficha,
-            .triptico-bloque-unido {
+            .triptico-ficha {
                 grid-template-columns: 1fr;
             }
+            .triptico-bloque-unido {
+                flex-direction: column;
+            }
             .triptico-icono-wrap {
-                max-width: 180px;
+                flex: none;
+                width: 128px;
                 margin: 0 auto;
             }
         }
@@ -198,7 +202,7 @@
             
             <div class="wiki-infobox">
                 <div class="wiki-infobox-title">Red Rainbow</div>
-                <img src="icono RED MMEC.jpeg" alt="Red Rainbow - Ícono RED MMEC" onclick="openLightbox('icono RED MMEC.jpeg')">
+                <img src="red_rainbow_perfil.jpg" alt="Red Rainbow - Perfil" onclick="openLightbox('red_rainbow_perfil.jpg')">
                 <div class="wiki-infobox-row">
                     <div class="wiki-infobox-label">Creador</div>
                     <div class="wiki-infobox-data"><a href="angel-cruger.html">Angel Cruger</a></div>
@@ -227,8 +231,19 @@
 
             <p style="font-size: 1.15rem;"><strong>Red Rainbow</strong> es el embajador oficial de <strong>NOTKOMO NETWORKS</strong>, el ícono principal de <a href="angel-curiosidades.html" style="color: #e63946; font-weight: 600; text-decoration: none;">Angel Curiosidades Oficial</a> en redes y canales, y un personaje clave dentro del ecosistema creativo de <a href="angel-cruger.html" style="color: #0645ad;">Angel Cruger</a>.</p>
 
-            <!-- FICHA DE DESCRIPCIÓN TIPO TRÍPTICO -->
-            <section class="triptico-ficha" aria-label="Ficha de descripción de Red Rainbow junto a Mi Mundo en Caricatura">
+            <div class="wiki-toc" style="background: #f9f9f9; border: 1px solid #e0e0e0; border-left: 4px solid #e63946; padding: 20px 25px; border-radius: 4px; margin: 30px 0; max-width: 400px;">
+                <h2 style="margin-top: 0; font-size: 1rem; color: #333; text-transform: uppercase;">SUMARIO</h2>
+                <ul style="list-style: none; padding: 0; margin: 0;">
+                    <li style="margin-bottom: 8px;"><a href="#ficha-triptico" style="color: #0645ad; text-decoration: none;">1. Ficha de Descripción</a></li>
+                    <li style="margin-bottom: 8px;"><a href="#personaje" style="color: #0645ad; text-decoration: none;">2. El Personaje</a></li>
+                    <li style="margin-bottom: 8px;"><a href="#detalles" style="color: #0645ad; text-decoration: none;">3. Detalles y Apariciones</a></li>
+                    <li><a href="#historia" style="color: #0645ad; text-decoration: none;">4. Historia en el Universo GDM</a></li>
+                </ul>
+            </div>
+            <div style="clear: both;"></div>
+
+            <!-- FICHA DE DESCRIPCIÓN TIPO TRÍPTICO (DEBAJO DEL INFOBOX PARA ANCHO COMPLETO) -->
+            <section id="ficha-triptico" class="triptico-ficha" aria-label="Ficha de descripción de Red Rainbow junto a Mi Mundo en Caricatura">
                 <div class="triptico-poster" onclick="openLightbox('Poster oficial MMEC.jpg')">
                     <img src="Poster oficial MMEC.jpg" alt="Póster oficial de Mi Mundo en Caricatura">
                     <div class="triptico-caption">Póster · Mi Mundo en Caricatura</div>
@@ -250,16 +265,6 @@
                     </div>
                 </div>
             </section>
-
-            <div class="wiki-toc" style="background: #f9f9f9; border: 1px solid #e0e0e0; border-left: 4px solid #e63946; padding: 20px 25px; border-radius: 4px; margin: 30px 0; max-width: 400px;">
-                <h2 style="margin-top: 0; font-size: 1rem; color: #333; text-transform: uppercase;">SUMARIO</h2>
-                <ul style="list-style: none; padding: 0; margin: 0;">
-                    <li style="margin-bottom: 8px;"><a href="#personaje" style="color: #0645ad; text-decoration: none;">1. El Personaje</a></li>
-                    <li style="margin-bottom: 8px;"><a href="#detalles" style="color: #0645ad; text-decoration: none;">2. Detalles y Apariciones</a></li>
-                    <li><a href="#historia" style="color: #0645ad; text-decoration: none;">3. Historia en el Universo GDM</a></li>
-                </ul>
-            </div>
-            <div style="clear: both;"></div>
 
             <h2 class="wiki-section-title" id="personaje">El Personaje</h2>
             <img src="red_evolucion.jpg" alt="Evolución Personaje" class="img-banner" onclick="openLightbox('red_evolucion.jpg')">
