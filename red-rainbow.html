@@ -13,7 +13,6 @@
             padding: 15px; margin: 0 0 20px 30px; font-family: sans-serif; font-size: 0.85rem;
             border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);
         }
-        /* Color rojo característico de Red Rainbow */
         .wiki-infobox-title {
             background-color: #e63946; color: white; text-align: center;
             font-weight: bold; padding: 12px; margin-bottom: 15px; font-size: 1.2rem;
@@ -27,28 +26,171 @@
         .wiki-infobox-data a { color: #0645ad; text-decoration: none; }
         .wiki-infobox-data a:hover { text-decoration: underline; }
 
+        /* Espacio reservado para banner futuro de Red Rainbow */
+        .rr-banner-slot {
+            width: 100%;
+            min-height: 150px;
+            border-radius: 10px;
+            border: 2px dashed rgba(230, 57, 70, 0.45);
+            background: linear-gradient(135deg, rgba(230, 57, 70, 0.08), rgba(11, 31, 58, 0.06));
+            overflow: hidden;
+            margin-bottom: 28px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: zoom-in;
+        }
+        .rr-banner-slot img {
+            width: 100%;
+            height: auto;
+            max-height: 240px;
+            object-fit: cover;
+            display: block;
+        }
+        .rr-banner-placeholder {
+            padding: 28px 20px;
+            text-align: center;
+            font-family: monospace;
+            font-size: 0.85rem;
+            color: #991b1b;
+        }
+
+        /* Ficha de descripción tipo tríptico: póster izquierda + bloque unido (centro/derecha) */
+        .triptico-ficha {
+            display: grid;
+            grid-template-columns: minmax(220px, 0.82fr) minmax(0, 1.88fr);
+            gap: 20px;
+            align-items: stretch;
+            margin: 24px 0 36px;
+        }
+        .triptico-poster {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 4px 12px rgba(11, 31, 58, 0.06);
+            cursor: zoom-in;
+        }
+        .triptico-poster img {
+            width: 100%;
+            height: 100%;
+            max-height: 360px;
+            object-fit: cover;
+            border-radius: 6px;
+            display: block;
+        }
+        .triptico-caption {
+            margin-top: 8px;
+            font-family: monospace;
+            font-size: 0.74rem;
+            color: #555;
+            text-align: center;
+        }
+        .triptico-bloque-unido {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-left: 5px solid #e63946;
+            border-radius: 8px;
+            padding: 22px 24px;
+            box-shadow: 0 4px 14px rgba(11, 31, 58, 0.05);
+            display: grid;
+            grid-template-columns: 150px minmax(0, 1fr);
+            gap: 20px;
+            align-items: start;
+        }
+        .triptico-icono-wrap {
+            text-align: center;
+            cursor: zoom-in;
+        }
+        .triptico-icono-wrap img {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 1px solid #cbd5e1;
+            display: block;
+        }
+        .triptico-texto {
+            text-align: justify;
+            font-size: 0.98rem;
+            line-height: 1.78;
+            color: #222;
+        }
+        .triptico-texto h3 {
+            margin: 0 0 10px 0;
+            font-size: 1.15rem;
+            color: #0B1F3A;
+            text-align: left;
+        }
+        .triptico-texto p {
+            margin: 0 0 12px 0;
+        }
+        .triptico-texto p:last-child {
+            margin-bottom: 0;
+        }
+
         /* Clases para flotar las imágenes e integrarlas al texto */
-        .img-float-left { float: left; margin: 5px 25px 20px 0; max-width: 280px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
-        .img-float-right { float: right; margin: 5px 0 20px 25px; max-width: 280px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
-        /* Clase específica para el banner largo */
-        .img-banner { width: 100%; max-width: 800px; height: auto; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); margin: 0 auto 30px auto; display: block; }
+        .img-float-left { float: left; margin: 5px 25px 20px 0; max-width: 280px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); cursor: zoom-in; }
+        .img-float-right { float: right; margin: 5px 0 20px 25px; max-width: 280px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); cursor: zoom-in; }
+        .img-banner { width: 100%; max-width: 800px; height: auto; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); margin: 0 auto 30px auto; display: block; cursor: zoom-in; }
         
         .wiki-section-title {
             font-size: 1.8rem; color: #111; border-bottom: 2px solid #e0e0e0;
             padding-bottom: 10px; margin-top: 50px; margin-bottom: 20px;
         }
-
+        .content-body p {
+            text-align: justify;
+        }
         .clearfix::after { content: ""; clear: both; display: table; }
 
-        @media (max-width: 768px) { .wiki-infobox, .img-float-left, .img-float-right { float: none; width: 100%; max-width: 100%; margin: 0 0 30px 0; box-sizing: border-box; } }
+        /* Lightbox */
+        .lightbox-modal {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.92);
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            cursor: zoom-out;
+        }
+        .lightbox-modal.active { display: flex; }
+        .lightbox-modal img { max-width: 92%; max-height: 90vh; border-radius: 6px; object-fit: contain; }
+        .lightbox-close { position: absolute; top: 20px; right: 35px; color: #fff; font-size: 40px; font-weight: bold; cursor: pointer; }
+
+        @media (max-width: 860px) {
+            .triptico-ficha,
+            .triptico-bloque-unido {
+                grid-template-columns: 1fr;
+            }
+            .triptico-icono-wrap {
+                max-width: 180px;
+                margin: 0 auto;
+            }
+        }
+        @media (max-width: 768px) {
+            .wiki-infobox, .img-float-left, .img-float-right { float: none; width: 100%; max-width: 100%; margin: 0 0 30px 0; box-sizing: border-box; }
+        }
     </style>
 </head>
 <body>
 
     <main class="wiki-container" style="padding-top: 120px; max-width: 1000px; margin: 0 auto; padding-left: 20px; padding-right: 20px;">
         
+        <div class="rr-banner-slot" onclick="openLightbox('red_rainbow_banner.jpg')">
+            <img src="red_rainbow_banner.jpg" alt="Banner oficial Red Rainbow" onerror="this.style.display='none'; document.getElementById('rrBannerPlaceholder').style.display='block';">
+            <div id="rrBannerPlaceholder" class="rr-banner-placeholder" style="display:none;">
+                ESPACIO RESERVADO PARA BANNER OFICIAL DE RED RAINBOW (<code>red_rainbow_banner.jpg</code>)
+            </div>
+        </div>
+
         <header style="position: static; background: transparent; border: none; padding: 0; margin-bottom: 30px; display: block;">
-            <span style="color: #e63946; font-family: monospace; letter-spacing: 3px;">PERSONAJE Y MASCOTA OFICIAL</span>
+            <span style="color: #e63946; font-family: monospace; letter-spacing: 3px;">PERSONAJE, ÍCONO Y EMBAJADOR OFICIAL</span>
             <h1 style="font-size: clamp(2.5rem, 5vw, 3.5rem); font-weight: 800; margin: 10px 0;">RED RAINBOW</h1>
         </header>
 
@@ -56,7 +198,7 @@
             
             <div class="wiki-infobox">
                 <div class="wiki-infobox-title">Red Rainbow</div>
-                <img src="red_rainbow_perfil.jpg" alt="Red Rainbow">
+                <img src="icono RED MMEC.jpeg" alt="Red Rainbow - Ícono RED MMEC" onclick="openLightbox('icono RED MMEC.jpeg')">
                 <div class="wiki-infobox-row">
                     <div class="wiki-infobox-label">Creador</div>
                     <div class="wiki-infobox-data"><a href="angel-cruger.html">Angel Cruger</a></div>
@@ -66,8 +208,12 @@
                     <div class="wiki-infobox-data">2014 (Animaciones conceptuales)</div>
                 </div>
                 <div class="wiki-infobox-row">
-                    <div class="wiki-infobox-label">Proyecto principal</div>
-                    <div class="wiki-infobox-data"><a href="angel-curiosidades.html">Angel Curiosidades</a></div>
+                    <div class="wiki-infobox-label">Rol en red</div>
+                    <div class="wiki-infobox-data">Embajador oficial de <a href="index.html">NOTKOMO</a> e ícono de <a href="angel-curiosidades.html">Angel Curiosidades Oficial</a></div>
+                </div>
+                <div class="wiki-infobox-row">
+                    <div class="wiki-infobox-label">Historias</div>
+                    <div class="wiki-infobox-data"><em>Las Crónicas de Arthelion</em> y <a href="mi-mundo-en-caricatura.html">Mi Mundo en Caricatura</a></div>
                 </div>
                 <div class="wiki-infobox-row">
                     <div class="wiki-infobox-label">Nombres anteriores</div>
@@ -75,11 +221,35 @@
                 </div>
                 <div class="wiki-infobox-row">
                     <div class="wiki-infobox-label">Estilo</div>
-                    <div class="wiki-infobox-data">Chibi / Animado</div>
+                    <div class="wiki-infobox-data">Chibi / Animado / Didáctico</div>
                 </div>
             </div>
 
-            <p style="font-size: 1.15rem;"><strong>Red Rainbow</strong> es el personaje principal y la mascota oficial de <a href="angel-curiosidades.html" style="color: #e63946; font-weight: 600; text-decoration: none;">Angel Curiosidades</a>, creado por el Influencer y artista digital <a href="angel-cruger.html" style="color: #0645ad;">Angel Cruger</a>.</p>
+            <p style="font-size: 1.15rem;"><strong>Red Rainbow</strong> es el embajador oficial de <strong>NOTKOMO NETWORKS</strong>, el ícono principal de <a href="angel-curiosidades.html" style="color: #e63946; font-weight: 600; text-decoration: none;">Angel Curiosidades Oficial</a> en redes y canales, y un personaje clave dentro del ecosistema creativo de <a href="angel-cruger.html" style="color: #0645ad;">Angel Cruger</a>.</p>
+
+            <!-- FICHA DE DESCRIPCIÓN TIPO TRÍPTICO -->
+            <section class="triptico-ficha" aria-label="Ficha de descripción de Red Rainbow junto a Mi Mundo en Caricatura">
+                <div class="triptico-poster" onclick="openLightbox('Poster oficial MMEC.jpg')">
+                    <img src="Poster oficial MMEC.jpg" alt="Póster oficial de Mi Mundo en Caricatura">
+                    <div class="triptico-caption">Póster · Mi Mundo en Caricatura</div>
+                </div>
+
+                <div class="triptico-bloque-unido">
+                    <div class="triptico-icono-wrap" onclick="openLightbox('icono RED MMEC.jpeg')">
+                        <img src="icono RED MMEC.jpeg" alt="Icono RED MMEC">
+                        <div class="triptico-caption">icono RED MMEC.jpeg</div>
+                    </div>
+                    <div class="triptico-texto">
+                        <h3>Ficha de Descripción · Red Rainbow</h3>
+                        <p>
+                            Red Rainbow funciona como puente visual entre los archivos históricos y las etapas actuales del estudio. Dentro del canon creativo, el personaje aparece en dos historias: como <strong>Ángel</strong> en una versión más animada dentro de la historia ilustrada <em>Las Crónicas de Arthelion</em>, y como guía central en <strong>Mi Mundo en Caricatura</strong>.
+                        </p>
+                        <p>
+                            Fuera de la trama, opera como el <strong>ícono de Angel Curiosidades Oficial</strong> en redes y canales oficiales, además de fungir como el <strong>embajador oficial de NOTKOMO</strong> para presentar avisos, cápsulas y transiciones de marca sin perder cercanía con la comunidad.
+                        </p>
+                    </div>
+                </div>
+            </section>
 
             <div class="wiki-toc" style="background: #f9f9f9; border: 1px solid #e0e0e0; border-left: 4px solid #e63946; padding: 20px 25px; border-radius: 4px; margin: 30px 0; max-width: 400px;">
                 <h2 style="margin-top: 0; font-size: 1rem; color: #333; text-transform: uppercase;">SUMARIO</h2>
@@ -92,28 +262,28 @@
             <div style="clear: both;"></div>
 
             <h2 class="wiki-section-title" id="personaje">El Personaje</h2>
-            <img src="red_evolucion.jpg" alt="Evolución Personaje" class="img-banner">
+            <img src="red_evolucion.jpg" alt="Evolución Personaje" class="img-banner" onclick="openLightbox('red_evolucion.jpg')">
             
             <p>El personaje ha tenido varias evoluciones a través de los años, destacando en una primera incursión en una animación creada —según el propio autor— en el programa Microsoft Publisher para animar videos cortos por allá de 2014. Desde entonces siempre se pensó como un personaje independiente hasta terminar por convertirse en la imagen comercial y el ícono del canal Angel Curiosidades, creado primero en el entorno personal de ilustración del Artista en Facebook: <a href="gdm.html" style="color: #0645ad;">God, Devil and Me</a>.</p>
             <p>Originalmente tenía el nombre provisional que perduró por años según el autor, llamándolo <em>Chibi</em>, <em>Ícono</em> o dándole un nombre propio como <em>Angel Chibi</em>. Sin embargo, terminó por ser una entidad propia que requería su propio nombre lo que derivó en <strong>Red</strong> (por su cabello y colores básicos) pero no se ha aclarado el tema de <em>Rainbow</em> o su traducción al español, "Arcoíris", lo que ha generado la duda de si Angel terminó por hacer un guiño a la comunidad a manera de presentar un personaje o por algún tema referente a alguna de sus historias del <a href="gdm.html" style="color: #0645ad;">Universo GDM</a>.</p>
 
             <h2 class="wiki-section-title" id="detalles">Detalles y Apariciones</h2>
             <div class="clearfix">
-                <img src="red_bocetos.jpg" alt="Bocetos Red Rainbow" class="img-float-left" style="max-width: 250px;">
+                <img src="red_bocetos.jpg" alt="Bocetos Red Rainbow" class="img-float-left" style="max-width: 250px;" onclick="openLightbox('red_bocetos.jpg')">
                 <p>Red Rainbow es un personaje caracterizado por un estilo CHIBI, evolucionando de un estilo muy básico de producciones caseras, a ser algo más detallado casi como una caricatura de producción de estudio comercial. La estética del diseño cuidado y los rasgos son una clara muestra del avance técnico y capacidad del autor.</p>
                 
-                <p>Se sabe que estuvo en producción a través de ONESTUDIOS (Estudio de producción personal de Angel Curiosidades fundado por Angel Cruger) una versión animada del personaje con uno o dos capítulos pero nunca fue presentado. Al igual que con otros proyectos de los que se conocen avances o muestras, los seguidores han criticado la falta de continuidad a los proyectos. Nunca se ha aclarado si se continuará o si se cancelaron.</p>
+                <p>En su etapa contemporánea, el personaje se proyecta con mayor versatilidad: acompaña el lanzamiento de cápsulas didácticas en <a href="mi-mundo-en-caricatura.html" style="color: #0645ad;">Mi Mundo en Caricatura</a> y mantiene presencia institucional como embajador de NOTKOMO, mientras las pruebas de archivo de ONESTUDIOS sirven como memoria de su evolución.</p>
             </div>
 
             <div class="clearfix" style="margin-top: 20px;">
-                <img src="red_face.jpg" alt="Red Rainbow Face" class="img-float-right" style="max-width: 200px;">
+                <img src="red_face.jpg" alt="Red Rainbow Face" class="img-float-right" style="max-width: 200px;" onclick="openLightbox('red_face.jpg')">
                 <p>Han surgido diferentes imágenes sobre el personaje, por lo que se cuenta con una base sólida de presentación. Aunque se ha mencionado la incursión de una nueva producción, en el ARTBOOK del autor publicado en su página de Facebook justo en la portada aparece el personaje, lo que ha levantado sospechas de dedicación de nuevos visuales.</p>
             </div>
 
             <h2 class="wiki-section-title" id="historia">Historia en el Universo GDM</h2>
             <div class="clearfix">
-                <img src="red_arthelion.jpg" alt="Arthelion Modelo" class="img-float-left" style="max-width: 160px;">
-                <p>A nivel narrativo y dentro del canon de las obras de su creador, Red Rainbow es un modelo utilizado en la historia de <em>Las Crónicas de Arthelion</em>, publicado en 2025.</p>
+                <img src="red_arthelion.jpg" alt="Arthelion Modelo" class="img-float-left" style="max-width: 160px;" onclick="openLightbox('red_arthelion.jpg')">
+                <p>A nivel narrativo y dentro del canon de las obras de su creador, Red Rainbow conecta con <em>Las Crónicas de Arthelion</em> (donde figura como Ángel en una versión más animada dentro de la historia ilustrada) y con la etapa formativa de <a href="mi-mundo-en-caricatura.html" style="color: #0645ad;">Mi Mundo en Caricatura</a>.</p>
                 <p>Ha tenido participación dentro de otras serializaciones y es la base principal del canal y medio de difusión <a href="angel-curiosidades.html" style="color: #0645ad;">Angel Curiosidades</a> desde 2017.</p>
                 <p>La imagen del personaje suele ser tierna, amigable y muy sonriente, sin embargo también existe información sobre contenido bélico y otros aspectos más maduros, como en la obra Arthelion de 2025.</p>
             </div>
@@ -121,10 +291,29 @@
         </div>
     </main>
 
+    <div id="lightboxModal" class="lightbox-modal" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightboxImg" src="" alt="Vista ampliada">
+    </div>
+
     <footer style="text-align: center; padding: 40px; margin-top: 50px; font-family: monospace; color: #888;">
         &copy; 2026 <a href="index.html" style="color: inherit;">NOTKOMO NETWORKS</a>
     </footer>
 
     <script src="menu.js"></script>
+    <script>
+        function openLightbox(src) {
+            const modal = document.getElementById('lightboxModal');
+            const img = document.getElementById('lightboxImg');
+            img.src = src;
+            modal.classList.add('active');
+        }
+        function closeLightbox() {
+            document.getElementById('lightboxModal').classList.remove('active');
+        }
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') closeLightbox();
+        });
+    </script>
 </body>
 </html>
