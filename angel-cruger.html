@@ -104,6 +104,60 @@
         .img-float-right { float: right; margin: 8px 0 20px 25px; max-width: 320px; width: 100%; border-radius: 6px; box-shadow: 0 4px 15px rgba(0,0,0,0.15); }
         .clearfix::after { content: ""; clear: both; display: table; }
 
+        .pre-historia-media {
+            clear: both;
+            margin: 28px 0 18px;
+            text-align: center;
+        }
+        .pre-historia-media img {
+            width: 100%;
+            max-height: 460px;
+            object-fit: cover;
+            object-position: center 20%;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+            display: block;
+            margin: 0 auto;
+        }
+        .pre-historia-caption {
+            margin-top: 8px;
+            font-family: monospace;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+        }
+
+        .festival-invite-box {
+            background: #f9f9f9;
+            border: 1px solid var(--border-color);
+            border-top: 4px solid #0B1F3A;
+            border-radius: 8px;
+            padding: 22px 24px;
+            margin: 22px 0 32px;
+        }
+        .festival-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 14px;
+            font-family: monospace;
+            font-size: 0.82rem;
+        }
+        .festival-pill {
+            background: #0B1F3A;
+            color: #ffffff;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-weight: 700;
+        }
+        .festival-pill-soft {
+            background: #e8effa;
+            color: #0B1F3A;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-weight: 700;
+        }
+
         .db-badge-box {
             margin: 24px 0 30px;
             padding: 18px 22px;
@@ -208,13 +262,19 @@
                     <li style="margin-bottom: 8px;"><a href="#musica" style="color:var(--primary-color); text-decoration:none;">10. Producción Musical</a></li>
                     <li style="margin-bottom: 8px;"><a href="#publicaciones" style="color:var(--primary-color); text-decoration:none;">11. Noticias y Publicaciones</a></li>
                     <li style="margin-bottom: 8px;"><a href="#referencias" style="color:var(--primary-color); text-decoration:none;">12. Referencias académicas / Zenodo</a></li>
-                    <li><a href="#busquedas" style="color:var(--primary-color); text-decoration:none;">13. Referencias y búsquedas Google</a></li>
+                    <li><a href="#busquedas" style="color:var(--primary-color); text-decoration:none;">13. Referencias, festivales y búsquedas Google</a></li>
                 </ul>
             </div>
 
             <div style="clear: both;"></div>
 
-            <h2 class="wiki-section-title" id="historia" style="border-bottom: 2px solid var(--border-color); padding-bottom: 10px; margin-top: 50px;">Historia y Orígenes</h2>
+            <!-- Imagen integrada antes de Historia y Orígenes -->
+            <div class="pre-historia-media">
+                <img src="1000656123.jpg" alt="Angel Cruger en entrevista con medios">
+                <div class="pre-historia-caption">Archivo visual de perfil — Angel Cruger</div>
+            </div>
+
+            <h2 class="wiki-section-title" id="historia" style="border-bottom: 2px solid var(--border-color); padding-bottom: 10px; margin-top: 24px;">Historia y Orígenes</h2>
             <div class="clearfix">
                 <p>El proyecto principal de Cruger nació en 2015 bajo el nombre EDC El Dato Curioso. En una época donde las redes sociales se llenaban de páginas de entretenimiento con información inconsistente o falsa (como la popular página "¿Sabías qué?"), Angel decidió fundar un espacio dedicado a compartir datos reales, verificados y estructurados. Durante sus primeros años, el creador también experimentó con otros formatos, fundando en 2016 <em>Rigathz</em>, una revista digital independiente enfocada en el periodismo y la cobertura de eventos de la comunidad gamer y otaku.</p>
             </div>
@@ -336,7 +396,20 @@
                 </ol>
             </div>
             
-            <h2 class="wiki-section-title" id="busquedas" style="border-bottom: 2px solid var(--border-color); padding-bottom: 10px; margin-top: 50px;">Referencias y búsquedas Google</h2>
+            <h2 class="wiki-section-title" id="busquedas" style="border-bottom: 2px solid var(--border-color); padding-bottom: 10px; margin-top: 50px;">Referencias, festivales y búsquedas Google</h2>
+            <div class="festival-invite-box">
+                <div class="festival-meta">
+                    <span class="festival-pill">FICENS 2026 · ENSENADA</span>
+                    <span class="festival-pill-soft">3.ª EDICIÓN · ENSENADA FILM MARKET</span>
+                    <span class="festival-pill-soft">INVITACIÓN FORMAL (SIN ASISTENCIA PRESENCIAL)</span>
+                </div>
+                <p style="margin: 0 0 12px 0;">
+                    A través del ecosistema audiovisual de <strong><a href="onestudios.html" style="color:var(--primary-color); font-weight:600; text-decoration:none;">ONESTUDIO</a></strong>, Angel Cruger recibió invitación formal para sumarse a las actividades vinculadas al <strong>5.º Festival Internacional de Cine en Ensenada (FICENS 2026)</strong>, incluyendo la convocatoria a la <strong>3.ª edición del Ensenada Film Market</strong> —espacio de industria respaldado por instancias como CODEEN, FIDEM y Economía Baja California— y el directorio de industria nacional de la edición 2026[cite: 17].
+                </p>
+                <p style="margin: 0; font-size: 0.95rem; color: var(--text-muted);">
+                    Por motivos de agenda y cierre de producción, no fue posible concretar asistencia presencial en esta edición; queda asentado como antecedente de vinculación institucional junto a los registros de <a href="https://cine.directoriobajacreativa.com/listing/angel-cruger/" target="_blank" rel="noopener noreferrer" style="color:var(--primary-color);">Directorio Baja Creativa</a>[cite: 17].
+                </p>
+            </div>
             <div style="text-align: center; margin: 40px 0;">
                 <img src="busquedas_google.jpg" alt="Búsquedas Google Angel Cruger" style="max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border-color);">
             </div>
