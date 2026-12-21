@@ -246,6 +246,7 @@
             gap: 28px;
         }
         .notkomo-release-card {
+            min-width: 0;
             background: #ffffff;
             border: 1px solid var(--border-color);
             border-top: 4px solid #3E8BFF;
@@ -550,13 +551,21 @@
             border: 1px solid rgba(62, 139, 255, 0.35);
             box-shadow: 0 8px 24px rgba(11, 31, 58, 0.14);
             display: flex;
+            flex-direction: column;
+            align-items: stretch;
+            gap: 16px;
+            overflow: hidden;
+        }
+        .brands-trust-top {
+            display: flex;
             flex-wrap: wrap;
             align-items: center;
             justify-content: space-between;
-            gap: 18px;
+            gap: 16px;
         }
         .brands-trust-copy {
             flex: 1 1 320px;
+            min-width: 0;
             text-align: left;
         }
         .brands-trust-title {
@@ -601,6 +610,15 @@
             padding: 10px 16px;
             border-radius: 6px;
             white-space: nowrap;
+        }
+        .brands-strip-img {
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            max-height: 140px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
         }
 
         /* Pie de página completamente centrado */
@@ -676,6 +694,7 @@
             .reel-card { flex: 0 0 175px; }
             #grid-preview-home { grid-template-columns: 1fr; }
             .cta-noticias { padding: 30px 20px; }
+            .brands-strip-img { max-height: 110px; }
         }
     </style>
 </head>
@@ -1024,27 +1043,24 @@
         </div>
 
         <section class="brands-trust-banner" aria-label="Acuerdos de confianza y marcas">
-            <div class="brands-trust-copy">
-                <h2 class="brands-trust-title">Confianza y Alianzas · NOTKOMO NETWORKS</h2>
-                <p class="brands-trust-desc">
-                    Estas marcas y espacios forman parte de nuestro ecosistema o acuerdos de confianza. Súmate como patrocinador, colaborador o anunciante.
-                </p>
+            <div class="brands-trust-top">
+                <div class="brands-trust-copy">
+                    <h2 class="brands-trust-title">Confianza y Alianzas · NOTKOMO NETWORKS</h2>
+                    <p class="brands-trust-desc">
+                        Estas marcas y espacios forman parte de nuestro ecosistema o acuerdos de confianza. Súmate como patrocinador, colaborador o anunciante.
+                    </p>
+                </div>
+                <div class="brands-pills">
+                    <span class="brand-pill">ONESTUDIO</span>
+                    <span class="brand-pill">GDM Música</span>
+                    <span class="brand-pill">Angel Curiosidades</span>
+                    <span class="brand-pill">Fundación DWS</span>
+                    <span class="brand-pill brand-pill-slot">+ Tu marca aquí</span>
+                    <a href="contacto.html" class="brands-cta-link">Sumarme &rarr;</a>
+                </div>
             </div>
-        <div class="brands-pills">
-            <!-- Imagen alargada o tira de logos de patrocinadores (opcional) -->
+
             <img src="banner_marcas_confianza.png" alt="Marcas y patrocinadores de confianza" class="brands-strip-img" onerror="this.style.display='none';">
-
-            <!-- Tus marcas actuales como respaldo -->
-            <span class="brand-pill">ONESTUDIO</span>
-            <span class="brand-pill">GDM Música</span>
-            <span class="brand-pill">Angel Curiosidades</span>
-            <span class="brand-pill">Fundación DWS</span>
-
-            <!-- Espacio reservado para patrocinadores / anunciantes -->
-            <span class="brand-pill brand-pill-slot">+ Tu marca aquí</span>
-           <a href="contacto.html" class="brands-cta-link">Sumarme &rarr;</a>
-        </div>
-
         </section>
 
         <div class="cta-noticias">
