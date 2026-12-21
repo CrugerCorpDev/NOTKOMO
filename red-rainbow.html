@@ -26,13 +26,13 @@
         .wiki-infobox-data a { color: #0645ad; text-decoration: none; }
         .wiki-infobox-data a:hover { text-decoration: underline; }
 
-        /* Espacio reservado para banner futuro de Red Rainbow */
+        /* Banner 3:1 sin punteado y sin recorte */
         .rr-banner-slot {
             width: 100%;
-            min-height: 150px;
+            aspect-ratio: 3 / 1;
             border-radius: 10px;
-            border: 2px dashed rgba(230, 57, 70, 0.45);
-            background: linear-gradient(135deg, rgba(230, 57, 70, 0.08), rgba(11, 31, 58, 0.06));
+            border: none;
+            background: transparent;
             overflow: hidden;
             margin-bottom: 28px;
             position: relative;
@@ -43,9 +43,8 @@
         }
         .rr-banner-slot img {
             width: 100%;
-            height: auto;
-            max-height: 240px;
-            object-fit: cover;
+            height: 100%;
+            object-fit: contain;
             display: block;
         }
         .rr-banner-placeholder {
@@ -120,7 +119,7 @@
         .img-float-left { float: left; margin: 5px 25px 20px 0; max-width: 280px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); cursor: zoom-in; }
         .img-float-right { float: right; margin: 5px 0 20px 25px; max-width: 280px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); cursor: zoom-in; }
         .img-banner { width: 100%; max-width: 800px; height: auto; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); margin: 0 auto 30px auto; display: block; cursor: zoom-in; }
-        
+
         .wiki-section-title {
             font-size: 1.8rem; color: #111; border-bottom: 2px solid #e0e0e0;
             padding-bottom: 10px; margin-top: 50px; margin-bottom: 20px;
@@ -160,7 +159,7 @@
 <body>
 
     <main class="wiki-container" style="padding-top: 120px; max-width: 1000px; margin: 0 auto; padding-left: 20px; padding-right: 20px;">
-        
+
         <div class="rr-banner-slot" onclick="openLightbox('red_rainbow_banner.jpg')">
             <img src="red_rainbow_banner.jpg" alt="Banner oficial Red Rainbow" onerror="this.style.display='none'; document.getElementById('rrBannerPlaceholder').style.display='block';">
             <div id="rrBannerPlaceholder" class="rr-banner-placeholder" style="display:none;">
@@ -174,7 +173,7 @@
         </header>
 
         <div class="content-body" style="font-size: 1.05rem; line-height: 1.8; color: #333;">
-            
+
             <div class="wiki-infobox">
                 <div class="wiki-infobox-title">Red Rainbow</div>
                 <img src="icono RED MMEC.jpeg" alt="Red Rainbow - Icono RED MMEC" onclick="openLightbox('icono RED MMEC.jpeg')">
@@ -217,7 +216,6 @@
             </div>
             <div style="clear: both;"></div>
 
-            <!-- FICHA DE DESCRIPCIÓN TIPO TRÍPTICO: PÓSTER IZQUIERDA + SOLO TEXTO EN BLOQUE UNIDO -->
             <section id="ficha-triptico" class="triptico-ficha" aria-label="Ficha de descripción de Red Rainbow junto a Mi Mundo en Caricatura">
                 <div class="triptico-poster" onclick="openLightbox('Poster oficial MMEC.jpg')">
                     <img src="Poster oficial MMEC.jpg" alt="Póster oficial de Mi Mundo en Caricatura">
@@ -239,7 +237,7 @@
 
             <h2 class="wiki-section-title" id="personaje">El Personaje</h2>
             <img src="red_evolucion.jpg" alt="Evolución Personaje" class="img-banner" onclick="openLightbox('red_evolucion.jpg')">
-            
+
             <p>El personaje ha tenido varias evoluciones a través de los años, destacando en una primera incursión en una animación creada —según el propio autor— en el programa Microsoft Publisher para animar videos cortos por allá de 2014. Desde entonces siempre se pensó como un personaje independiente hasta terminar por convertirse en la imagen comercial y el ícono del canal Angel Curiosidades, creado primero en el entorno personal de ilustración del Artista en Facebook: <a href="gdm.html" style="color: #0645ad;">God, Devil and Me</a>.</p>
             <p>Originalmente tenía el nombre provisional que perduró por años según el autor, llamándolo <em>Chibi</em>, <em>Ícono</em> o dándole un nombre propio como <em>Angel Chibi</em>. Sin embargo, terminó por ser una entidad propia que requería su propio nombre lo que derivó en <strong>Red</strong> (por su cabello y colores básicos) pero no se ha aclarado el tema de <em>Rainbow</em> o su traducción al español, "Arcoíris", lomque ha despertado la curiosidad por saber si se trata de algún por tema referente a alguna de sus historias del <a href="gdm.html" style="color: #0645ad;">Universo GDM</a>.</p>
 
@@ -247,7 +245,7 @@
             <div class="clearfix">
                 <img src="red_bocetos.jpg" alt="Bocetos Red Rainbow" class="img-float-left" style="max-width: 250px;" onclick="openLightbox('red_bocetos.jpg')">
                 <p>Red Rainbow es un personaje caracterizado por un estilo CHIBI, evolucionando de un estilo muy básico de producciones caseras, a ser algo más detallado casi como una caricatura de producción de estudio comercial. La estética del diseño cuidado y los rasgos son una clara muestra del avance técnico y capacidad del autor.</p>
-                
+
                 <p>En su etapa contemporánea, el personaje se proyecta con mayor versatilidad: acompaña el lanzamiento de cápsulas didácticas en <a href="mi-mundo-en-caricatura.html" style="color: #0645ad;">Mi Mundo en Caricatura</a> y mantiene presencia institucional como embajador de NOTKOMO, mientras las pruebas de archivo de ONESTUDIOS sirven como memoria de su evolución.</p>
             </div>
 
