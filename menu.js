@@ -40,16 +40,34 @@ document.addEventListener("DOMContentLoaded", () => {
             <a href="noticias.html" ${isActive('noticias.html')}>Noticias y Comunicados</a>
             <a href="lanzamientos.html" ${isActive('lanzamientos.html')}>Cronograma de Lanzamientos</a>
             <a href="bitacora.html" ${isActive('bitacora.html')}>Bitácora General</a>
-            <a href="privacidad.html" style="font-size: 0.7rem; opacity: 0.6;" ${isActive('privacidad.html')}>Aviso de Privacidad</a>
+            <a href="privacidad.html" style="font-size: 0.72rem; opacity: 0.8;" ${isActive('privacidad.html')}>Aviso de Privacidad</a>
         </div>
     `;
     document.body.insertAdjacentHTML("afterbegin", menuHTML);
+
+    // Integrar enlace de Aviso de Privacidad en el pie de página sin duplicarlo
+    const existingPrivacyLink = document.querySelector('footer a[href="privacidad.html"]');
+    if (!existingPrivacyLink) {
+        let footer = document.querySelector('footer');
+        if (!footer) {
+            footer = document.createElement('footer');
+            footer.style.cssText = 'text-align: center; padding: 36px 20px; margin-top: 60px; border-top: 1px solid var(--border-color, #e2e8f0); font-size: 0.85rem; color: var(--text-muted, #64748b);';
+            footer.innerHTML = '&copy; 2026 <strong>NOTKOMO NETWORKS</strong>. Todos los derechos reservados.';
+            document.body.appendChild(footer);
+        }
+
+        const legalBar = document.createElement('div');
+        legalBar.className = 'nk-global-legal-bar';
+        legalBar.style.cssText = 'margin-top: 10px; font-size: 0.8rem;';
+        legalBar.innerHTML = '<a href="privacidad.html" style="color: #3E8BFF; font-weight: 700; text-decoration: none;">Aviso de Privacidad</a>';
+        footer.appendChild(legalBar);
+    }
 });
 
 window.toggleMenu = function() {
     const sidebar = document.querySelector('.sidebar');
     const overlay = document.querySelector('.sidebar-overlay');
-    if(sidebar && overlay) {
+    if (sidebar && overlay) {
         sidebar.classList.toggle('active');
         overlay.classList.toggle('active');
     }
