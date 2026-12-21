@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AVISO DE PRIVACIDAD | NOTKOMO NETWORKS</title>
+    <meta name="description" content="Aviso de Privacidad y Condiciones Generales de NOTKOMO NETWORKS. Última actualización: Diciembre 2026.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --nk-navy: #0B1F3A;
+            --nk-blue: #3E8BFF;
+            --nk-cyan: #00B4D8;
+            --nk-border: #e2e8f0;
+            --nk-text: #1e293b;
+            --nk-muted: #475569;
+            --nk-bg-soft: #f8fafc;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: #ffffff;
+            color: var(--nk-text);
+            line-height: 1.75;
+        }
+
+        /* Barra superior de respaldo (si menu.js no la ha inyectado aún) */
+        .nk-topbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 68px;
+            background: rgba(11, 31, 58, 0.96);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid rgba(62, 139, 255, 0.25);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 24px;
+            z-index: 1000;
+        }
+        .nk-brand {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .nk-brand-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--nk-blue), var(--nk-cyan));
+        }
+        .nk-nav {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .nk-nav a {
+            color: #e2e8f0;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: color 0.2s ease;
+        }
+        .nk-nav a:hover { color: var(--nk-cyan); }
+        .nk-menu-toggle {
+            background: rgba(62, 139, 255, 0.16);
+            color: #ffffff;
+            border: 1px solid rgba(62, 139, 255, 0.45);
+            border-radius: 6px;
+            padding: 8px 12px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .nk-menu-toggle:hover { background: var(--nk-blue); }
+
+        /* Barra lateral */
+        .nk-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(11, 31, 58, 0.6);
+            z-index: 1990;
+        }
+        .nk-overlay.active { display: block; }
+        .nk-sidebar {
+            position: fixed;
+            top: 0;
+            right: -320px;
+            width: 300px;
+            max-width: 85vw;
+            height: 100vh;
+            background: var(--nk-navy);
+            color: #ffffff;
+            padding: 24px 20px;
+            overflow-y: auto;
+            transition: right 0.28s ease;
+            z-index: 2000;
+            box-shadow: -8px 0 28px rgba(0, 0, 0, 0.25);
+        }
+        .nk-sidebar.active { right: 0; }
+        .nk-sidebar-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+            padding-bottom: 14px;
+            margin-bottom: 16px;
+        }
+        .nk-sidebar-title {
+            font-size: 0.85rem;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            color: var(--nk-cyan);
+        }
+        .nk-close-btn {
+            background: transparent;
+            color: #ffffff;
+            border: none;
+            font-size: 1.6rem;
+            line-height: 1;
+            cursor: pointer;
+        }
+        .nk-sidebar a {
+            display: block;
+            color: #e2e8f0;
+            text-decoration: none;
+            padding: 9px 10px;
+            border-radius: 5px;
+            font-size: 0.86rem;
+            margin-bottom: 4px;
+        }
+        .nk-sidebar a:hover,
+        .nk-sidebar a.active {
+            background: rgba(62, 139, 255, 0.22);
+            color: #ffffff;
+            font-weight: 700;
+        }
+        .nk-sidebar-sep {
+            border: 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.14);
+            margin: 14px 0;
+        }
+
+        /* Contenedor principal */
+        .legal-wrapper {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 112px 22px 64px;
+        }
+        .legal-header {
+            border-left: 5px solid var(--nk-blue);
+            padding: 6px 0 6px 20px;
+            margin-bottom: 32px;
+        }
+        .legal-kicker {
+            font-family: monospace;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--nk-blue);
+            font-weight: 700;
+            display: block;
+            margin-bottom: 6px;
+        }
+        .legal-header h1 {
+            margin: 0 0 8px;
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            font-weight: 800;
+            color: var(--nk-navy);
+        }
+        .legal-meta {
+            margin: 0;
+            font-size: 0.9rem;
+            color: var(--nk-muted);
+            font-weight: 600;
+        }
+
+        .legal-card {
+            background: #ffffff;
+            border: 1px solid var(--nk-border);
+            border-radius: 10px;
+            padding: 26px 28px;
+            margin-bottom: 22px;
+            box-shadow: 0 4px 16px rgba(11, 31, 58, 0.04);
+        }
+        .legal-card h2 {
+            margin: 0 0 12px;
+            font-size: 1.18rem;
+            font-weight: 800;
+            color: var(--nk-navy);
+        }
+        .legal-card p {
+            margin: 0 0 12px;
+            font-size: 0.96rem;
+            color: var(--nk-text);
+        }
+        .legal-card p:last-child { margin-bottom: 0; }
+        .legal-card ul {
+            margin: 8px 0 0;
+            padding-left: 20px;
+        }
+        .legal-card li {
+            margin-bottom: 6px;
+            font-size: 0.95rem;
+            color: var(--nk-text);
+        }
+
+        .rights-box {
+            background: var(--nk-bg-soft);
+            border: 2px solid var(--nk-navy);
+            border-radius: 10px;
+            padding: 24px 26px;
+            margin-top: 28px;
+        }
+        .rights-box h2 {
+            margin: 0 0 10px;
+            font-size: 1.08rem;
+            font-weight: 800;
+            color: var(--nk-navy);
+            letter-spacing: 0.6px;
+        }
+        .rights-box p {
+            margin: 0;
+            font-size: 0.93rem;
+            color: var(--nk-text);
+        }
+
+        .return-home-wrap {
+            margin-top: 40px;
+            text-align: center;
+        }
+        .btn-return-home {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--nk-blue), var(--nk-cyan));
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 0.88rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 15px 32px;
+            border-radius: 6px;
+            box-shadow: 0 6px 18px rgba(62, 139, 255, 0.25);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .btn-return-home:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 22px rgba(0, 180, 216, 0.32);
+        }
+
+        .nk-footer {
+            margin-top: 64px;
+            padding: 36px 20px;
+            text-align: center;
+            border-top: 1px solid var(--nk-border);
+            background: var(--nk-bg-soft);
+            font-size: 0.85rem;
+            color: var(--nk-muted);
+        }
+        .nk-footer a {
+            color: var(--nk-navy);
+            font-weight: 700;
+            text-decoration: none;
+        }
+        .nk-footer a:hover { text-decoration: underline; }
+
+        @media (max-width: 720px) {
+            .nk-nav { display: none; }
+            .legal-card { padding: 20px 18px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Barra superior -->
+    <header class="nk-topbar" id="nkTopbar">
+        <a href="index.html" class="nk-brand">
+            <span class="nk-brand-dot"></span>
+            <span>NOTKOMO NETWORKS</span>
+        </a>
+        <nav class="nk-nav" aria-label="Navegación principal">
+            <a href="index.html">Inicio</a>
+            <a href="noticias.html">Noticias</a>
+            <a href="lanzamientos.html">Lanzamientos</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+        <button type="button" class="nk-menu-toggle" onclick="toggleNkSidebar()" aria-label="Abrir menú lateral">☰</button>
+    </header>
+
+    <!-- Barra lateral -->
+    <div class="nk-overlay" id="nkOverlay" onclick="toggleNkSidebar()"></div>
+    <aside class="nk-sidebar" id="nkSidebar" aria-label="Menú lateral">
+        <div class="nk-sidebar-header">
+            <span class="nk-sidebar-title">NOTKOMO NETWORKS</span>
+            <button type="button" class="nk-close-btn" onclick="toggleNkSidebar()" aria-label="Cerrar menú">&times;</button>
+        </div>
+        <a href="index.html">► NOTKOMO (Home)</a>
+        <a href="contacto.html">► CONTACTO</a>
+        <a href="angel-curiosidades.html">► Angel Curiosidades</a>
+        <a href="onestudios.html">► ONESTUDIOS</a>
+        <a href="angel-cruger.html">► Angel Cruger</a>
+        <a href="gdm.html">► God, Devil and Me</a>
+        <a href="GDM_Musica.html">► GDM Música</a>
+        <a href="ryker.html">► Ryker: Entre dos mundos</a>
+        <a href="mi-mundo-en-caricatura.html">► Mi Mundo en Caricatura</a>
+        <a href="red-rainbow.html">► Red Rainbow</a>
+        <a href="fundacion-dws.html">► Fundación DWS</a>
+        <a href="movail.html">► MOVAIL</a>
+        <hr class="nk-sidebar-sep">
+        <a href="noticias.html">Noticias y Comunicados</a>
+        <a href="lanzamientos.html">Cronograma de Lanzamientos</a>
+        <a href="bitacora.html">Bitácora General</a>
+        <a href="privacidad.html" class="active">Aviso de Privacidad</a>
+    </aside>
+
+    <main class="legal-wrapper">
+        <div class="legal-header">
+            <span class="legal-kicker">Marco Legal y Transparencia</span>
+            <h1>Aviso de Privacidad y Condiciones Generales</h1>
+            <p class="legal-meta">Última actualización: Diciembre 2026 · NOTKOMO NETWORKS («LA EMPRESA»)</p>
+        </div>
+
+        <section class="legal-card">
+            <h2>1. Identidad, Alcance y Modificaciones</h2>
+            <p>
+                <strong>NOTKOMO NETWORKS</strong> (en adelante, <strong>«LA EMPRESA»</strong>), vinculada a la dirección creativa y obra de <strong>Angel Cruger</strong>, es responsable de este sitio web y de su ecosistema digital.
+            </p>
+            <p>
+                LA EMPRESA se reserva el derecho de modificar sus políticas actuales o futuras y de adaptar las páginas, estructuras, secciones o contenidos según convenga. Las páginas pueden cambiar sin previo aviso.
+            </p>
+        </section>
+
+        <section class="legal-card">
+            <h2>2. Premios, Sorteos, Convocatorias y Colaboraciones</h2>
+            <p>
+                Los premios, sorteos o convocatorias se rigen únicamente por sus respectivas reglas de operación o contratos según se establezcan. Las participaciones y colaboraciones pueden cambiar sin previo aviso.
+            </p>
+        </section>
+
+        <section class="legal-card">
+            <h2>3. Información Recopilada y Finalidad</h2>
+            <p>Al navegar o comunicarte con el ecosistema podemos recopilar:</p>
+            <ul>
+                <li><strong>Datos técnicos:</strong> dirección IP aproximada, tipo de navegador, sistema operativo y páginas consultadas.</li>
+                <li><strong>Datos de contacto:</strong> información que envíes voluntariamente a <code>Contacto@NOTKOMO.space</code> o a los correos de cada proyecto.</li>
+                <li><strong>Preferencias y cookies:</strong> almacenamiento local o cookies necesarias para mantener la estabilidad y experiencia del sitio.</li>
+            </ul>
+            <p>
+                Esta información se utiliza para operar el sitio, responder consultas, ordenar comunicados y medir audiencias de forma general.
+            </p>
+        </section>
+
+        <section class="legal-card">
+            <h2>4. Servicios de Terceros y Enlaces Externos</h2>
+            <p>
+                Este sitio puede enlazar o integrar servicios de terceros (como YouTube, TikTok, Facebook, Instagram, DeviantArt, ArtStation, Zenodo, reproductores o tiendas externas). Cada plataforma se rige por sus propias políticas de privacidad y LA EMPRESA no controla sus prácticas internas.
+            </p>
+        </section>
+
+        <section class="legal-card">
+            <h2>5. Divulgación, Periodismo y Referencias (Ángel Curiosidades Oficial)</h2>
+            <p>
+                En el ámbito de <strong>Ángel Curiosidades Oficial</strong> —que puede mencionar temas, marcas, fenómenos y repositorios variados—, se establece el derecho libre de uso de información cuando se considere noticia, divulgación, análisis o comentario enfocado en redacción o periodismo, bajo criterios de libertad de expresión y periodismo independiente, mediante un uso respetuoso y tomando referencias de fuentes provenientes de sitios web o repositorios generales.
+            </p>
+        </section>
+
+        <section class="legal-card">
+            <h2>6. Castings, Concursos y Apariciones Públicas</h2>
+            <p>
+                Los envíos para castings y concursos no pueden solicitar la eliminación de su información si la mecánica de su participación implica aparición pública, uso de imagen o uso de nombres y menciones, así como referencias, concursos, juegos, apariciones o colaboraciones, en los términos aceptados al participar.
+            </p>
+        </section>
+
+        <section class="legal-card">
+            <h2>7. Seguridad, Compartición y Derechos</h2>
+            <p>
+                No vendemos bases de datos personales. Solo compartimos información cuando sea requerido por ley, para proteger derechos legales o con proveedores técnicos indispensables bajo confidencialidad. Utilizamos conexiones cifradas (HTTPS) y medidas razonables de seguridad, aunque ningún sistema es invulnerable.
+            </p>
+            <p>
+                Fuera de los supuestos de aparición pública descritos en la sección anterior, podrás solicitar acceso, rectificación o aclaración de mensajes privados a través de <code>Contacto@NOTKOMO.space</code>.
+            </p>
+        </section>
+
+        <section class="legal-card">
+            <h2>8. Menores de Edad y Contacto</h2>
+            <p>
+                Las comunicaciones y envíos están dirigidos a personas adultas o tutores. En proyectos infantiles como <em>Mi Mundo en Caricatura</em> no se recaba intencionalmente información personal de menores sin el consentimiento de sus padres o tutores. Para consultas, escribe a <strong>Contacto@NOTKOMO.space</strong> o visita <a href="contacto.html">Contacto</a>.
+            </p>
+        </section>
+
+        <section class="rights-box">
+            <h2>TODOS LOS DERECHOS RESERVADOS</h2>
+            <p>
+                <strong>NOTKOMO, NOTKOMO NETWORKS, GDM MÚSICA, GDM UNIVERSO, GOD, DEVIL AND ME, ÁNGEL CURIOSIDADES OFICIAL, MI MUNDO EN CARICATURA, RYKER ENTRE DOS MUNDOS, ONESTUDIO</strong>, y cualquier otro proyecto o marca asociada NO autorizan el uso de su imagen, contenidos, datos o temas a terceros bajo ningún concepto. La propiedad intelectual y creativa de todos los proyectos no es del dominio público y se rige por las leyes de protección de derechos de autor y propiedad intelectual vigentes.
+            </p>
+        </section>
+
+        <div class="return-home-wrap">
+            <a href="index.html" class="btn-return-home">&larr; Regresar al inicio</a>
+        </div>
+    </main>
+
+    <footer class="nk-footer">
+        <p style="margin: 0 0 8px;">
+            &copy; 2026 <strong>NOTKOMO NETWORKS</strong>. Todos los derechos reservados.
+        </p>
+        <p style="margin: 0;">
+            <a href="index.html">Inicio</a> · <a href="contacto.html">Contacto</a> · <a href="privacidad.html">Aviso de Privacidad</a>
+        </p>
+    </footer>
+
+    <script>
+        window.toggleNkSidebar = function() {
+            const sidebar = document.getElementById('nkSidebar');
+            const overlay = document.getElementById('nkOverlay');
+            if (sidebar && overlay) {
+                sidebar.classList.toggle('active');
+                overlay.classList.toggle('active');
+            }
+        };
+
+        // Si menu.js ya inyecta su propio header/sidebar, evita duplicar la barra superior de respaldo
+        window.addEventListener('DOMContentLoaded', () => {
+            const headers = document.querySelectorAll('header');
+            if (headers.length > 1) {
+                const fallbackHeader = document.getElementById('nkTopbar');
+                if (fallbackHeader) fallbackHeader.style.display = 'none';
+            }
+        });
+    </script>
+    <script src="menu.js"></script>
+</body>
+</html>
