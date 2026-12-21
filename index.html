@@ -471,6 +471,166 @@
             box-shadow: 0 6px 18px rgba(11, 31, 58, 0.3);
         }
 
+        .gdm-premiere-box {
+            position: relative;
+            border: 2px solid #551A8B;
+            background: linear-gradient(180deg, rgba(85, 26, 139, 0.05) 0%, rgba(85, 26, 139, 0.01) 100%);
+            border-radius: 8px;
+            padding: 28px 25px 30px;
+            margin: 0 0 36px;
+            box-shadow: 0 6px 20px rgba(85, 26, 139, 0.09);
+        }
+        .gdm-premiere-badge {
+            position: absolute;
+            top: -13px;
+            right: 20px;
+            background-color: #551A8B;
+            color: #FFFFFF;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 5px 14px;
+            border-radius: 4px;
+            box-shadow: 0 3px 10px rgba(85, 26, 139, 0.3);
+        }
+        .btn-gdm-purple {
+            background: linear-gradient(135deg, #551A8B, #3E8BFF);
+            color: #FFFFFF;
+            padding: 13px 28px;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            border-radius: 4px;
+            display: inline-block;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            letter-spacing: 1px;
+        }
+        .btn-gdm-purple:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 18px rgba(85, 26, 139, 0.32);
+        }
+
+        .ac-legacy-box {
+            position: relative;
+            border: 2px solid #d90429;
+            background: linear-gradient(180deg, rgba(217, 4, 41, 0.04) 0%, rgba(217, 4, 41, 0.01) 100%);
+            border-radius: 8px;
+            padding: 28px 25px 30px;
+            margin: 0 0 50px;
+            box-shadow: 0 6px 20px rgba(217, 4, 41, 0.08);
+        }
+        .btn-ac-red {
+            background: linear-gradient(135deg, #d90429, #991B1B);
+            color: #FFFFFF;
+            padding: 13px 28px;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            border-radius: 4px;
+            display: inline-block;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            letter-spacing: 1px;
+        }
+        .btn-ac-red:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 18px rgba(217, 4, 41, 0.32);
+        }
+
+        /* Banner alargado fijo de confianza / marcas */
+        .brands-trust-banner {
+            margin-top: 56px;
+            background: #0B1F3A;
+            color: #ffffff;
+            border-radius: 10px;
+            padding: 22px 26px;
+            border: 1px solid rgba(62, 139, 255, 0.35);
+            box-shadow: 0 8px 24px rgba(11, 31, 58, 0.14);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 18px;
+        }
+        .brands-trust-copy {
+            flex: 1 1 320px;
+            text-align: left;
+        }
+        .brands-trust-title {
+            margin: 0 0 4px;
+            font-size: 0.95rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #00B4D8;
+        }
+        .brands-trust-desc {
+            margin: 0;
+            font-size: 0.86rem;
+            color: #e2e8f0;
+            line-height: 1.5;
+        }
+        .brands-pills {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+        }
+        .brand-pill {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: #ffffff;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            padding: 7px 12px;
+            border-radius: 999px;
+            white-space: nowrap;
+        }
+        .brands-cta-link {
+            background: linear-gradient(135deg, #3E8BFF, #00B4D8);
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.76rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding: 10px 16px;
+            border-radius: 6px;
+            white-space: nowrap;
+        }
+
+        /* Pie de página completamente centrado */
+        .nk-centered-footer {
+            padding: 52px 24px;
+            text-align: center;
+            border-top: 1px solid var(--border-color);
+            margin-top: 72px;
+            background: var(--bg-alt);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        .nk-centered-footer p,
+        .nk-centered-footer nav {
+            margin: 0;
+            text-align: center;
+            width: 100%;
+        }
+        .nk-centered-footer a {
+            color: #0B1F3A;
+            font-weight: 700;
+            text-decoration: none;
+        }
+        .nk-centered-footer a:hover {
+            text-decoration: underline;
+        }
+
         /* Lightbox para zoom en portadas */
         .lightbox-modal {
             display: none;
@@ -504,24 +664,16 @@
             line-height: 1;
         }
 
-        @media (max-width: 768px) {
-            .ryker-banner-stretch {
-                height: 150px;
-            }
-            .ryker-premiere-box,
-            .mmec-dev-box {
-                padding: 26px 16px 24px;
-            }
-            .reel-card {
-                flex: 0 0 175px;
-            }
-        }
-
-        /* Responsividad */
         @media (max-width: 900px) {
             #grid-preview-home { grid-template-columns: repeat(2, 1fr); }
         }
         @media (max-width: 768px) { 
+            .ryker-banner-stretch { height: 150px; }
+            .ryker-premiere-box,
+            .mmec-dev-box,
+            .gdm-premiere-box,
+            .ac-legacy-box { padding: 26px 16px 24px; }
+            .reel-card { flex: 0 0 175px; }
             #grid-preview-home { grid-template-columns: 1fr; }
             .cta-noticias { padding: 30px 20px; }
         }
@@ -550,7 +702,7 @@
             </p>
         </div>
 
-        <!-- CARRETE DE DESARROLLO, PRODUCCIÓN, LANZAMIENTOS Y OBRAS (10 AÑOS) -->
+        <!-- CARRETE DE DESARROLLO, PRODUCCIÓN, LANZAMIENTOS Y OBRAS (17 PIEZAS) -->
         <section class="catalog-reel-section" aria-label="Catálogo visual de proyectos">
             <div class="catalog-reel-header">
                 <div>
@@ -587,6 +739,19 @@
                         <h3 class="reel-card-title">Mi Mundo en Caricatura</h3>
                         <p class="reel-card-desc">Serie didáctica con cápsulas de números, letras, colores y formas.</p>
                         <a href="mi-mundo-en-caricatura.html" class="reel-link-btn">Ver ficha</a>
+                    </div>
+                </article>
+
+                <article class="reel-card">
+                    <div class="reel-poster-wrap" onclick="openLightbox('portada_ecos_fractales_alargada_pendiente.jpg')">
+                        <img src="portada_ecos_fractales_alargada_pendiente.jpg" alt="Ecos Fractales - Álbum Independiente">
+                        <span class="reel-zoom-chip">Zoom</span>
+                    </div>
+                    <div class="reel-card-body">
+                        <span class="reel-format">Álbum · Estreno</span>
+                        <h3 class="reel-card-title">Ecos Fractales</h3>
+                        <p class="reel-card-desc">Álbum independiente con 3 temas estrenados y proyección 2027.</p>
+                        <a href="GDM_Musica.html" class="reel-link-btn">GDM Música</a>
                     </div>
                 </article>
 
@@ -796,11 +961,31 @@
             </div>
         </div>
 
+        <div class="gdm-premiere-box">
+            <span class="gdm-premiere-badge">ESTRENO</span>
+            <img src="AngelCruger10thMusic.png" alt="GDM Música - Angel Cruger 10th Music" class="ryker-banner-stretch">
+            <p class="ryker-premiere-desc">
+                Explora <strong>GDM Música</strong>, el Sello de Producción Musical Personal (SPMP) de Angel Cruger junto a ONESTUDIOS dentro de God, Devil and Me, con temas originales de rock, pop, hard core y metal, el álbum independiente <em>Ecos Fractales</em> y adelantos como <em>Estrellas en este Infierno</em> y <em>CINEBRA</em>.
+            </p>
+            <div class="ryker-premiere-actions">
+                <a href="GDM_Musica.html" class="btn-gdm-purple">DESCUBRIR GDM MÚSICA</a>
+            </div>
+        </div>
+
+        <div class="ac-legacy-box">
+            <img src="banner_rojo.jpg" alt="Angel Curiosidades Oficial Banner" class="ryker-banner-stretch">
+            <p class="ryker-premiere-desc">
+                Visita <strong>Angel Curiosidades Oficial</strong> (antes EDC El Dato Curioso), plataforma de divulgación de conocimiento, arte digital, historia, ciencia, tecnología y archivo de internet fundada por Angel Cruger con el sello de Rainbow Red y ONESTUDIO MULTIMEDIA.
+            </p>
+            <div class="ryker-premiere-actions">
+                <a href="angel-curiosidades.html" class="btn-ac-red">DESCUBRIR ANGEL CURIOSIDADES</a>
+            </div>
+        </div>
+
         <span class="section-label">Comunicados y Lanzamientos Recientes — NOTKOMO</span>
         <hr style="border: 0; border-top: 1px solid var(--border-color); margin-bottom: 40px;">
 
         <div id="grid-preview-home">
-            <!-- 1. Mi Mundo en Caricatura -->
             <article class="notkomo-release-card">
                 <span class="notkomo-release-tag">Comunicado · Angel Curiosidades RED</span>
                 <h2 class="notkomo-release-title">Mi Mundo en Caricatura entra en preproducción y producción</h2>
@@ -813,7 +998,6 @@
                 </div>
             </article>
 
-            <!-- 2. GDM Música y Álbum Ecos Fractales -->
             <article class="notkomo-release-card">
                 <span class="notkomo-release-tag">Lanzamientos · GDM Música</span>
                 <h2 class="notkomo-release-title">Catálogo GDM Música y Álbum Ecos Fractales</h2>
@@ -826,7 +1010,6 @@
                 </div>
             </article>
 
-            <!-- 3. Avisos Editoriales: Artbook 3.ª Ed. y Libro 10 Años -->
             <article class="notkomo-release-card">
                 <span class="notkomo-release-tag">Avisos Editoriales · 2027</span>
                 <h2 class="notkomo-release-title">Artbook Antología (+600 págs.) y Libro 10 Años (+700 págs.)</h2>
@@ -839,6 +1022,22 @@
                 </div>
             </article>
         </div>
+
+        <section class="brands-trust-banner" aria-label="Acuerdos de confianza y marcas">
+            <div class="brands-trust-copy">
+                <h2 class="brands-trust-title">Confianza y Alianzas · NOTKOMO NETWORKS</h2>
+                <p class="brands-trust-desc">
+                    Estas marcas y espacios forman parte de nuestro ecosistema o acuerdos de confianza. Súmate como patrocinador, colaborador o anunciante.
+                </p>
+            </div>
+            <div class="brands-pills">
+                <span class="brand-pill">ONESTUDIO</span>
+                <span class="brand-pill">GDM Música</span>
+                <span class="brand-pill">Angel Curiosidades</span>
+                <span class="brand-pill">Fundación DWS</span>
+                <a href="contacto.html" class="brands-cta-link">Sumarme &rarr;</a>
+            </div>
+        </section>
 
         <div class="cta-noticias">
             <h3>Sección de Noticias y Comunicados de NOTKOMO</h3>
@@ -854,11 +1053,16 @@
         <img id="lightboxImg" src="" alt="Vista ampliada de portada">
     </div>
 
-    <footer style="padding: 60px 30px; text-align: center; border-top: 1px solid var(--border-color); margin-top: 100px; background: var(--bg-alt);">
-        <p style="font-size: 0.8rem; color: var(--text-muted);">
-            © 2026 <strong>NOTKOMO NETWORKS</strong>. Todos los derechos reservados. <br>
-            <span style="opacity: 0.8;">Propiedad intelectual de Angel Cruger.</span>
+    <footer class="nk-centered-footer">
+        <p style="font-size: 0.82rem; color: var(--text-muted);">
+            &copy; 2026 <strong>NOTKOMO NETWORKS</strong>. Todos los derechos reservados.<br>
+            <span style="opacity: 0.85;">Propiedad intelectual de Angel Cruger.</span>
         </p>
+        <nav aria-label="Enlaces legales" style="font-size: 0.82rem;">
+            <a href="index.html">Inicio</a> &middot;
+            <a href="contacto.html">Contacto</a> &middot;
+            <a href="privacidad.html">Aviso de Privacidad</a>
+        </nav>
     </footer>
 
     <script src="menu.js"></script>
