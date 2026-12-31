@@ -421,6 +421,80 @@
             margin-bottom: 0;
         }
 
+        /* Códice Apócrifo de Redención: imagen 16:9 centrada + 3 columnas adaptativas */
+        .codice-section-box {
+            background: #12090a;
+            color: #f4ecec;
+            border: 2px solid #8B0000;
+            border-radius: 10px;
+            padding: 26px 24px;
+            margin: 24px 0 40px;
+            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+        }
+        .codice-media-center {
+            max-width: 820px;
+            margin: 0 auto 26px;
+            text-align: center;
+            cursor: zoom-in;
+        }
+        .codice-media-center img {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            height: auto;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
+            display: block;
+        }
+        .codice-media-caption {
+            margin-top: 8px;
+            font-family: monospace;
+            font-size: 0.8rem;
+            color: #d6c2c2;
+        }
+        .codice-columns-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+            align-items: start;
+        }
+        .codice-col {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-top: 3px solid #8B0000;
+            border-radius: 8px;
+            padding: 16px;
+            min-width: 0;
+        }
+        .codice-rule {
+            margin: 0 0 14px 0;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.88rem;
+            line-height: 1.62;
+            color: #ece3e3;
+            overflow-wrap: break-word;
+        }
+        .codice-rule:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        .codice-rule strong {
+            color: #ff9b9b;
+        }
+        .codice-colophon {
+            margin-top: 22px;
+            padding-top: 16px;
+            border-top: 1px solid rgba(255, 255, 255, 0.18);
+            text-align: center;
+            font-style: italic;
+            font-size: 0.94rem;
+            line-height: 1.65;
+            color: #f3dada;
+        }
+
         /* Modal Lightbox para hacer zoom al dar clic */
         .lightbox-modal {
             display: none;
@@ -531,6 +605,25 @@
             .character-sheet-list li {
                 padding: 4px 0;
             }
+            .codice-section-box {
+                padding: 16px 12px;
+            }
+            .codice-columns-grid {
+                gap: 8px;
+            }
+            .codice-col {
+                padding: 10px 8px;
+                border-radius: 6px;
+            }
+            .codice-rule {
+                font-size: 0.68rem;
+                line-height: 1.45;
+                margin-bottom: 10px;
+                padding-bottom: 8px;
+            }
+            .codice-colophon {
+                font-size: 0.78rem;
+            }
         }
     </style>
 </head>
@@ -575,7 +668,8 @@
                     <li style="margin-bottom: 8px;"><a href="#personajes" style="color: #8B0000; text-decoration: none;">5. Personajes y Casting</a></li>
                     <li style="margin-bottom: 8px;"><a href="#produccion-ficha" style="color: #8B0000; text-decoration: none;">6. Producción</a></li>
                     <li style="margin-bottom: 8px;"><a href="#contacto-ryker" style="color: #8B0000; text-decoration: none;">7. Contáctanos</a></li>
-                    <li><a href="#prensa-ryker" style="color: #8B0000; text-decoration: none;">8. Prensa</a></li>
+                    <li style="margin-bottom: 8px;"><a href="#prensa-ryker" style="color: #8B0000; text-decoration: none;">8. Prensa</a></li>
+                    <li><a href="#codice-inframundo" style="color: #8B0000; text-decoration: none;">9. Códice Apócrifo de Redención</a></li>
                 </ul>
             </div>
             <div style="clear: both;"></div>
@@ -839,6 +933,44 @@
                 <p>
                     Asimismo, aclaramos que aún no contamos con cuenta oficial ni tienda de <em>merchandising</em>, por lo que no hay disponibles souvenirs, artes ni figuras oficiales de este ni de otros lanzamientos de NOTKOMO o proyectos ligados a sus respectivas marcas. Todo aviso oficial se comunicará por nuestros canales autorizados.
                 </p>
+            </div>
+
+            <!-- Sección 9: Códice Apócrifo de Redención (final de página) -->
+            <h2 class="wiki-section-title" id="codice-inframundo">Códice Apócrifo de Redención</h2>
+            <div class="codice-section-box">
+                <div class="codice-media-center" onclick="openLightbox('codice_apocrifo_redencion.png')">
+                    <img src="codice_apocrifo_redencion.png" alt="Códice Apócrifo de Redención - Reglas del Inframundo (RYKER: Entre dos mundos)">
+                    <div class="codice-media-caption">🔍 Clic para ampliar · Códice Apócrifo de Redención (16:9 PNG)</div>
+                </div>
+
+                <div class="codice-columns-grid">
+                    <!-- Columna 1 -->
+                    <div class="codice-col">
+                        <p class="codice-rule"><strong>PROEMIO I. El más hermoso de los Ángeles.</strong> Lucifer Rey de todo el abismo, en lo alto —lejos de todo círculo y sin trono que lo supere— Nacido de la gracia y del pecado de entregar la equidad y la gloria a los seres mortales creados de la necia y misteriosa razón de su creador pero al margen de todo conocimiento, cuida de su reino, nadie puede pasar por encima suyo y nadie está por encima suyo. Él vela su reino, ni el más temido de los regentes puede pasar sobre su nombre, y ni siquiera su poder basta para rasgar el muro hacia el exterior si el umbral no cede.</p>
+                        <p class="codice-rule"><strong>I. Ecos del retorno:</strong> El abismo no concede el privilegio de morir. Quien cae bajo el hierro o el fuego se deshace y su tormento se repite del coágulo de la llaga, mermado y sin gloria, dentro de las lindes de su propio círculo; jamás en otro, jamás hacía afuera.</p>
+                        <p class="codice-rule"><strong>II. Devoración:</strong> No es lo mismo extinguirse que ser ingerido. Cuando el más fuerte bebe la esencia vital del vencido, el nombre del caído no regresa al umbral, en su lugar queda cautivo en la sangre que lo devoró. Favoreciendo solo al más fuerte con poder según la fuerza absorbida.</p>
+                    </div>
+
+                    <!-- Columna 2 -->
+                    <div class="codice-col">
+                        <p class="codice-rule"><strong>III. Las zonas en los círculos:</strong> Los regentes de cada círculo custodian el cruce entre zonas que conectan entre círculos y otros lugares, pero ninguno abre camino al mundo de los mortales. El cono de espirales que crece de los círculos se alza lejos de la superficie, y solo la gracia de un Ángel —o una fractura que porte alma— osa rozar el límite.</p>
+                        <p class="codice-rule"><strong>IV. Piedad de la Santísima:</strong> Para aquellos bendecidos con la piedad de la Santísima, aquella que ahoga el suplicio que calla el cuerpo y da descanso a los huesos para que el alma —libre de su cárcel— siga hacia el cielo, el infierno o aquello que aún no tiene nombre.</p>
+                        <p class="codice-rule"><strong>VII. De la sangre impura y el nombre borrado:</strong> Aquellos nacidos bajo el amparo de la sombra y la gracia no se les tiene permitido abandonar sus tierras. Condenados son los seres y condenados viven en el Abismo.</p>
+                        <p class="codice-rule"><strong>VIII. Umbral:</strong> Ningún pasaje ordinario conduce al mundo de los vivos. Todos los caminos llevan inexorablemente al Abismo mismo. Aún en ello, la gracia esconde entre rocas, arenas, montañas y cristales, algunas bendiciones para que quienes se encuentran perdidos encaminen sus pasos.</p>
+                    </div>
+
+                    <!-- Columna 3 -->
+                    <div class="codice-col">
+                        <p class="codice-rule"><strong>X. Los Divinos Misterios:</strong> Que no son otra cosa más que aquellos pasajes que cuentan la cadena de eventos que un alma ha tenido en su andar, en ellos se narran las virtudes que liberan el peso que ata a la carne y los pecados que lo condenan. Aún en ellos exigen otros suplicios peores, pues el morir no es el final del camino, sino uno más, de sus muchos destinos, y para aquellos cuyos misterios no aporten ni peso ni alivio, podrían no merecer la gracia y quedar en abandono, pues el Limbo es solo un espiral de locura del que se sirven los que no han caminado en el andar, esclavos somos... De nuestras palabras, y los misterios, nuestras acciones.</p>
+                        <p class="codice-rule"><strong>XI. Divina blasfemia:</strong> Para la Creación, la unión entre un demonio y un mortal es un acto de rebeldía: blasfemo en el nombre, blasfemo en la carne. Si de esa unión naciera un híbrido, las altas cumbres que custodian la fe lo perseguirían sin tregua, pues en él habita la corrupción encarnada. Nada bueno nace de contradecir los altos designios.</p>
+                        <p class="codice-rule"><strong>XII. De las cenizas sin reclamo:</strong> Los restos de quienes cayeron sin ser reclamados no vuelven a surgir ni desaparecen del todo: a veces se adhieren a los muros como único aliento ante el suplicio, y otras al hierro, haciendo resonar su voz como buscando el consuelo de no extinguirse ni ser olvidados.</p>
+                        <p class="codice-rule"><strong>XIII. El Eco de los lamentos mudos:</strong> Más allá de los círculos, las ciudadelas custodiadas por sus regentes no son lo único que habita estas vastas tierras de arena y nieve. En esos páramos persisten lamentos que buscan narrar su historia a quien les preste oído, pueden abrumar, maldecir a quien les dé atención y desviar su intención.</p>
+                    </div>
+                </div>
+
+                <div class="codice-colophon">
+                    De la Inmaculada Gracia. Sin pecado concebido, como lo fue desde los inicios de los tiempos, ahora y siempre al amparo del Divino, por obra y gracia.
+                </div>
             </div>
 
         </div>
