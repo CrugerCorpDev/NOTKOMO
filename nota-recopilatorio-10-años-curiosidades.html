@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>‘Angel Curiosidades’ detalla su libro conmemorativo de 700 páginas | NOTKOMO NETWORKS</title>
+    <meta name="description" content="Nota de prensa sobre el libro conmemorativo gratuito en PDF de Angel Curiosidades: origen en voz propia, dilemas de divulgación, maquetación y horizonte en septiembre de 2027.">
+    <link rel="canonical" href="https://www.notkomo.space/nota-recopilatorio-10-anos-curiosidades.html" />
+    <link rel="icon" type="image/png" href="logo_notkomo_blue.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- MARCADO SCHEMA.ORG (JSON-LD) PARA GOOGLE -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "NewsArticle",
+      "headline": "‘Angel Curiosidades’ detalla su libro conmemorativo de 700 páginas: origen en voz propia, dilemas de divulgación, maquetación y horizonte en septiembre de 2027",
+      "datePublished": "2026-12-31",
+      "author": {
+        "@type": "Person",
+        "name": "Angel Cruger",
+        "url": "https://www.notkomo.space/angel-cruger.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "NOTKOMO NETWORKS",
+        "url": "https://www.notkomo.space/"
+      },
+      "image": "https://www.notkomo.space/Screenshot_20261220-014434_015047.jpg",
+      "mainEntityOfPage": "https://www.notkomo.space/nota-recopilatorio-10-anos-curiosidades.html"
+    }
+    </script>
+
+    <style>
+        :root {
+            --primary-color: #d90429;
+            --accent-navy: #0B1F3A;
+            --glass-bg: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(255, 255, 255, 0.12);
+            --text-main: #FFFFFF;
+            --text-muted: #A0AAB5;
+        }
+
+        body {
+            background-color: #0b090c;
+            color: #e2dce0;
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.78;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        header {
+            padding: 15px 30px;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            border-bottom: 1px solid var(--glass-border);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+            box-sizing: border-box;
+            background: rgba(11, 9, 12, 0.92);
+        }
+        .nav-links { display: flex; align-items: center; flex-wrap: wrap; }
+        .nav-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-left: 20px;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover { color: #ff6b81; }
+        .menu-btn {
+            background: none;
+            border: none;
+            color: var(--text-main);
+            font-size: 1.8rem;
+            cursor: pointer;
+            margin-left: 26px;
+            transition: color 0.3s;
+            display: flex;
+            align-items: center;
+            padding: 0;
+        }
+        .menu-btn:hover { color: #ff6b81; }
+
+        .sidebar-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.65);
+            backdrop-filter: blur(5px);
+            z-index: 998;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+        .sidebar-overlay.active { opacity: 1; visibility: visible; }
+
+        .sidebar {
+            position: fixed;
+            top: 0;
+            right: -350px;
+            width: 300px;
+            height: 100vh;
+            background: rgba(11, 9, 12, 0.97);
+            border-left: 1px solid var(--primary-color);
+            z-index: 999;
+            transition: right 0.4s ease;
+            padding: 80px 30px 30px;
+            box-sizing: border-box;
+            box-shadow: -5px 0 30px rgba(0, 0, 0, 0.85);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            overflow-y: auto;
+        }
+        .sidebar.active { right: 0; }
+        .sidebar .close-btn {
+            position: absolute;
+            top: 20px;
+            right: 25px;
+            background: none;
+            border: none;
+            color: var(--text-muted);
+            font-size: 2.5rem;
+            cursor: pointer;
+            transition: color 0.3s;
+            line-height: 1;
+        }
+        .sidebar .close-btn:hover { color: #ff6b81; }
+
+        .sidebar-title {
+            color: #ff6b81;
+            font-size: 0.8rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            border-bottom: 1px solid var(--glass-border);
+            padding-bottom: 10px;
+            margin-bottom: 10px;
+        }
+
+        .sidebar a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            padding: 10px 0;
+            border-bottom: 1px solid var(--glass-border);
+            transition: all 0.3s;
+        }
+        .sidebar a:hover { color: #ff6b81; padding-left: 10px; border-bottom-color: var(--primary-color); }
+
+        .content-wrapper {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 120px 22px 60px 22px;
+            box-sizing: border-box;
+        }
+
+        .press-kicker {
+            text-align: center;
+            color: #ff6b81;
+            font-family: monospace;
+            letter-spacing: 3px;
+            font-size: 0.85rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            color: #ffffff;
+            text-align: center;
+            font-size: clamp(1.65rem, 3.5vw, 2.35rem);
+            letter-spacing: 0.4px;
+            line-height: 1.25;
+            margin: 0 auto 10px auto;
+            max-width: 900px;
+        }
+
+        .fecha {
+            text-align: center;
+            color: #9ca3af;
+            font-style: italic;
+            font-size: 1.05rem;
+            margin-bottom: 22px;
+        }
+
+        .subtitulo {
+            text-align: center;
+            color: #f3dada;
+            font-weight: 400;
+            font-size: 1.06rem;
+            max-width: 840px;
+            margin: 0 auto 36px auto;
+            padding-bottom: 28px;
+            border-bottom: 1px solid rgba(217, 4, 41, 0.45);
+        }
+
+        .book-cover-hero {
+            max-width: 340px;
+            margin: 0 auto 38px auto;
+            text-align: center;
+            cursor: zoom-in;
+        }
+        .book-cover-hero img {
+            width: 100%;
+            aspect-ratio: 2 / 3;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            box-shadow: 0 14px 34px rgba(217, 4, 41, 0.28);
+            display: block;
+        }
+        .poster-caption {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-top: 10px;
+            font-family: monospace;
+        }
+
+        h2 {
+            color: #ffffff;
+            font-size: 1.38rem;
+            margin-top: 44px;
+            margin-bottom: 16px;
+            letter-spacing: 0.4px;
+            border-left: 3px solid var(--primary-color);
+            padding-left: 15px;
+        }
+
+        p { margin-bottom: 20px; text-align: justify; }
+        strong { color: #ffffff; }
+
+        blockquote.quote-box {
+            margin: 26px 0;
+            padding: 20px 24px;
+            background: rgba(217, 4, 41, 0.08);
+            border-left: 4px solid var(--primary-color);
+            border-radius: 0 8px 8px 0;
+            color: #fff5f6;
+            font-style: italic;
+            text-align: left;
+        }
+
+        .axes-list {
+            margin: 18px 0 26px 0;
+            padding-left: 22px;
+        }
+        .axes-list li {
+            margin-bottom: 13px;
+            text-align: justify;
+        }
+
+        .press-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--glass-border);
+            border-left: 4px solid var(--primary-color);
+            border-radius: 8px;
+            padding: 20px 22px;
+            margin-top: 36px;
+        }
+        .btn-press {
+            display: inline-block;
+            background: linear-gradient(135deg, #d90429, #991B1B);
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.84rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 11px 18px;
+            border-radius: 6px;
+        }
+        .btn-press-outline {
+            display: inline-block;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.84rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 10px 16px;
+            border-radius: 6px;
+        }
+        .btn-press-outline:hover { border-color: #ff6b81; color: #ff6b81; }
+
+        /* Modal Lightbox */
+        .lightbox-modal {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.92);
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            box-sizing: border-box;
+            cursor: zoom-out;
+        }
+        .lightbox-modal.active { display: flex; }
+        .lightbox-modal img {
+            max-width: 92%;
+            max-height: 90vh;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 35px;
+            color: #fff;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        footer {
+            padding: 50px 20px;
+            text-align: center;
+            border-top: 1px solid var(--glass-border);
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            margin-top: 50px;
+            background-color: #050a14;
+        }
+
+        @media (max-width: 768px) {
+            header { padding: 12px 16px; }
+            .nav-links a { margin-left: 12px; font-size: 0.68rem; }
+            .menu-btn { margin-left: 14px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Encabezado con botones superiores y menú lateral -->
+    <header>
+        <nav class="nav-links" aria-label="Navegación principal">
+            <a href="index.html">Inicio</a>
+            <a href="noticias.html">Noticias</a>
+            <a href="angel-curiosidades.html">Curiosidades</a>
+            <a href="angel-cruger.html">Angel Cruger</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+        <button type="button" class="menu-btn" onclick="toggleSidebar()" aria-label="Abrir menú lateral">&#9776;</button>
+    </header>
+
+    <div id="sidebarOverlay" class="sidebar-overlay" onclick="toggleSidebar()"></div>
+    <aside id="sidebar" class="sidebar" aria-label="Menú lateral">
+        <button type="button" class="close-btn" onclick="toggleSidebar()" aria-label="Cerrar menú">&times;</button>
+        <div class="sidebar-title">NOTKOMO NETWORKS</div>
+        <a href="index.html">Inicio</a>
+        <a href="noticias.html">Noticias y Prensa</a>
+        <a href="angel-curiosidades.html">Angel Curiosidades</a>
+        <a href="angel-cruger.html">Angel Cruger</a>
+        <a href="ryker.html">RYKER: Entre dos mundos</a>
+        <a href="mi-mundo-en-caricatura.html">Mi Mundo en Caricatura</a>
+        <a href="onestudios.html">ONESTUDIO</a>
+        <a href="contacto.html">Contacto</a>
+    </aside>
+
+    <main class="content-wrapper">
+        <div class="press-kicker">Comunicado Editorial • Angel Curiosidades • NOTKOMO NETWORKS</div>
+        <h1>‘Angel Curiosidades’ detalla su libro conmemorativo de 700 páginas: origen en voz propia, dilemas de divulgación, maquetación y horizonte en septiembre de 2027</h1>
+        <div class="fecha">31 de diciembre de 2026</div>
+        <div class="subtitulo">
+            La edición gratuita en PDF —estimada en torno a las <strong>700 páginas</strong> y prevista de forma tentativa para <strong>septiembre de 2027</strong>, sujeta a ajustes por producción paralela— suma cerca de <strong>170 páginas terminadas</strong> y rescata el origen real del proyecto más allá de las guerras de contenido en redes sociales.
+        </div>
+
+        <div class="book-cover-hero" onclick="openLightbox('Screenshot_20261220-014434_015047.jpg')">
+            <img src="Screenshot_20261220-014434_015047.jpg" alt="Portada del Libro Conmemorativo - Angel Curiosidades (Del Cero al Uno)">
+            <div class="poster-caption">🔍 Clic para ampliar portada del libro · Angel Curiosidades</div>
+        </div>
+
+        <p>La plataforma <strong>Angel Curiosidades</strong> —antes conocida como <strong>EDC El Dato Curioso</strong>— presentó una actualización ampliada sobre el desarrollo de su libro conmemorativo, concebido como archivo abierto y descarga gratuita en PDF desde su sitio web y páginas satélite. Lejos de haber sido una pausa definitiva tras las consultas del buzón sobre la menor frecuencia de publicaciones, el proyecto aclara que el contenido se ha redistribuido entre espacios alternos y líneas paralelas mientras se ordena una recopilación de archivo, investigación y notas inéditas.</p>
+
+        <h2>Origen en voz propia: de la oficina bancaria a la pregunta por la «pizza»</h2>
+        <p>Aunque la página inició formalmente en <strong>2017</strong> y adoptó su nombre actual en <strong>2025</strong>, la chispa del ecosistema nació entre <strong>2014 y 2015</strong> cuando su creador, <strong>Angel Cruger</strong>, trabajaba como gerente bancario. En sus propias palabras, el detonante no fue una guerra de enlaces ni el <em>clickbait</em>, sino un choque cotidiano en la oficina:</p>
+
+        <blockquote class="quote-box">
+            «Yo trabajaba en un banco muy conocido, y un día una compañera de trabajo me hizo una pregunta; luego otro compañero y así sucesivamente, todos querían validar una simple respuesta: cómo se pronuncia pizza. Unos decían que con “p”, otros con “t”, otros como suena. Ahí me cayó de golpe qué tanto sabemos realmente y de ahí tomé la frase “no lo sé todo, pero sé poco de nada”».
+        </blockquote>
+
+        <p>Aquel episodio no solo abrió la puerta a documentar curiosidades con rigor fonético y de contexto —como explicar que en italiano la doble <em>zz</em> suena cercana a <em>t</em> en palabras como <em>pizza</em> o <em>paparazzi</em>—, sino que también coincidió con una semilla tecnológica: tras un viaje a <strong>Tijuana</strong> para una junta de gerentes, regionales y directivos en <strong>2015</strong>, comenzaron los primeros trazos de <strong>Movail</strong>.</p>
+
+        <h2>Qué se pretende abordar y los dilemas del archivo</h2>
+        <p>El libro busca reunir tanto las notas publicadas y pendientes como los temas que en redes sociales suelen perderse por formato, censura o desgaste operativo. Entre los ejes que se abordan en las notas base destacan:</p>
+
+        <ul class="axes-list">
+            <li>La gestión del proyecto pensando en que el usuario no tenga que salir a sitios externos saturados de publicidad ni depender de paquetes de datos pesados.</li>
+            <li>La fricción frente al plagio literal, el <em>clickbait</em>, la validación automática por número de seguidores o fama, y los sesgos, errores o consensos aparentes de la inteligencia artificial.</li>
+            <li>El lema de cuestionar siempre todo —provenga de instituciones, medios, autoridades o rutinas heredadas—, contrastando fuentes en lugar de repetir consignas.</li>
+            <li>La memoria de etapas anteriores del ecosistema, como la incursión editorial con <strong>Rigathz Magazine</strong> y el manual de identidad de 2024–2025 que respaldó la transición a <strong>Angel Curiosidades</strong>.</li>
+        </ul>
+
+        <h2>Cómo se maqueta: del vaciado en crudo a las 700 páginas</h2>
+        <p>La producción no sigue una línea automática ni apresurada. En el vaciado inicial en crudo se trabajaron dos bloques separados —uno de texto y otro de imágenes— para mapear dónde debía ir cada pieza antes de la integración editorial; de ahí surgieron referencias previas de volumen que hoy se consolidan en una estimación cercana a las <strong>700 páginas</strong>, con alrededor de <strong>170 páginas terminadas</strong>.</p>
+
+        <p>Como el proceso convive con otros frentes del sello —entre ellos <strong>Mi Mundo en Caricatura</strong> y <strong>Ryker: Entre dos mundos</strong>—, la fecha de cierre se maneja de forma tentativa para <strong>septiembre de 2027</strong>, contemplando posibles ajustes de calendario. Redactar, verificar y maquetar cada bloque ha exigido jornadas extensas, por lo que el equipo prioriza coherencia visual y documental por encima de la inmediatez.</p>
+
+        <h2>Alcance, distribución gratuita y convocatoria</h2>
+        <p>La edición está pensada para descargarse sin costo en PDF desde el sitio oficial y páginas satélite, integrando notas completas, material de archivo, datos inéditos y participaciones históricas de la comunidad (dinámicas, sorteos, murales o entrevistas). Quienes deseen enviar aportes, correcciones o propuestas de temas pueden escribir a <a href="mailto:AngelCuriosidadesOficial@Gmail.com" style="color: #ff6b81; font-weight: 700; text-decoration: none;">AngelCuriosidadesOficial@Gmail.com</a> o contactar a través de los canales oficiales del proyecto.</p>
+
+        <div class="press-actions">
+            <div>
+                <a href="angel-curiosidades.html" class="btn-press">Ir a Angel Curiosidades</a>
+                <a href="noticias.html" class="btn-press-outline" style="margin-left: 8px;">Volver a Noticias</a>
+            </div>
+            <span style="font-family: monospace; font-size: 0.85rem; color: var(--text-muted);">Edición Digital Gratuita • NOTKOMO NETWORKS</span>
+        </div>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightboxModal" class="lightbox-modal" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightboxImg" src="" alt="Vista ampliada">
+    </div>
+
+    <footer>
+        <div style="margin-bottom: 14px;">
+            <span style="font-weight: 700; color: #FFF; letter-spacing: 2px;">NOTKOMO NETWORKS</span>
+        </div>
+        <p style="margin: 0 0 8px 0;">
+            <a href="index.html" style="color: inherit;">Inicio</a> ·
+            <a href="noticias.html" style="color: inherit;">Noticias</a> ·
+            <a href="angel-curiosidades.html" style="color: inherit;">Angel Curiosidades</a> ·
+            <a href="contacto.html" style="color: inherit;">Contacto</a>
+        </p>
+        <p style="font-size: 0.72rem; opacity: 0.65; margin: 14px 0 0 0;">
+            © 2026 NOTKOMO NETWORKS · Angel Curiosidades · ONESTUDIO. Todos los derechos reservados.
+        </p>
+    </footer>
+
+    <script src="menu.js"></script>
+    <script>
+        function openLightbox(src) {
+            const modal = document.getElementById('lightboxModal');
+            const img = document.getElementById('lightboxImg');
+            img.src = src;
+            modal.classList.add('active');
+        }
+        function closeLightbox() {
+            document.getElementById('lightboxModal').classList.remove('active');
+        }
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') closeLightbox();
+        });
+        if (typeof window.toggleSidebar !== 'function') {
+            window.toggleSidebar = function() {
+                document.getElementById('sidebar').classList.toggle('active');
+                document.getElementById('sidebarOverlay').classList.toggle('active');
+            };
+        }
+    </script>
+</body>
+</html>
