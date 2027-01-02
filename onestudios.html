@@ -82,15 +82,21 @@
             padding-bottom: 10px; margin-top: 50px; margin-bottom: 20px; clear: both;
         }
 
-        .one-estado-aviso {
-            background: #f9f9f9;
-            border: 1px solid #e0e0e0;
-            border-left: 4px solid var(--one-blue);
-            padding: 18px 22px;
-            border-radius: 4px;
-            margin: 25px 0;
-            font-size: 0.98rem;
-            color: #333;
+        .clearfix::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+
+        .one-float-img-left {
+            float: left;
+            width: 260px;
+            max-width: 100%;
+            margin: 4px 24px 16px 0;
+            border-radius: 8px;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.14);
+            border: 1px solid #dcdcdc;
+            display: block;
         }
 
         /* Antecedente CrEaTuF MEDIA con espacio para logo pequeño a la izquierda */
@@ -206,6 +212,24 @@
             font-family: monospace;
         }
 
+        /* 3 imágenes fijas una enseguida de la otra (sin zoom) */
+        .one-fixed-gallery {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 14px;
+            margin: 24px 0 40px;
+            align-items: stretch;
+        }
+        .one-fixed-gallery img {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+            display: block;
+            border-radius: 8px;
+            border: 1px solid #dcdcdc;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+        }
+
         /* Lightbox */
         .lightbox-modal {
             display: none;
@@ -233,7 +257,9 @@
 
         @media (max-width: 768px) {
             .wiki-infobox { float: none; width: 100%; max-width: 100%; margin: 0 0 30px 0; box-sizing: border-box; }
+            .one-float-img-left { float: none; width: 100%; margin: 0 0 18px 0; }
             .creatuf-card { flex-direction: column; align-items: center; text-align: center; }
+            .one-fixed-gallery { gap: 8px; }
         }
     </style>
 </head>
@@ -289,15 +315,14 @@
                     <li style="margin-bottom: 8px;"><a href="#que-es" style="color: #0645ad; text-decoration: none;">1. ¿Qué es ONESTUDIO?</a></li>
                     <li style="margin-bottom: 8px;"><a href="#produccion" style="color: #0645ad; text-decoration: none;">2. Fotografía, video y producción</a></li>
                     <li style="margin-bottom: 8px;"><a href="#vinculos" style="color: #0645ad; text-decoration: none;">3. Vínculos con proyectos y directorio</a></li>
-                    <li style="margin-bottom: 8px;"><a href="#invitaciones" style="color: #0645ad; text-decoration: none;">4. Invitaciones y presencia en festivales</a></li>
-                    <li><a href="#desarrollo" style="color: #0645ad; text-decoration: none;">5. Documentación en desarrollo</a></li>
+                    <li><a href="#invitaciones" style="color: #0645ad; text-decoration: none;">4. Invitaciones y presencia en festivales</a></li>
                 </ul>
             </div>
             <div style="clear: both;"></div>
 
             <h2 class="wiki-section-title" id="que-es">¿Qué es ONESTUDIO?</h2>
             <p>
-                <strong>ONESTUDIO</strong> es una <strong>Casa de Producción Multimedios Personal (CPMP)</strong> dentro del ecosistema de <a href="index.html" style="color: #3E8BFF; font-weight: 600; text-decoration: none;">NOTKOMO NETWORKS</a>. Las siglas <strong>ONE</strong> corresponden a <strong>Original NOTKOMO Entretenimiento STUDIO</strong>, concebido como el primer estudio con el que se formalizaron contenidos de video y otras producciones vinculadas inicialmente a <a href="angel-curiosidades.html" style="color: #3E8BFF; font-weight: 600; text-decoration: none;">Angel Curiosidades</a>.
+                <strong>ONESTUDIO</strong> es una <strong>Casa de Producción Multimedios Personal (CPMP)</strong> dentro del ecosistema de <a href="index.html" style="color: #3E8BFF; font-weight: 600; text-decoration: none;">NOTKOMO NETWORKS</a>[cite: 14]. Las siglas <strong>ONE</strong> corresponden a <strong>Original NOTKOMO Entretenimiento STUDIO</strong>, concebido como el primer estudio con el que se formalizaron contenidos de video y otras producciones vinculadas inicialmente a <a href="angel-curiosidades.html" style="color: #3E8BFF; font-weight: 600; text-decoration: none;">Angel Curiosidades</a>[cite: 14].
             </p>
 
             <div class="creatuf-card">
@@ -309,21 +334,27 @@
                     </div>
                 </div>
                 <p>
-                    <strong>Antecedente creativo (CrEaTuF MEDIA):</strong> ONESTUDIO funciona como la continuación del estudio creativo y de diseño <strong>CrEaTuF MEDIA</strong>, dedicado a la generación de contenidos —principalmente diseño gráfico, fotografía y edición— que operó de forma intermitente desde <strong>2013</strong> con presencia en redes sociales.
+                    <strong>Antecedente creativo (CrEaTuF MEDIA):</strong> ONESTUDIO funciona como la continuación del estudio creativo y de diseño <strong>CrEaTuF MEDIA</strong>, dedicado a la generación de contenidos —principalmente diseño gráfico, fotografía y edición— que operó de forma intermitente desde <strong>2013</strong> con presencia en redes sociales[cite: 14].
                 </p>
             </div>
 
             <h2 class="wiki-section-title" id="produccion">Fotografía, video y producción</h2>
-            <p>
-                Desde este espacio se desarrollan proyectos fotográficos, sesiones, trabajo de guion, iluminación, filmación y distintas dinámicas relacionadas con fotografía y video. Por su función como estudio de producción, se conecta de manera natural con diversas líneas y proyectos creativos impulsados dentro de la red.
-            </p>
+            <div class="clearfix">
+                <img src="ONE4.jpg" alt="Sesión y grabación en ONESTUDIO" class="one-float-img-left">
+                <p>
+                    Desde este espacio se desarrollan proyectos fotográficos, sesiones, trabajo de guion, iluminación, filmación, captura de audio y distintas dinámicas relacionadas con fotografía y video[cite: 14, 15, 16, 17, 18]. Por su función como estudio de producción, se conecta de manera natural con diversas líneas y proyectos creativos impulsados dentro de la red[cite: 14].
+                </p>
+                <p>
+                    Asimismo, desarrollamos temas creativos como <strong>Diseño</strong>, <strong>Publicidad</strong>, <strong>Edición de fotografía e imagen</strong>, dirección visual y postproducción. Además, el estudio ha desarrollado campañas de publicidad para proyectos y creativos, algunas agrupaciones musicales, productos y particulares, manteniendo la visión de calidad del estudio y la colaboración con diferentes propuestas de terceros.
+                </p>
+            </div>
 
             <h2 class="wiki-section-title" id="vinculos">Vínculos con proyectos y directorio</h2>
             <p>
-                Al haberse originado para formalizar producciones audiovisuales y de contenido alrededor de <a href="angel-curiosidades.html" style="color: #3E8BFF; font-weight: 600; text-decoration: none;">Angel Curiosidades</a>, ONESTUDIO mantiene relación con múltiples proyectos del entorno creativo de <a href="angel-cruger.html" style="color: #3E8BFF; font-weight: 600; text-decoration: none;">Angel Cruger</a> y del <a href="gdm.html" style="color: #3E8BFF; font-weight: 600; text-decoration: none;">Universo GDM</a>.
+                Al haberse originado para formalizar producciones audiovisuales y de contenido alrededor de <a href="angel-curiosidades.html" style="color: #3E8BFF; font-weight: 600; text-decoration: none;">Angel Curiosidades</a>, ONESTUDIO mantiene relación con múltiples proyectos del entorno creativo de <a href="angel-cruger.html" style="color: #3E8BFF; font-weight: 600; text-decoration: none;">Angel Cruger</a> y del <a href="gdm.html" style="color: #3E8BFF; font-weight: 600; text-decoration: none;">Universo GDM</a>[cite: 14].
             </p>
             <p>
-                Asimismo, cuenta con vinculación a un perfil registrado en el directorio creativo de Baja California: <a href="https://cine.directoriobajacreativa.com/listing/angel-cruger/" target="_blank" rel="noopener" style="color: #0645ad;">https://cine.directoriobajacreativa.com/listing/angel-cruger/</a>. Por el momento el registro figura vinculado a la etapa de estudio/creador y se encuentra en proceso de actualización para reflejar al holding de <strong>NOTKOMO NETWORKS</strong>.
+                Asimismo, cuenta con vinculación a un perfil registrado en el directorio creativo de Baja California: <a href="https://cine.directoriobajacreativa.com/listing/angel-cruger/" target="_blank" rel="noopener" style="color: #0645ad;">https://cine.directoriobajacreativa.com/listing/angel-cruger/</a>[cite: 14]. Por el momento el registro figura vinculado a la etapa de estudio/creador y se encuentra en proceso de actualización para reflejar al holding de <strong>NOTKOMO NETWORKS</strong>[cite: 14].
             </p>
 
             <h2 class="wiki-section-title" id="invitaciones">Invitaciones y presencia en festivales</h2>
@@ -334,10 +365,10 @@
                     <span class="festival-pill-soft">INVITACIÓN FORMAL (SIN ASISTENCIA PRESENCIAL)</span>
                 </div>
                 <p style="margin: 0 0 12px 0;">
-                    El ecosistema audiovisual de <strong>ONESTUDIO</strong> recibió invitación formal para sumarse a las actividades vinculadas al <strong>5.º Festival Internacional de Cine en Ensenada (FICENS 2026)</strong>, incluyendo la convocatoria a la <strong>3.ª edición del Ensenada Film Market</strong> —espacio de industria respaldado por instancias como CODEEN, FIDEM y Economía Baja California— y el directorio de industria nacional de la edición 2026.
+                    El ecosistema audiovisual de <strong>ONESTUDIO</strong> recibió invitación formal para sumarse a las actividades vinculadas al <strong>5.º Festival Internacional de Cine en Ensenada (FICENS 2026)</strong>, incluyendo la convocatoria a la <strong>3.ª edición del Ensenada Film Market</strong> —espacio de industria respaldado por instancias como CODEEN, FIDEM y Economía Baja California— y el directorio de industria nacional de la edición 2026[cite: 14].
                 </p>
                 <p style="margin: 0; font-size: 0.95rem; color: #444;">
-                    Por motivos de agenda y cierre de producción, no fue posible concretar asistencia presencial en esta edición; se documenta como antecedente de vinculación institucional dentro del catálogo de invitaciones de la casa productora (con datos de contacto terceros omitidos por privacidad).
+                    Por motivos de agenda y cierre de producción, no fue posible concretar asistencia presencial en esta edición; se documenta como antecedente de vinculación institucional dentro del catálogo de invitaciones de la casa productora (con datos de contacto terceros omitidos por privacidad)[cite: 14].
                 </p>
 
                 <div class="invite-media-wrap">
@@ -348,9 +379,11 @@
                 </div>
             </div>
 
-            <h2 class="wiki-section-title" id="desarrollo">Documentación en desarrollo</h2>
-            <div class="one-estado-aviso">
-                La información detallada sobre etapas, historial, procesos técnicos y producciones de <strong>ONESTUDIO</strong> se encuentra actualmente en desarrollo y se irá ampliando conforme se consolide y ordene la documentación de la red.
+            <!-- 3 imágenes fijas una enseguida de la otra (sin zoom) al final -->
+            <div class="one-fixed-gallery" aria-label="Galería fija de producción ONESTUDIO">
+                <img src="ONE1.jpg" alt="Setup de grabación y monitoreo ONESTUDIO 1">
+                <img src="ONE2.jpg" alt="Cámara, micrófono y rig de producción ONESTUDIO 2">
+                <img src="ONE3.jpg" alt="Lente y cámara de cine ONESTUDIO 3">
             </div>
 
         </div>
